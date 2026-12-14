@@ -184,7 +184,8 @@ def resolve_boards(companies, cache, resolver=resolve):
 
 def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     root = Path(root)
-    entries = yaml.safe_load((root / "companies.yaml").read_text())["companies"]
+    config = yaml.safe_load((root / "companies.yaml").read_text())
+    entries = config["companies"]
     cache_path = root / "state/resolved.json"
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     companies, cache, unresolved = resolve_boards(entries, cache, resolver)
@@ -244,7 +245,7 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     # Job boards that channel posts link to and that are not watched yet: one click away from being added.
     suggest, channel_names = {}, {c["name"] for c in companies if c["ats"] == "telegram"}
     for j in all_jobs:
-        if j.get("board") and j["board"] not in keys and j["board"] not in suggest:
+        if j.get("board") and j["board"] not in keys and j["board"] not in suggest and j["board"] not in (config.get("not_suggested") or []):
             # A post that named no company carries its channel's name: use the board's own name instead.
             name = j["company"] if j["company"] not in channel_names else re.split(r"[./]", j["board"].split(":", 1)[1])[0]
             suggest[j["board"]] = {"board": j["board"], "url": j["url"], "company": name, "channel": j["channel"]}
