@@ -21,6 +21,7 @@ Naukri.
 | Zoho Recruit | the job list embedded in `{token}/jobs/Careers`, which robots.txt allows |
 | Keka | `{token}.keka.com/careers/api/embedjobs/...`, the job list its careers page loads, which robots.txt allows |
 | Workday | `{tenant}.{wdN}.myworkdayjobs.com/wday/cxs/...` |
+| [Himalayas](https://himalayas.app/api) | its free search API, for remote jobs open to India; apply links are kept unchanged and each job links back to Himalayas, as its terms ask |
 | Telegram | a public channel's web preview, `t.me/s/{token}`; company, role, location and experience are read from each post |
 
 Workday has no public docs. This is the endpoint its own careers site calls, and its robots.txt

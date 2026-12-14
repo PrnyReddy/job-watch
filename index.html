@@ -486,7 +486,7 @@ const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not state
 const PLACES = ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Chennai", "Gurugram", "Noida", "Delhi", "Kolkata",
   "Ahmedabad", "Kochi", "Coimbatore", "Remote", "APAC", "Worldwide", "Other India"];
 const SITE_NAMES = { greenhouse: "Greenhouse", lever: "Lever", lever_eu: "Lever EU", ashby: "Ashby",
-  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit", keka: "Keka", telegram: "Telegram" };
+  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit", keka: "Keka", telegram: "Telegram", himalayas: "Himalayas" };
 const VIEW_TITLES = { new: "New", match: "Matches", all: "All in my cities", channels: "Channels" };
 const VIEWS = Object.keys(VIEW_TITLES);
 const PAGE = 150;
@@ -942,7 +942,9 @@ function renderPane() {
   for (const [k, v] of [["Location", j.location || "Not given"], ["Cities", place(j).join(", ")],
     ["Experience", j.experience || "Not given"], ["Level", j.level === "Not stated" ? "Not stated" : `${j.level} (guessed)`],
     ["First seen", when(j.first_seen)], ["Posted", when(j.posted)],
-    j.post ? ["Channel", el("a", `${j.channel} on Telegram`, { href: post, target: "_blank", rel: "noopener" })] : ["Job site", site(j.source)],
+    j.post ? ["Channel", el("a", `${j.channel} on Telegram`, { href: post, target: "_blank", rel: "noopener" })]
+      : safeUrl(j.via) ? ["Job site", el("a", `${site(j.source)}`, { href: safeUrl(j.via), target: "_blank", rel: "noopener" })]
+      : ["Job site", site(j.source)],
     ["Your filters", j.match ? "Matches" : "Outside them"]]) {
     const dd = el("dd");
     dd.append(v);

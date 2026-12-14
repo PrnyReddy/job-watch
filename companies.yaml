@@ -3,7 +3,7 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka, workday or telegram. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka, workday, telegram or himalayas. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
 # jobs.smartrecruiters.com/<token>, <token>.recruitee.com, <token>.keka.com. For Workday it is <tenant>.<wdN>/<site>, from
 # <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
@@ -12,6 +12,13 @@
 # an in-house system are not supported and show up under "failed" in data/latest.json.
 #
 # Every board below returned HTTP 200 with open jobs when it was added (2026-12-13).
+# Job boards that channel posts link to but that are not worth suggesting: closed, empty or invitation-only.
+not_suggested:
+  - greenhouse:thoughtworksreferral  # 404
+  - smartrecruiters:ni  # no jobs
+  - workday:nasdaq.wd1/job_postings  # no jobs; Nasdaq's board is Global_External_Site
+  - workday:equinix.wd1/Applications_By_Invitations  # invitation only
+
 companies:
   - {name: 10decoders, ats: keka, token: 10decoders}
   - {name: Adobe, ats: workday, token: adobe.wd5/external_experienced}
@@ -220,10 +227,10 @@ companies:
   - {name: "Data Science Jobs", ats: telegram, token: datasciencej}
   - {name: "Coding Master", ats: telegram, token: codingmaster52}
   - {name: "Campus Drive Jobs", ats: telegram, token: campusdrivejobs}
-
-# Job boards that channel posts link to but that are not worth suggesting: closed, empty or invitation-only.
-not_suggested:
-  - greenhouse:thoughtworksreferral  # 404
-  - smartrecruiters:ni  # no jobs
-  - workday:nasdaq.wd1/job_postings  # no jobs; Nasdaq's board is Global_External_Site
-  - workday:equinix.wd1/Applications_By_Invitations  # invitation only
+  - {name: "AI Jobs (AIjobz)", ats: telegram, token: AIjobz}
+  - {name: "Jobs (getjobss)", ats: telegram, token: getjobss}
+  - {name: "Go Careers", ats: telegram, token: gocareers}
+  - {name: "DotAware", ats: telegram, token: dot_aware}
+  - {name: "IT Referral Jobs", ats: telegram, token: itreferral_jobs}
+  # Himalayas: remote jobs open to India, from its public search API. The token is the searches, comma-separated.
+  - {name: "Himalayas (remote)", ats: himalayas, token: "machine learning, AI engineer, LLM, backend, full stack"}
