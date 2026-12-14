@@ -13,6 +13,7 @@
 #
 # Every board below returned HTTP 200 with open jobs when it was added (2026-12-13).
 companies:
+  - {name: 10decoders, ats: keka, token: 10decoders}
   - {name: Adobe, ats: workday, token: adobe.wd5/external_experienced}
   - {name: Adyen, ats: greenhouse, token: adyen}
   - {name: Agoda, ats: greenhouse, token: agoda}
@@ -47,6 +48,7 @@ companies:
   - {name: Coinbase, ats: greenhouse, token: coinbase}
   - {name: Commvault, ats: greenhouse, token: commvault}
   - {name: Composio, ats: ashby, token: composio}
+  - {name: Comprinno, ats: keka, token: comprinno}
   - {name: Consensys, ats: ashby, token: consensys}
   - {name: CoreWeave, ats: greenhouse, token: coreweave}
   - {name: Coursera, ats: greenhouse, token: coursera}
@@ -61,9 +63,11 @@ companies:
   - {name: Deutsche Bank, ats: workday, token: db.wd3/DBWebsite}
   - {name: Druva, ats: greenhouse, token: druva}
   - {name: Duolingo, ats: greenhouse, token: duolingo}
+  - {name: Eka Care, ats: keka, token: ekacare}
   - {name: Elastic, ats: greenhouse, token: elastic}
   - {name: ElevenLabs, ats: ashby, token: elevenlabs}
   - {name: Ema, ats: ashby, token: ema}
+  - {name: Entropik, ats: keka, token: entropik}
   - {name: Equinix, ats: workday, token: equinix.wd1/External}
   - {name: Expedia Group, ats: workday, token: expedia.wd108/search}
   - {name: Experian, ats: smartrecruiters, token: Experian}
@@ -88,8 +92,10 @@ companies:
   - {name: Hostaway, ats: recruitee, token: hostaway}
   - {name: HP, ats: workday, token: hp.wd5/ExternalCareerSite}
   - {name: HPE, ats: workday, token: hpe.wd5/Jobsathpe}
+  - {name: Identixweb, ats: keka, token: identixweb}
   - {name: InMobi, ats: greenhouse, token: inmobi}
   - {name: Intel, ats: workday, token: intel.wd1/External}
+  - {name: Kickdrum, ats: keka, token: kickdrum}
   - {name: KLA, ats: workday, token: kla.wd1/Search}
   - {name: Kong, ats: ashby, token: kong}
   - {name: Labelbox, ats: greenhouse, token: labelbox}
@@ -120,6 +126,7 @@ companies:
   - {name: NielsenIQ, ats: smartrecruiters, token: NielsenIQ}
   - {name: Nike, ats: workday, token: nike.wd1/nke}
   - {name: Notion, ats: ashby, token: notion}
+  - {name: Nurix AI, ats: keka, token: nurix}
   - {name: NVIDIA, ats: workday, token: nvidia.wd5/NVIDIAExternalCareerSite}
   - {name: Observe.AI, ats: greenhouse, token: observeai}
   - {name: Okta, ats: greenhouse, token: okta}
@@ -145,6 +152,7 @@ companies:
   - {name: Replit, ats: ashby, token: replit}
   - {name: Rubrik, ats: greenhouse, token: rubrik}
   - {name: RunPod, ats: ashby, token: runpod}
+  - {name: Saarthee, ats: keka, token: saarthee}
   - {name: Salesforce, ats: workday, token: salesforce.wd12/External_Career_Site}
   - {name: Salesloft, ats: greenhouse, token: salesloft}
   - {name: Samsara, ats: greenhouse, token: samsara}
@@ -172,6 +180,7 @@ companies:
   - {name: Toptal, ats: lever, token: toptal}
   - {name: TrueFoundry, ats: greenhouse, token: truefoundry}
   - {name: Turing, ats: greenhouse, token: turing}
+  - {name: Turno, ats: keka, token: turno}
   - {name: Twilio, ats: greenhouse, token: twilio}
   - {name: Vercel, ats: greenhouse, token: vercel}
   - {name: Western Digital, ats: smartrecruiters, token: WesternDigital}
