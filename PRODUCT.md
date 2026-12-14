@@ -44,6 +44,13 @@ posted. It costs nothing to run and needs no server, account or LLM.
 - Single static HTML file, vanilla JS, no build step, no external requests except the data file.
 - Workday boards are often unavailable (rate-limited from GitHub's servers); boards that fail are listed.
 
+## Brand Commitments
+
+- Look: a calm, modern app in the vein of Linear (soft greys, one accent colour, crisp type, subtle motion).
+  Chosen on 2026-12-14 after a newspaper-style direction was rejected; Linear sets the craft bar.
+- No yellow anywhere in the palette.
+- Dark by default, with a light version that follows the device setting.
+
 ## Evidence on Hand
 
 Real data only: `data/jobs.json` (about 3,000 jobs in the user's locations, about 215 matches at the time of
