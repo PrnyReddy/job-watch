@@ -177,7 +177,7 @@
 <dialog id="addDialog" aria-labelledby="addTitle">
   <h2 id="addTitle">Add a company</h2>
   <p class="note">Paste its careers page. This opens a prefilled issue on GitHub; submit it there. A workflow
-    finds the job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee or Workday), adds the company,
+    finds the job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Zoho Recruit or Workday), adds the company,
     starts a run and replies on the issue. Its jobs show up here a few minutes later.</p>
   <form id="addCompanyForm" method="dialog">
     <label class="field"><span>Careers page or job board URL</span>
@@ -201,7 +201,7 @@ const STORE = "job-watch:tracker:v1", PREFS = "job-watch:filters:v1";
 const STATUSES = ["Saved", "Applied", "Interviewing", "Offer", "Rejected", "Withdrawn"];
 const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not stated"];
 const SITE_NAMES = { greenhouse: "Greenhouse", lever: "Lever", lever_eu: "Lever", ashby: "Ashby",
-  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday" };
+  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit" };
 const PAGE = 200;
 
 let data = { jobs: [] }, byId = new Map(), shown = PAGE, stageFilter = "";
@@ -289,6 +289,7 @@ function render() {
       const tags = el("span", null, { className: "tags" });
       if (j.new) tags.append(el("span", "new", { className: "tag new" }));
       if (j.level !== "Not stated") tags.append(el("span", j.level, { className: "tag" }));
+      if (j.experience) tags.append(el("span", j.experience, { className: "tag" }));
       if (j.remote) tags.append(el("span", "remote", { className: "tag" }));
       if (!j.match) tags.append(el("span", "outside filters", { className: "tag" }));
       role.append(tags);
