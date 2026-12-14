@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T04:46:23+00:00",
+ "generated_at": "2026-12-14T04:47:25+00:00",
  "stats": {
-  "boards": 134,
-  "boards_ok": 134,
+  "boards": 135,
+  "boards_ok": 135,
   "boards_failed": 0,
-  "boards_seeded": 13,
-  "jobs_seen": 24639,
+  "boards_seeded": 1,
+  "jobs_seen": 24658,
   "matches": 201,
   "new_matches": 0
  },
@@ -924,24 +924,24 @@
    "new": false
   },
   {
-   "id": "greenhouse:databricks:8041698002",
-   "company": "Databricks",
-   "title": "Senior Technical Solutions Engineer (Platform)",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
-   "posted": "2026-01-07T03:41:18-05:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:databricks:7845320002",
    "company": "Databricks",
    "title": "Senior Technical Solutions Engineer (Platform)",
    "location": "Bengaluru, India",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
    "posted": "2025-02-05T11:31:17-05:00",
+   "updated": "2026-12-04T04:21:30-05:00",
+   "source": "greenhouse",
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:databricks:8041698002",
+   "company": "Databricks",
+   "title": "Senior Technical Solutions Engineer (Platform)",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+   "posted": "2026-01-07T03:41:18-05:00",
    "updated": "2026-12-04T04:21:30-05:00",
    "source": "greenhouse",
    "first_seen": "2026-12-14T04:33:05+00:00",
@@ -1872,13 +1872,13 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8358790",
+   "id": "greenhouse:rubrik:8273808",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-   "posted": "2026-11-21T03:44:36-05:00",
-   "updated": "2026-12-09T13:23:52-05:00",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
+   "posted": "2026-10-21T08:26:49-04:00",
+   "updated": "2026-12-09T13:23:50-05:00",
    "source": "greenhouse",
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -1890,6 +1890,18 @@
    "location": "Bangalore",
    "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
    "posted": "2026-10-21T08:34:00-04:00",
+   "updated": "2026-12-09T13:23:50-05:00",
+   "source": "greenhouse",
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8273724",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+   "posted": "2026-10-21T08:35:37-04:00",
    "updated": "2026-12-09T13:23:50-05:00",
    "source": "greenhouse",
    "first_seen": "2026-12-14T04:33:05+00:00",
@@ -1908,6 +1920,18 @@
    "new": false
   },
   {
+   "id": "greenhouse:rubrik:8358790",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+   "posted": "2026-11-21T03:44:36-05:00",
+   "updated": "2026-12-09T13:23:52-05:00",
+   "source": "greenhouse",
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:rubrik:8318071",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
@@ -1920,36 +1944,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "posted": "2026-10-21T08:26:49-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
-   "source": "greenhouse",
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:rubrik:8273834",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore",
    "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
    "posted": "2026-10-15T01:43:23-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
-   "source": "greenhouse",
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273724",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-   "posted": "2026-10-21T08:35:37-04:00",
    "updated": "2026-12-09T13:23:50-05:00",
    "source": "greenhouse",
    "first_seen": "2026-12-14T04:33:05+00:00",
@@ -2256,24 +2256,24 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
    "location": "Hyderabad, Telangana, India",
    "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
    "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
    "updated": "2026-11-03T17:51:25-05:00",
    "source": "greenhouse",
    "first_seen": "2026-12-14T04:33:05+00:00",
