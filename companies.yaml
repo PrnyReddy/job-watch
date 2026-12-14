@@ -3,33 +3,42 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters or recruitee. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee or workday. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
-# jobs.smartrecruiters.com/<token>, <token>.recruitee.com.
+# jobs.smartrecruiters.com/<token>, <token>.recruitee.com. For Workday it is <tenant>.<wdN>/<site>, from
+# <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
 # For a url entry, job-watch looks for a board in the url, then in the page's links, then tries the
 # domain name on each ATS's API. It caches what it finds in state/resolved.json. Pages that use
-# Workday or an in-house system are not supported and show up under "failed" in data/latest.json.
+# an in-house system are not supported and show up under "failed" in data/latest.json.
 #
 # Every board below returned HTTP 200 with open jobs when it was added (2026-12-13).
 companies:
+  - {name: Adobe, ats: workday, token: adobe.wd5/external_experienced}
   - {name: Adyen, ats: greenhouse, token: adyen}
   - {name: Agoda, ats: greenhouse, token: agoda}
   - {name: Airbnb, ats: greenhouse, token: airbnb}
   - {name: Airwallex, ats: ashby, token: airwallex}
   - {name: Amplitude, ats: ashby, token: amplitude}
+  - {name: Analog Devices, ats: workday, token: analogdevices.wd1/External}
   - {name: Anthropic, ats: greenhouse, token: anthropic}
   - {name: Anyscale, ats: ashby, token: anyscale}
   - {name: Aptos, ats: greenhouse, token: aptoslabs}
+  - {name: athenahealth, ats: workday, token: athenahealth.wd1/External}
   - {name: Atlan, ats: ashby, token: atlan}
   - {name: Binance, ats: greenhouse, token: binance}
   - {name: BitGo, ats: greenhouse, token: bitgo}
   - {name: Bitwarden, ats: greenhouse, token: bitwarden}
+  - {name: BlackRock, ats: workday, token: blackrock.wd1/BlackRock_Professional}
   - {name: Block, ats: greenhouse, token: block}
   - {name: Bosch, ats: smartrecruiters, token: BoschGroup}
   - {name: Braze, ats: greenhouse, token: braze}
+  - {name: Broadcom, ats: workday, token: broadcom.wd1/External_Career}
   - {name: Bybit, ats: greenhouse, token: bybit}
+  - {name: Cadence, ats: workday, token: cadence.wd1/External_Careers}
   - {name: Canonical, ats: greenhouse, token: canonical}
   - {name: Cerebras, ats: ashby, token: cerebras}
+  - {name: Ciena, ats: workday, token: ciena.wd5/Careers}
+  - {name: Citi, ats: workday, token: citi.wd5/2}
   - {name: ClickHouse, ats: ashby, token: clickhouse}
   - {name: Cloudflare, ats: greenhouse, token: cloudflare}
   - {name: Cockroach Labs, ats: greenhouse, token: cockroachlabs}
@@ -42,18 +51,23 @@ companies:
   - {name: CoreWeave, ats: greenhouse, token: coreweave}
   - {name: Coursera, ats: greenhouse, token: coursera}
   - {name: CRED, ats: lever, token: cred}
+  - {name: CrowdStrike, ats: workday, token: crowdstrike.wd5/crowdstrikecareers}
   - {name: Crusoe, ats: ashby, token: crusoe}
   - {name: Crypto.com, ats: lever, token: crypto}
   - {name: Databricks, ats: greenhouse, token: databricks}
   - {name: Datadog, ats: greenhouse, token: datadog}
   - {name: Decagon, ats: ashby, token: decagon}
   - {name: Deepgram, ats: ashby, token: deepgram}
+  - {name: Deutsche Bank, ats: workday, token: db.wd3/DBWebsite}
   - {name: Druva, ats: greenhouse, token: druva}
   - {name: Duolingo, ats: greenhouse, token: duolingo}
   - {name: Elastic, ats: greenhouse, token: elastic}
   - {name: ElevenLabs, ats: ashby, token: elevenlabs}
   - {name: Ema, ats: ashby, token: ema}
+  - {name: Equinix, ats: workday, token: equinix.wd1/External}
+  - {name: Expedia Group, ats: workday, token: expedia.wd108/search}
   - {name: Experian, ats: smartrecruiters, token: Experian}
+  - {name: F5, ats: workday, token: ffive.wd5/f5jobs}
   - {name: Factory, ats: ashby, token: factory}
   - {name: FamPay, ats: lever, token: fampay}
   - {name: Fastly, ats: greenhouse, token: fastly}
@@ -72,7 +86,11 @@ companies:
   - {name: Hex, ats: ashby, token: hex}
   - {name: HighRadius, ats: greenhouse, token: highradius}
   - {name: Hostaway, ats: recruitee, token: hostaway}
+  - {name: HP, ats: workday, token: hp.wd5/ExternalCareerSite}
+  - {name: HPE, ats: workday, token: hpe.wd5/Jobsathpe}
   - {name: InMobi, ats: greenhouse, token: inmobi}
+  - {name: Intel, ats: workday, token: intel.wd1/External}
+  - {name: KLA, ats: workday, token: kla.wd1/Search}
   - {name: Kong, ats: ashby, token: kong}
   - {name: Labelbox, ats: greenhouse, token: labelbox}
   - {name: Lambda, ats: ashby, token: lambda}
@@ -82,38 +100,52 @@ companies:
   - {name: Linear, ats: ashby, token: linear}
   - {name: LlamaIndex, ats: ashby, token: llamaindex}
   - {name: Lovable, ats: ashby, token: lovable}
+  - {name: "Lowe's", ats: workday, token: lowes.wd5/LWS_External_CS}
+  - {name: Marvell, ats: workday, token: marvell.wd1/MarvellCareers}
+  - {name: Mastercard, ats: workday, token: mastercard.wd1/CorporateCareers}
+  - {name: Medtronic, ats: workday, token: medtronic.wd1/MedtronicCareers}
   - {name: Meesho, ats: lever, token: meesho}
   - {name: MetaMask, ats: greenhouse, token: consensys}
+  - {name: Micron, ats: workday, token: micron.wd1/External}
   - {name: Mindbody, ats: ashby, token: mindbody}
   - {name: Mindtickle, ats: lever, token: mindtickle}
   - {name: Mixpanel, ats: greenhouse, token: mixpanel}
   - {name: Modal, ats: ashby, token: modal}
   - {name: MongoDB, ats: greenhouse, token: mongodb}
+  - {name: Motorola Solutions, ats: workday, token: motorolasolutions.wd5/Careers}
   - {name: n8n, ats: ashby, token: n8n}
   - {name: Nebius, ats: greenhouse, token: nebius}
   - {name: Netskope, ats: greenhouse, token: netskope}
   - {name: New Relic, ats: greenhouse, token: newrelic}
   - {name: NielsenIQ, ats: smartrecruiters, token: NielsenIQ}
+  - {name: Nike, ats: workday, token: nike.wd1/nke}
   - {name: Notion, ats: ashby, token: notion}
+  - {name: NVIDIA, ats: workday, token: nvidia.wd5/NVIDIAExternalCareerSite}
   - {name: Observe.AI, ats: greenhouse, token: observeai}
   - {name: Okta, ats: greenhouse, token: okta}
   - {name: OKX, ats: greenhouse, token: okx}
   - {name: OpenAI, ats: ashby, token: openai}
   - {name: Outreach, ats: lever, token: outreach}
+  - {name: Palo Alto Networks, ats: workday, token: paloaltonetworks.wd5/panwexternalcareers}
   - {name: Paxos, ats: ashby, token: paxos}
+  - {name: PayPal, ats: workday, token: paypal.wd1/jobs}
   - {name: Paytm, ats: lever, token: paytm}
   - {name: Perplexity, ats: ashby, token: perplexity}
+  - {name: Philips, ats: workday, token: philips.wd3/jobs-and-careers}
   - {name: Plane, ats: ashby, token: plane}
   - {name: Pocket FM, ats: lever, token: pocketfm}
   - {name: PostHog, ats: ashby, token: posthog}
   - {name: Postscript, ats: greenhouse, token: postscript}
   - {name: Pure Storage, ats: greenhouse, token: purestorage}
-  - {name: Razorpay, url: https://razorpay.com/jobs/}
+  - {name: PwC, ats: workday, token: pwc.wd3/Global_Experienced_Careers}
   - {name: Railway, ats: ashby, token: railway}
+  - {name: Razorpay, url: https://razorpay.com/jobs/}
+  - {name: Red Hat, ats: workday, token: redhat.wd5/jobs}
   - {name: Redis, ats: ashby, token: redis}
   - {name: Replit, ats: ashby, token: replit}
   - {name: Rubrik, ats: greenhouse, token: rubrik}
   - {name: RunPod, ats: ashby, token: runpod}
+  - {name: Salesforce, ats: workday, token: salesforce.wd12/External_Career_Site}
   - {name: Salesloft, ats: greenhouse, token: salesloft}
   - {name: Samsara, ats: greenhouse, token: samsara}
   - {name: Sardine, ats: ashby, token: sardine}
@@ -125,12 +157,16 @@ companies:
   - {name: SingleStore, ats: greenhouse, token: singlestore}
   - {name: Skyflow, ats: ashby, token: skyflow}
   - {name: Snowflake, ats: ashby, token: snowflake}
+  - {name: Sprinklr, ats: workday, token: sprinklr.wd1/careers}
   - {name: Starburst, ats: greenhouse, token: starburst}
+  - {name: State Street, ats: workday, token: statestreet.wd1/Global}
   - {name: Stripe, ats: greenhouse, token: stripe}
   - {name: Sumo Logic, ats: greenhouse, token: sumologic}
   - {name: Supabase, ats: ashby, token: supabase}
   - {name: Swiggy, ats: smartrecruiters, token: Swiggy}
+  - {name: Target, ats: workday, token: target.wd5/targetcareers}
   - {name: Temporal, ats: ashby, token: temporal}
+  - {name: Thomson Reuters, ats: workday, token: thomsonreuters.wd5/External_Career_Site}
   - {name: Toast, ats: greenhouse, token: toast}
   - {name: Together AI, ats: greenhouse, token: togetherai}
   - {name: Toptal, ats: lever, token: toptal}
@@ -140,10 +176,12 @@ companies:
   - {name: Vercel, ats: greenhouse, token: vercel}
   - {name: Western Digital, ats: smartrecruiters, token: WesternDigital}
   - {name: Wise, ats: smartrecruiters, token: Wise}
+  - {name: Workday, ats: workday, token: workday.wd5/Workday}
   - {name: Writer, ats: ashby, token: writer}
   - {name: Xendit, ats: greenhouse, token: xendit}
   - {name: Yugabyte, ats: greenhouse, token: yugabyte}
   - {name: Zapier, ats: ashby, token: zapier}
+  - {name: Zebra Technologies, ats: workday, token: zebra.wd501/Zebra_careers}
   - {name: Zenoti, ats: greenhouse, token: zenoti}
   - {name: Zeta, ats: lever, token: zeta}
   - {name: Zscaler, ats: greenhouse, token: zscaler}
