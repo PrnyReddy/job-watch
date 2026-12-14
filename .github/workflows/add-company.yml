@@ -1,0 +1,49 @@
+# Adds a company from an "Add company" issue (the portal's Add company button opens one).
+name: add company
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write  # append to companies.yaml
+  issues: write    # reply and close
+  actions: write   # start the watch run
+
+concurrency:
+  group: add-company
+  cancel-in-progress: false
+
+jobs:
+  add:
+    # Anyone can open an issue on a public repo, so only the owner's requests are acted on.
+    if: github.event.issue.author_association == 'OWNER' && startsWith(github.event.issue.title, 'Add company')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - run: uv sync --locked --no-dev
+      - name: Find the board and add it
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}  # passed as data, never pasted into the script
+        run: uv run --no-dev python -m job_watch.add
+      - name: Commit and start a run
+        if: hashFiles('out/add_ok') != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add companies.yaml
+          git commit -q -m "Add company from issue #$ISSUE"
+          git pull -q --rebase && git push -q
+          gh workflow run watch.yml
+      - name: Reply and close
+        if: always()
+        run: |
+          if [ -f out/add_comment.md ]; then gh issue comment "$ISSUE" --body-file out/add_comment.md; fi
+          if [ -f out/add_ok ]; then gh issue close "$ISSUE"; else gh issue close "$ISSUE" --reason "not planned"; fi

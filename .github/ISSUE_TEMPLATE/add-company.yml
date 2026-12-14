@@ -1,0 +1,15 @@
+name: Add company
+description: Watch another company's job board. Only the repo owner's requests are acted on.
+title: "Add company"
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Careers page or job board URL
+      placeholder: https://razorpay.com/jobs/
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Company name (optional)
