@@ -48,7 +48,7 @@ def get_json(url, timeout=30, retries=1, body=None):
                 return json.loads(body)
         except urllib.error.HTTPError as e:
             if attempt < retries and (e.code == 429 or e.code >= 500):
-                time.sleep(min(int(e.headers.get("Retry-After") or 5), 60))
+                time.sleep(min(int(e.headers.get("Retry-After") or 5 * 2 ** attempt), 60))
                 continue
             raise
 
@@ -196,17 +196,17 @@ def fetch_workday(company, max_pages=100):
     host, site = _workday(company["token"])
     tenant = host.split(".")[0]
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    first = get_json(url, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
+    first = get_json(url, retries=3, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
     facets = _india_facet(first.get("facets"))
     postings, total, offset = [], None, 0
     for _ in range(max_pages):
-        page = get_json(url, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
+        time.sleep(0.5)
+        page = get_json(url, retries=3, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
         total = total or page.get("total") or 0  # later pages may report total 0
         postings += page.get("jobPostings") or []
         offset += 20
         if not page.get("jobPostings") or offset >= total:
             break
-        time.sleep(0.2)
     return normalize(company, {"jobPostings": postings, "india": bool(facets)})
 
 

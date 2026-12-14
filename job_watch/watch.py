@@ -187,8 +187,10 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     keys = [f"{c['ats']}:{c['token']}" for c in companies]
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        fetched = list(pool.map(fetcher, companies))
+    # Workday rate-limits hard (429s from GitHub's runners at 8 in parallel), so its boards go one at a time.
+    with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
+        futures = [(workday if c["ats"] == "workday" else pool).submit(fetcher, c) for c in companies]
+        fetched = [f.result() for f in futures]
     # A known board that suddenly returns no jobs is treated as failed, so its backlog does not re-alert later.
     fetched = [(None, "empty response") if jobs == [] and state.get(k) else (jobs, err)
                for k, (jobs, err) in zip(keys, fetched)]
