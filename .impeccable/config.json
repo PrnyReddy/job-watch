@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-14T17:24:10.893Z",
+        "reason": "The .list wrapper holds a table whose cells carry their own 10-12px padding."
+      }
+    ]
+  }
+}
