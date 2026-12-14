@@ -19,7 +19,7 @@ from pathlib import Path
 
 import yaml
 
-from job_watch.sources import fetch
+from job_watch.sources import fetch, resolve
 
 MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
@@ -109,16 +109,41 @@ def send_telegram(new_matches, token, chat_id):
             return
 
 
-def _fetch_one(company):
+def _call(fn, arg):
     try:
-        return fetch(company), None
+        return fn(arg), None
     except Exception as e:
         return None, f"{type(e).__name__}: {getattr(e, 'code', '') or e}"
 
 
-def run(root, fetcher=_fetch_one, env=os.environ):
+def _fetch_one(company):
+    return _call(fetch, company)
+
+
+def resolve_boards(companies, cache, resolver=resolve):
+    """Turn url-only entries into boards, resolving each url once and caching it. Returns (boards, cache, errors)."""
+    todo = [c for c in companies if not c.get("ats") and c["url"] not in cache]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        resolved = list(pool.map(lambda c: _call(resolver, c), todo))
+    errors = {}
+    for c, (r, err) in zip(todo, resolved):
+        if r:
+            cache[c["url"]] = {"ats": r["ats"], "token": r["token"]}
+        else:
+            errors[c["url"]] = err
+    urls = {c["url"] for c in companies if not c.get("ats")}
+    cache = {u: v for u, v in cache.items() if u in urls}
+    boards = [c if c.get("ats") else {"name": cache[c["url"]]["token"], **c, **cache[c["url"]]}
+              for c in companies if c.get("ats") or c["url"] in cache]
+    return boards, cache, errors
+
+
+def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     root = Path(root)
-    companies = yaml.safe_load((root / "companies.yaml").read_text())["companies"]
+    entries = yaml.safe_load((root / "companies.yaml").read_text())["companies"]
+    cache_path = root / "state/resolved.json"
+    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
+    companies, cache, unresolved = resolve_boards(entries, cache, resolver)
     filters = compile_filters(yaml.safe_load((root / "filters.yaml").read_text()))
     state_path, latest_path = root / "state/seen.json", root / "data/latest.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
@@ -133,6 +158,7 @@ def run(root, fetcher=_fetch_one, env=os.environ):
                for k, (jobs, err) in zip(keys, fetched)]
     results = {k: jobs for k, (jobs, _) in zip(keys, fetched)}
     failed = {k: err for k, (jobs, err) in zip(keys, fetched) if jobs is None}
+    failed.update(unresolved)
 
     new_state, new_jobs, seeded = diff(state, results)
     all_jobs = [j for jobs in results.values() if jobs for j in jobs]
@@ -141,11 +167,12 @@ def run(root, fetcher=_fetch_one, env=os.environ):
     new_matches = [j for j in matched if j["id"] in new_ids]
     latest = snapshot(matched, new_ids, prev, set(failed), now)
 
-    stats = {"boards": len(companies), "boards_ok": len(companies) - len(failed), "boards_failed": len(failed),
+    stats = {"boards": len(entries), "boards_ok": len(entries) - len(failed), "boards_failed": len(failed),
              "boards_seeded": len(seeded), "jobs_seen": len(all_jobs), "matches": len(latest),
              "new_matches": len(new_matches)}
     state_path.parent.mkdir(exist_ok=True)
     latest_path.parent.mkdir(exist_ok=True)
+    cache_path.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
     state_path.write_text(json.dumps(new_state, indent=1, sort_keys=True) + "\n")
     latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
                                       indent=1) + "\n")

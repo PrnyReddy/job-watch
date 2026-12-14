@@ -1,0 +1,366 @@
+{
+ "offers": [
+  {
+   "id": 2862974,
+   "title": "Sales Manager (Account Executives) - 100% Remote - North America",
+   "location": "Remote job",
+   "city": "Atlanta",
+   "country": "United States",
+   "locations": [
+    {
+     "id": 295826,
+     "name": "Atlanta",
+     "state": "Georgia",
+     "country": "United States",
+     "city": "Atlanta",
+     "translations": {
+      "en": {
+       "name": "Atlanta",
+       "city": "Atlanta",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "GA",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 253790,
+     "name": "Austin - US",
+     "state": "Texas",
+     "country": "United States",
+     "city": "Austin",
+     "translations": {
+      "en": {
+       "name": "Austin - US",
+       "city": "Austin",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "TX",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263619,
+     "name": "Birmingham - US",
+     "state": "Alabama",
+     "country": "United States",
+     "city": "Birmingham",
+     "translations": {
+      "en": {
+       "name": "Birmingham - US",
+       "city": "Birmingham",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "AL",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263620,
+     "name": "Charleston - US",
+     "state": "South Carolina",
+     "country": "United States",
+     "city": "Charleston",
+     "translations": {
+      "en": {
+       "name": "Charleston - US",
+       "city": "Charleston",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "SC",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263613,
+     "name": "Charlotte - US",
+     "state": "North Carolina",
+     "country": "United States",
+     "city": "Charlotte",
+     "translations": {
+      "en": {
+       "name": "Charlotte - US",
+       "city": "Charlotte",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "NC",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 253792,
+     "name": "Chicago - US",
+     "state": "Illinois",
+     "country": "United States",
+     "city": "Chicago",
+     "translations": {
+      "en": {
+       "name": "Chicago - US",
+       "city": "Chicago",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "IL",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263616,
+     "name": "Dallas - US",
+     "state": "Texas",
+     "country": "United States",
+     "city": "Dallas",
+     "translations": {
+      "en": {
+       "name": "Dallas - US",
+       "city": "Dallas",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "TX",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263617,
+     "name": "Houston - US",
+     "state": "Texas",
+     "country": "United States",
+     "city": "Houston",
+     "translations": {
+      "en": {
+       "name": "Houston - US",
+       "city": "Houston",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "TX",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 295509,
+     "name": "Indiana - US",
+     "state": "Indiana",
+     "country": "United States",
+     "city": "Indiana",
+     "translations": {
+      "en": {
+       "name": "Indiana - US",
+       "city": "Indiana",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "IN",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263614,
+     "name": "Kansas City - US",
+     "state": "Missouri",
+     "country": "United States",
+     "city": "Kansas City",
+     "translations": {
+      "en": {
+       "name": "Kansas City - US",
+       "city": "Kansas City",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "MO",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263621,
+     "name": "Miami - US",
+     "state": "Florida",
+     "country": "United States",
+     "city": "Miami",
+     "translations": {
+      "en": {
+       "name": "Miami - US",
+       "city": "Miami",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "FL",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263615,
+     "name": "Minneapolis - US",
+     "state": "Minnesota",
+     "country": "United States",
+     "city": "Minneapolis",
+     "translations": {
+      "en": {
+       "name": "Minneapolis - US",
+       "city": "Minneapolis",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "MN",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 263618,
+     "name": "Nashville - US",
+     "state": "Tennessee",
+     "country": "United States",
+     "city": "Nashville",
+     "translations": {
+      "en": {
+       "name": "Nashville - US",
+       "city": "Nashville",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "TN",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 300776,
+     "name": "New Jersey",
+     "state": "New Jersey",
+     "country": "United States",
+     "city": "Lyndhurst",
+     "translations": {
+      "en": {
+       "name": "New Jersey",
+       "city": "Lyndhurst",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "NJ",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    },
+    {
+     "id": 312261,
+     "name": "Orlando, Florida",
+     "state": "Florida",
+     "country": "United States",
+     "city": "Orlando",
+     "translations": {
+      "en": {
+       "name": "Orlando, Florida",
+       "city": "Orlando",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "US",
+     "state_code": "FL",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    }
+   ],
+   "careers_url": "https://careers.hostaway.com/o/sales-manager-account-executives-100-remote-north-america",
+   "published_at": "2026-12-10 12:42:17 UTC",
+   "updated_at": "2026-12-10 12:42:17 UTC",
+   "remote": true
+  },
+  {
+   "id": 2837171,
+   "title": "Director of Technical Support (Customer Care)- 100% Remote - Philippines",
+   "location": "Remote job",
+   "city": "Manila",
+   "country": "Philippines",
+   "locations": [
+    {
+     "id": 166024,
+     "name": "Philippines",
+     "state": "National Capital Region",
+     "country": "Philippines",
+     "city": "Manila",
+     "translations": {
+      "en": {
+       "name": "Philippines",
+       "city": "Manila",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "PH",
+     "state_code": "00",
+     "postal_code": null,
+     "street": null,
+     "note": null
+    }
+   ],
+   "careers_url": "https://careers.hostaway.com/o/director-of-technical-support-customer-care-100-remote-philippines",
+   "published_at": "2026-11-24 12:11:45 UTC",
+   "updated_at": "2026-12-11 17:41:57 UTC",
+   "remote": true
+  }
+ ]
+}

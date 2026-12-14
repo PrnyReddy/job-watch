@@ -4,12 +4,16 @@ Only official, unauthenticated job-board endpoints are used:
   Greenhouse  https://docs.greenhouse.io/job-board.html
   Lever       https://github.com/lever/postings-api
   Ashby       https://developers.ashbyhq.com/docs/public-job-posting-api
+  SmartRecruiters  https://developers.smartrecruiters.com/docs/posting-api
+  Recruitee   https://docs.recruitee.com/reference/offers
 """
 
 import gzip
 import json
+import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -20,6 +24,8 @@ URLS = {
     "lever": "https://api.lever.co/v0/postings/{token}?mode=json",
     "lever_eu": "https://api.eu.lever.co/v0/postings/{token}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{token}?includeCompensation=false",
+    "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}",
+    "recruitee": "https://{token}.recruitee.com/api/offers/",
 }
 
 
@@ -97,8 +103,103 @@ def normalize(company, raw):
             loc = _join(j.get("location"), *secondary, country)
             out.append(job(j["id"], j.get("title"), loc, j["jobUrl"], j.get("publishedAt"), None))
         return out
+    if ats == "smartrecruiters":
+        out = []
+        for j in raw["content"]:
+            loc = j.get("location") or {}
+            full = re.sub(r"(,\s*)+", ", ", loc.get("fullLocation") or "")  # "Hyderabad, , India"
+            country = "India" if loc.get("country") == "in" and "india" not in full.lower() else ""
+            remote = "Remote" if loc.get("remote") else ""
+            url = f"https://jobs.smartrecruiters.com/{token}/{j['id']}"
+            out.append(job(j["id"], j.get("name"), _join(full, country, remote), url,
+                           j.get("releasedDate"), None))
+        return out
+    if ats == "recruitee":
+        out = []
+        for j in raw["offers"]:
+            others = [x for l in j.get("locations") or [] for x in (l.get("name"), l.get("country"))]
+            loc = _join(j.get("location"), j.get("city"), j.get("country"), *others)
+            out.append(job(j["id"], j.get("title"), loc, j.get("careers_url"), j.get("published_at"), j.get("updated_at")))
+        return out
     raise ValueError(f"unknown ats {ats!r}")
 
 
 def fetch(company):
-    return normalize(company, get_json(URLS[company["ats"]].format(token=company["token"])))
+    url = URLS[company["ats"]]
+    if company["ats"] != "smartrecruiters":
+        return normalize(company, get_json(url.format(token=company["token"])))
+    content, offset = [], 0
+    while True:  # SmartRecruiters pages at 100 postings
+        page = get_json(url.format(token=company["token"], offset=offset))
+        content += page["content"]
+        offset += page["limit"]
+        if not page["content"] or offset >= page["totalFound"]:
+            return normalize(company, {"content": content})
+
+
+# A careers URL, or the HTML of a careers page that embeds or links its job board, names the board.
+BOARD_PATTERNS = [
+    (r"greenhouse\.io/embed/job_board(?:/js)?\?for=([\w-]+)", "greenhouse"),
+    (r"boards-api\.greenhouse\.io/v1/boards/([\w-]+)", "greenhouse"),
+    (r"(?:job-)?boards(?:\.eu)?\.greenhouse\.io/(?!embed\b)([\w-]+)", "greenhouse"),
+    (r"jobs\.eu\.lever\.co/([\w-]+)", "lever_eu"),
+    (r"jobs\.lever\.co/([\w-]+)", "lever"),
+    (r"jobs\.ashbyhq\.com/([\w.%-]+)", "ashby"),
+    (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
+    (r"//(?!www\.|app\.|api\.)([\w-]+)\.recruitee\.com", "recruitee"),
+]
+
+
+def find_board(text):
+    """First supported job board named in a URL or page. None if there is none."""
+    for pattern, ats in BOARD_PATTERNS:
+        if m := re.search(pattern, text):
+            return ats, m.group(1)
+    return None
+
+
+def get_text(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        body = resp.read()
+        if resp.headers.get("Content-Encoding") == "gzip":
+            body = gzip.decompress(body)
+        return body.decode("utf-8", "replace")
+
+
+def domain_slug(url):
+    """careers.swiggy.com -> swiggy, www.example.co.in -> example."""
+    labels = urllib.parse.urlsplit(url).hostname.split(".")
+    if len(labels) > 2 and labels[-2] in ("co", "com", "org", "net", "ac"):
+        labels = labels[:-1]
+    return labels[-2] if len(labels) > 1 else labels[0]
+
+
+def resolve(entry, get=get_text, fetcher=None):
+    """Fill in ats and token for an entry that gives only a careers page url.
+
+    Tries, in order: the url itself, the job-board links in the page's HTML, then the domain name
+    as a board name on each supported ATS's official API (the first one with open jobs wins).
+    """
+    if entry.get("ats"):
+        return entry
+    url = entry["url"]
+    found = find_board(url)
+    if not found:
+        try:
+            found = find_board(get(url))
+        except Exception:
+            found = None  # bot walls and JS-only pages are common; fall through to the domain guess
+    if not found:
+        slug = domain_slug(url)
+        for ats in ("greenhouse", "lever", "ashby", "smartrecruiters", "recruitee"):
+            try:
+                if (fetcher or fetch)({"ats": ats, "token": slug, "name": slug}):
+                    found = ats, slug
+                    break
+            except Exception:
+                continue
+    if not found:
+        raise ValueError("no supported job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee) found")
+    ats, token = found
+    return {**entry, "ats": ats, "token": token, "name": entry.get("name") or token}

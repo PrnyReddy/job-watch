@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 import yaml
 
+from job_watch import sources
 from job_watch.sources import normalize
 from job_watch.watch import compile_filters, diff, matches, run
 
@@ -187,3 +188,86 @@ def test_board_that_returns_empty_keeps_state_and_does_not_realert(repo):
     assert stats["boards_failed"] == 1
     assert json.loads((repo / "state/seen.json").read_text())["ashby:sarvam"]
     assert run(repo, ok, env={})["new_matches"] == 0
+
+
+# SmartRecruiters and Recruitee
+
+def test_normalize_smartrecruiters():
+    j = normalize({"name": "Swiggy", "ats": "smartrecruiters", "token": "Swiggy"}, raw("smartrecruiters"))[0]
+    assert j["id"] == "smartrecruiters:Swiggy:6000000001646034"
+    assert j["title"] == "Engineering Manager (Data Platform)"
+    assert j["location"] == "Bengaluru, KA, India"
+    assert j["url"] == "https://jobs.smartrecruiters.com/Swiggy/6000000001646034"
+
+
+def test_smartrecruiters_fetch_follows_pages(monkeypatch):
+    content = raw("smartrecruiters")["content"]
+    pages = {0: {"offset": 0, "limit": 1, "totalFound": 2, "content": content[:1]},
+             1: {"offset": 1, "limit": 1, "totalFound": 2, "content": content[1:]}}
+    monkeypatch.setattr(sources, "get_json", lambda url: pages[int(url.rsplit("offset=", 1)[1])])
+    jobs = sources.fetch({"name": "Swiggy", "ats": "smartrecruiters", "token": "Swiggy"})
+    assert len(jobs) == 2
+
+
+def test_normalize_recruitee():
+    jobs = normalize({"name": "Hostaway", "ats": "recruitee", "token": "hostaway"}, raw("recruitee"))
+    assert jobs[1]["id"] == "recruitee:hostaway:2837171"
+    assert jobs[1]["location"] == "Remote job; Manila; Philippines"
+    assert jobs[1]["url"].startswith("https://careers.hostaway.com/o/")
+
+
+# adding a company by its careers url
+
+@pytest.mark.parametrize("text,board", [
+    ("https://boards.greenhouse.io/cloudflare", ("greenhouse", "cloudflare")),
+    ("https://job-boards.eu.greenhouse.io/binance/jobs/5002667101", ("greenhouse", "binance")),
+    ('<script src="https://boards.greenhouse.io/embed/job_board/js?for=stripe">', ("greenhouse", "stripe")),
+    ("https://jobs.lever.co/paytm/abc", ("lever", "paytm")),
+    ("https://jobs.eu.lever.co/foo", ("lever_eu", "foo")),
+    ('<a href="https://jobs.ashbyhq.com/openai">', ("ashby", "openai")),
+    ("https://jobs.smartrecruiters.com/Swiggy/123", ("smartrecruiters", "Swiggy")),
+    ("https://hostaway.recruitee.com/o/x", ("recruitee", "hostaway")),
+    ("https://example.com/careers", None),
+])
+def test_find_board(text, board):
+    assert sources.find_board(text) == board
+
+
+def test_domain_slug():
+    assert sources.domain_slug("https://careers.swiggy.com/") == "swiggy"
+    assert sources.domain_slug("https://www.example.co.in/jobs") == "example"
+
+
+def test_resolve_order_url_then_page_then_domain_guess():
+    no_page = lambda url: "<html>no links</html>"  # noqa: E731
+    assert sources.resolve({"url": "https://jobs.lever.co/paytm"}, get=None)["ats"] == "lever"
+    page = lambda url: '<a href="https://jobs.ashbyhq.com/openai">Jobs</a>'  # noqa: E731
+    assert sources.resolve({"url": "https://openai.com/careers"}, get=page)["token"] == "openai"
+    guess = lambda c: [1] if c["ats"] == "smartrecruiters" else []  # noqa: E731
+    r = sources.resolve({"url": "https://careers.swiggy.com/", "name": "Swiggy"}, get=no_page, fetcher=guess)
+    assert (r["ats"], r["token"], r["name"]) == ("smartrecruiters", "swiggy", "Swiggy")
+    with pytest.raises(ValueError):
+        sources.resolve({"url": "https://www.flipkartcareers.com/"}, get=no_page, fetcher=lambda c: [])
+
+
+def test_url_entry_is_resolved_once_and_seeded(repo):
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [
+        GH, {"url": "https://careers.sarvam.ai/", "name": "Sarvam AI"}, {"url": "https://unknown.example/jobs"}]}))
+    calls = []
+
+    def resolver(c):
+        calls.append(c["url"])
+        if "sarvam" in c["url"]:
+            return {**c, "ats": "ashby", "token": "sarvam"}
+        raise ValueError("no supported job board")
+
+    stats = run(repo, fixture_fetcher(), env={}, resolver=resolver)
+    assert stats["boards"] == 3 and stats["boards_failed"] == 1 and stats["boards_seeded"] == 2
+    latest = json.loads((repo / "data/latest.json").read_text())
+    assert latest["matches"][0]["company"] == "Sarvam AI"
+    assert "https://unknown.example/jobs" in latest["failed"]
+    assert json.loads((repo / "state/resolved.json").read_text()) == {
+        "https://careers.sarvam.ai/": {"ats": "ashby", "token": "sarvam"}}
+    run(repo, fixture_fetcher(), env={}, resolver=resolver)
+    assert calls.count("https://careers.sarvam.ai/") == 1  # cached
+    assert calls.count("https://unknown.example/jobs") == 2  # failures are retried
