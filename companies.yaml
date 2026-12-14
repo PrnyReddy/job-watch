@@ -1,6 +1,16 @@
-# Companies to watch. ats is greenhouse, lever, lever_eu or ashby; token is the board name in the
-# job-board URL (boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>).
-# Every token below returned HTTP 200 with open jobs when this list was made (2026-12-13).
+# Companies to watch. Two ways to add one:
+#
+#   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
+#   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
+#
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters or recruitee. token is the board name in
+# the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
+# jobs.smartrecruiters.com/<token>, <token>.recruitee.com.
+# For a url entry, job-watch looks for a board in the url, then in the page's links, then tries the
+# domain name on each ATS's API. It caches what it finds in state/resolved.json. Pages that use
+# Workday or an in-house system are not supported and show up under "failed" in data/latest.json.
+#
+# Every board below returned HTTP 200 with open jobs when it was added (2026-12-13).
 companies:
   - {name: Adyen, ats: greenhouse, token: adyen}
   - {name: Agoda, ats: greenhouse, token: agoda}
@@ -11,14 +21,17 @@ companies:
   - {name: Anyscale, ats: ashby, token: anyscale}
   - {name: Aptos, ats: greenhouse, token: aptoslabs}
   - {name: Atlan, ats: ashby, token: atlan}
+  - {name: Binance, ats: greenhouse, token: binance}
   - {name: BitGo, ats: greenhouse, token: bitgo}
   - {name: Bitwarden, ats: greenhouse, token: bitwarden}
   - {name: Block, ats: greenhouse, token: block}
+  - {name: Bosch, ats: smartrecruiters, token: BoschGroup}
   - {name: Braze, ats: greenhouse, token: braze}
   - {name: Bybit, ats: greenhouse, token: bybit}
   - {name: Canonical, ats: greenhouse, token: canonical}
   - {name: Cerebras, ats: ashby, token: cerebras}
   - {name: ClickHouse, ats: ashby, token: clickhouse}
+  - {name: Cloudflare, ats: greenhouse, token: cloudflare}
   - {name: Cockroach Labs, ats: greenhouse, token: cockroachlabs}
   - {name: Cognition, ats: ashby, token: cognition}
   - {name: Cohere, ats: ashby, token: cohere}
@@ -40,13 +53,17 @@ companies:
   - {name: Elastic, ats: greenhouse, token: elastic}
   - {name: ElevenLabs, ats: ashby, token: elevenlabs}
   - {name: Ema, ats: ashby, token: ema}
+  - {name: Experian, ats: smartrecruiters, token: Experian}
   - {name: Factory, ats: ashby, token: factory}
   - {name: FamPay, ats: lever, token: fampay}
+  - {name: Fastly, ats: greenhouse, token: fastly}
   - {name: Figma, ats: greenhouse, token: figma}
   - {name: Fivetran, ats: greenhouse, token: fivetran}
+  - {name: Freshworks, ats: smartrecruiters, token: Freshworks}
   - {name: GitLab, ats: greenhouse, token: gitlab}
   - {name: Glance, ats: greenhouse, token: glance}
   - {name: Glean, ats: greenhouse, token: gleanwork}
+  - {name: Grab, ats: smartrecruiters, token: Grab}
   - {name: Grafana Labs, ats: greenhouse, token: grafanalabs}
   - {name: Groww, ats: greenhouse, token: groww}
   - {name: HackerRank, ats: greenhouse, token: hackerrank}
@@ -54,6 +71,7 @@ companies:
   - {name: Hevo Data, ats: lever, token: hevodata}
   - {name: Hex, ats: ashby, token: hex}
   - {name: HighRadius, ats: greenhouse, token: highradius}
+  - {name: Hostaway, ats: recruitee, token: hostaway}
   - {name: InMobi, ats: greenhouse, token: inmobi}
   - {name: Kong, ats: ashby, token: kong}
   - {name: Labelbox, ats: greenhouse, token: labelbox}
@@ -75,6 +93,7 @@ companies:
   - {name: Nebius, ats: greenhouse, token: nebius}
   - {name: Netskope, ats: greenhouse, token: netskope}
   - {name: New Relic, ats: greenhouse, token: newrelic}
+  - {name: NielsenIQ, ats: smartrecruiters, token: NielsenIQ}
   - {name: Notion, ats: ashby, token: notion}
   - {name: Observe.AI, ats: greenhouse, token: observeai}
   - {name: Okta, ats: greenhouse, token: okta}
@@ -94,6 +113,7 @@ companies:
   - {name: Replit, ats: ashby, token: replit}
   - {name: Rubrik, ats: greenhouse, token: rubrik}
   - {name: RunPod, ats: ashby, token: runpod}
+  - {name: Salesloft, ats: greenhouse, token: salesloft}
   - {name: Samsara, ats: greenhouse, token: samsara}
   - {name: Sardine, ats: ashby, token: sardine}
   - {name: Sarvam AI, ats: ashby, token: sarvam}
@@ -108,6 +128,7 @@ companies:
   - {name: Stripe, ats: greenhouse, token: stripe}
   - {name: Sumo Logic, ats: greenhouse, token: sumologic}
   - {name: Supabase, ats: ashby, token: supabase}
+  - {name: Swiggy, ats: smartrecruiters, token: Swiggy}
   - {name: Temporal, ats: ashby, token: temporal}
   - {name: Toast, ats: greenhouse, token: toast}
   - {name: Together AI, ats: greenhouse, token: togetherai}
@@ -116,6 +137,8 @@ companies:
   - {name: Turing, ats: greenhouse, token: turing}
   - {name: Twilio, ats: greenhouse, token: twilio}
   - {name: Vercel, ats: greenhouse, token: vercel}
+  - {name: Western Digital, ats: smartrecruiters, token: WesternDigital}
+  - {name: Wise, ats: smartrecruiters, token: Wise}
   - {name: Writer, ats: ashby, token: writer}
   - {name: Xendit, ats: greenhouse, token: xendit}
   - {name: Yugabyte, ats: greenhouse, token: yugabyte}
