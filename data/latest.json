@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-14T18:22:38+00:00",
+ "generated_at": "2026-12-14T18:27:16+00:00",
  "stats": {
-  "boards": 174,
-  "boards_ok": 137,
-  "boards_failed": 37,
-  "boards_seeded": 0,
-  "jobs_seen": 24673,
-  "matches": 428,
+  "boards": 183,
+  "boards_ok": 147,
+  "boards_failed": 36,
+  "boards_seeded": 9,
+  "jobs_seen": 24894,
+  "matches": 452,
   "new_matches": 0,
-  "jobs_in_locations": 7383
+  "jobs_in_locations": 7564
  },
  "failed": {
-  "workday:analogdevices.wd1/External": "HTTPError: 429",
-  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "HTTPError: 429",
   "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
@@ -50,6 +49,431 @@
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run"
  },
  "matches": [
+  {
+   "id": "keka:10decoders:149847",
+   "company": "10decoders",
+   "title": "Full Stack Developer (Fresher)",
+   "location": "Madurai; India",
+   "url": "https://10decoders.keka.com/careers/jobdetails/149847",
+   "posted": "2026-12-11T06:57:57.78Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:10decoders:136359",
+   "company": "10decoders",
+   "title": "Java Angular Full-Stack Engineer",
+   "location": "Chennai; India; Madurai",
+   "url": "https://10decoders.keka.com/careers/jobdetails/136359",
+   "posted": "2026-09-04T06:18:01.78Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:10decoders:141212",
+   "company": "10decoders",
+   "title": "Java Fullstack Developer",
+   "location": "Madurai; India; Chennai",
+   "url": "https://10decoders.keka.com/careers/jobdetails/141212",
+   "posted": "2026-12-11T15:05:20.46Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:10decoders:149848",
+   "company": "10decoders",
+   "title": "Junior AI Engineer (Fresher)",
+   "location": "Madurai; India",
+   "url": "https://10decoders.keka.com/careers/jobdetails/149848",
+   "posted": "2026-12-11T07:02:00.56Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:comprinno:138855",
+   "company": "Comprinno",
+   "title": "Data & AI Engineer",
+   "location": "Pune; India",
+   "url": "https://comprinno.keka.com/careers/jobdetails/138855",
+   "posted": "2026-05-08T13:29:27.253Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:comprinno:138854",
+   "company": "Comprinno",
+   "title": "Lead Data & AI Engineer",
+   "location": "Pune; India",
+   "url": "https://comprinno.keka.com/careers/jobdetails/138854",
+   "posted": "2026-05-08T13:25:20.61Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:comprinno:129907",
+   "company": "Comprinno",
+   "title": "Presales Engineer \u2013 Cloud & AI",
+   "location": "Bengaluru; India; Pune",
+   "url": "https://comprinno.keka.com/careers/jobdetails/129907",
+   "posted": "2026-02-26T10:07:26.843Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:comprinno:140691",
+   "company": "Comprinno",
+   "title": "Senior Data & AI Engineer",
+   "location": "Pune; India",
+   "url": "https://comprinno.keka.com/careers/jobdetails/140691",
+   "posted": "2026-05-15T09:20:33.99Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:ekacare:137121",
+   "company": "Eka Care",
+   "title": "Backend Developer",
+   "location": "Bengaluru; India",
+   "url": "https://ekacare.keka.com/careers/jobdetails/137121",
+   "posted": "2026-06-10T11:13:56.063Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:ekacare:163864",
+   "company": "Eka Care",
+   "title": "Backend Solution Engineer - SDE II",
+   "location": "Bengaluru; India",
+   "url": "https://ekacare.keka.com/careers/jobdetails/163864",
+   "posted": "2026-10-01T12:59:53.417Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:identixweb:98602",
+   "company": "Identixweb",
+   "title": "AI Engineer",
+   "location": "Surat; India",
+   "url": "https://identixweb.keka.com/careers/jobdetails/98602",
+   "posted": "2026-12-01T07:09:32.323Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:nurix:18025",
+   "company": "Nurix AI",
+   "title": "AI Engineer",
+   "location": "Bengaluru; India",
+   "url": "https://nurix.keka.com/careers/jobdetails/18025",
+   "posted": "2026-09-21T07:15:58.57Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:nurix:40634",
+   "company": "Nurix AI",
+   "title": "Machine Learning Engineer",
+   "location": "Benguluru; India",
+   "url": "https://nurix.keka.com/careers/jobdetails/40634",
+   "posted": "2026-07-10T06:27:39.56Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:115846",
+   "company": "Saarthee",
+   "title": "AI Developer Moveworks",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/115846",
+   "posted": "2026-09-04T12:25:28.333Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:82092",
+   "company": "Saarthee",
+   "title": "Azure AI Engineer",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/82092",
+   "posted": "2026-09-04T12:30:21.17Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:115797",
+   "company": "Saarthee",
+   "title": "Back-End Developer",
+   "location": "gurgaon; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/115797",
+   "posted": "2026-09-08T10:41:04.343Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:83664",
+   "company": "Saarthee",
+   "title": "Cloud AI Engineer",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/83664",
+   "posted": "2026-09-04T12:29:38.613Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:37210",
+   "company": "Saarthee",
+   "title": "Enterprise Lead / Enterprise Architect (AI & Analytics Platform)",
+   "location": "gurgaon; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/37210",
+   "posted": "2026-09-08T09:56:40.193Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:156374",
+   "company": "Saarthee",
+   "title": "Full Stack Developer",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/156374",
+   "posted": "2026-08-13T12:45:51.823Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:63935",
+   "company": "Saarthee",
+   "title": "GenAI Engineer",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/63935",
+   "posted": "2026-09-04T12:18:20.027Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:63563",
+   "company": "Saarthee",
+   "title": "ML Engineer",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/63563",
+   "posted": "2026-09-04T12:40:36.803Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:62480",
+   "company": "Saarthee",
+   "title": "Senior Platform Engineer (Python)",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/62480",
+   "posted": "2026-12-08T06:21:16.697Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:67792",
+   "company": "Saarthee",
+   "title": "Senior Software Engineer- Full Stack (Java + ReactJs)",
+   "location": "Bengaluru; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/67792",
+   "posted": "2026-09-22T11:10:42.087Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:saarthee:56875",
+   "company": "Saarthee",
+   "title": "Software Engineer - AI integratiion",
+   "location": "Gurugram; India",
+   "url": "https://saarthee.keka.com/careers/jobdetails/56875",
+   "posted": "2026-09-08T09:44:59.497Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:27:16+00:00",
+   "new": false
+  },
   {
    "company": "Cadence",
    "experience": null,
@@ -3860,15 +4284,15 @@
    "new": false
   },
   {
-   "company": "Analog Devices",
-   "experience": null,
    "id": "workday:analogdevices.wd1/External:R268120",
-   "location": "3 Locations; India",
-   "posted": "2026-11-20",
-   "source": "workday",
+   "company": "Analog Devices",
    "title": "Staff AI Data Engineer",
-   "updated": null,
+   "location": "3 Locations; India",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Staff-AI-Data-Engineer_R268120",
+   "posted": "2026-11-20",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Staff",
    "remote": false,
    "places": [],
@@ -3876,15 +4300,15 @@
    "new": false
   },
   {
-   "company": "athenahealth",
-   "experience": null,
    "id": "workday:athenahealth.wd1/External:R15746",
-   "location": "Bangalore - Whitefield India",
-   "posted": "2026-12-11",
-   "source": "workday",
+   "company": "athenahealth",
    "title": "Lead Member of Technical Staff- Full Stack",
-   "updated": null,
+   "location": "Bangalore - Whitefield India",
    "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Lead-Member-of-Technical-Staff--Full-Stack_R15746",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Lead+",
    "remote": false,
    "places": [
@@ -3894,15 +4318,15 @@
    "new": false
   },
   {
-   "company": "athenahealth",
-   "experience": null,
    "id": "workday:athenahealth.wd1/External:R15693-1",
-   "location": "Bangalore - Whitefield India",
-   "posted": "2026-11-25",
-   "source": "workday",
+   "company": "athenahealth",
    "title": "Senior Member of Technical Staff -Backend",
-   "updated": null,
+   "location": "Bangalore - Whitefield India",
    "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Senior-Member-of-Technical-Staff--Backend-_R15693-1",
+   "posted": "2026-11-25",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Senior",
    "remote": false,
    "places": [
@@ -3912,15 +4336,15 @@
    "new": false
   },
   {
-   "company": "athenahealth",
-   "experience": null,
    "id": "workday:athenahealth.wd1/External:R15749",
-   "location": "Bangalore - Whitefield India",
-   "posted": "2026-12-11",
-   "source": "workday",
+   "company": "athenahealth",
    "title": "Senior Member of Technical Staff- Back End",
-   "updated": null,
+   "location": "Bangalore - Whitefield India",
    "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Senior-Member-of-Technical-Staff--Back-End_R15749",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Senior",
    "remote": false,
    "places": [
