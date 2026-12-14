@@ -19,6 +19,7 @@ import html
 import json
 import re
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -157,7 +158,9 @@ def normalize(company, raw):
         out = []
         for p in raw:
             f = telegram_fields(p["text"], p["links"])
-            url = f["apply"] or f"https://t.me/{token}/{p['id']}"
+            if not f["apply"]:
+                continue  # chatter, promotions, or a job only reachable through a blog or a paywalled link page
+            url = f["apply"]
             out.append({**job(p["id"], f["role"], f["location"], url, p["date"], None, f["experience"]),
                         "company": f["company"] or name, "channel": token, "text": p["text"][:1500],
                         "post": f"https://t.me/{token}/{p['id']}", "board": f["board"]})
@@ -277,7 +280,8 @@ def telegram_posts(page):
             continue  # a photo or a poll with no text
         links = [html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', body.group(1))]
         text = re.sub(r"<br\s*/?>", "\n", body.group(1))
-        text = html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+        # NFKC turns the "𝐁𝐨𝐥𝐝" letters channels like into plain ones, so filters and search can read them.
+        text = unicodedata.normalize("NFKC", html.unescape(re.sub(r"<[^>]+>", "", text))).strip()
         posts.append({"id": int(m.group(1)), "date": date.group(1), "text": text, "links": links})
     return posts
 
@@ -288,8 +292,22 @@ def _field(text, names):
     return m and m.group(1).strip(" *_")
 
 
-NOT_JOB_LINKS = re.compile(r"//([\w-]+\.)?(t\.me|telegram\.(me|org)|whatsapp\.com|instagram\.com|youtube\.com|"
-                           r"youtu\.be|twitter\.com|x\.com|facebook\.com)/", re.I)
+# Links that never lead to a job: social sites, channel promos, link-in-bio pages, link shorteners that hide
+# where they go, and ad-heavy job blogs that sit between you and the company's own page.
+NOT_JOB_LINKS = re.compile(
+    r"//([\w-]+\.)?(t\.me|telegram\.(me|org)|whatsapp\.com|chat\.whatsapp\.com|instagram\.com|youtube\.com|youtu\.be|"
+    r"twitter\.com|x\.com|facebook\.com|fb\.me|threads\.net|discord\.(gg|com)|superprofile\.bio|linktr\.ee|"
+    r"topmate\.io|bit\.ly|rebrand\.ly|tinyurl\.com|cutt\.ly|shorturl\.at|lnkd\.in|artha\.link|jobsnet\.in|"
+    r"foundthejob\.com|freshershunt\.in|frontlinesmedia\.in|telegram\.dog|wa\.me|zoom\.us|meet\.google\.com|"
+    r"teams\.microsoft\.com|docs\.google\.com/(?!forms))(/|$)"
+    r"|linkedin\.com/(?!jobs/)", re.I)
+
+
+def _unwrap(url):
+    """LinkedIn's "safety/go" redirect carries the real link in its url parameter."""
+    if "linkedin.com/safety/go" in url:
+        return urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("url", [url])[0]
+    return url
 
 
 YEARS = re.compile(r"\b(\d{1,2}\s*(?:[-–]|to)\s*\d{1,2}|\d{1,2}\+?)\s*(?:years?|yrs?)\b", re.I)
@@ -315,7 +333,7 @@ def telegram_fields(text, links):
         location = _join(*found, "Remote" if re.search(r"\b(remote|work from home|wfh)\b", text, re.I) else "")
     exp = _field(text, "experience|exp|yoe|work experience|experience required") or ""
     m = YEARS.search(exp) or (None if exp else YEARS.search(text))  # "6 months" or "Freshers" is no year count
-    jobs = [l for l in links if not NOT_JOB_LINKS.search(l)]
+    jobs = [u for l in links if not NOT_JOB_LINKS.search(u := _unwrap(l)) and re.match(r"https?://[\w-]+\.[\w.-]+", u)]
     boards = [(l, b) for l in jobs if (b := find_board(l))]
     return {"company": company and re.sub(r"^\W+|\W+$", "", company)[:80] or None, "role": role[:160],
             "location": location or "", "experience": f"{m.group(1)} years" if m else None,

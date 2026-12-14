@@ -494,7 +494,26 @@ def test_telegram_posts_and_normalize():
     assert sf["post"] == "https://t.me/offcampus_phodenge/4233" and sf["source"] == "telegram"
     pl = jobs["telegram:offcampus_phodenge:4236"]
     assert (pl["company"], pl["title"], pl["experience"]) == ("Pluang", "SDE 1", "0-1 years")
-    assert jobs["telegram:offcampus_phodenge:4235"]["company"] == "Off Campus Phodenge"  # no company named
+    assert "telegram:offcampus_phodenge:4235" not in jobs  # its only link is a bit.ly short link
+    assert "telegram:offcampus_phodenge:4215" not in jobs  # a promotion with no job link
+
+
+@pytest.mark.parametrize("links, apply", [
+    (["https://superprofile.bio/vig/x", "https://www.instagram.com/acme"], None),
+    (["https://jobsnet.in/acme-hiring", "https://lnkd.in/abc"], None),
+    (["https://www.linkedin.com/company/acme", "https://docs.google.com/forms/d/e/abc/viewform"],
+     "https://docs.google.com/forms/d/e/abc/viewform"),
+    (["https://www.linkedin.com/safety/go/?url=https%3A%2F%2Facme.com%2Fcareers%2F42&trk=x"], "https://acme.com/careers/42"),
+    (["https://www.linkedin.com/jobs/view/123/"], "https://www.linkedin.com/jobs/view/123/"),
+])
+def test_telegram_apply_link_skips_social_promo_and_blog_links(links, apply):
+    assert sources.telegram_fields("Hiring: ML Engineer", links)["apply"] == apply
+
+
+def test_telegram_text_plain_letters():
+    page = ('<div class="tgme_widget_message_wrap"><div data-post="c/7"><div class="tgme_widget_message_text js-x" dir="auto">'
+            '𝐖𝐞 𝐚𝐫𝐞 𝐡𝐢𝐫𝐢𝐧𝐠: AI Engineer</div><time datetime="2026-12-14T10:00:00+00:00"></time></div></div>')
+    assert sources.telegram_posts(page)[0]["text"] == "We are hiring: AI Engineer"
 
 
 @pytest.mark.parametrize("text, company, role, exp", [
