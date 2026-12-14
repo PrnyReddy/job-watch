@@ -3,7 +3,7 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka or workday. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka, workday or telegram. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
 # jobs.smartrecruiters.com/<token>, <token>.recruitee.com, <token>.keka.com. For Workday it is <tenant>.<wdN>/<site>, from
 # <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
@@ -207,3 +207,12 @@ companies:
   - {name: Zscaler, ats: greenhouse, token: zscaler}
   - {name: "Postman", ats: workday, token: "postman.wd108/careers"}
   - {name: "AIVOX", ats: zoho, token: "aivox.zohorecruit.com"}
+  # Public Telegram channels: each post becomes a job, read from the channel's web preview at t.me/s/<token>.
+  - {name: "AI Jobs", ats: telegram, token: AiIndiaJobs}
+  - {name: "Off Campus Phodenge", ats: telegram, token: offcampus_phodenge}
+  - {name: "PLACEMENTLELO", ats: telegram, token: PLACEMENTLELO}
+  - {name: "Data Science Jobs", ats: telegram, token: datasciencej}
+  - {name: "jobspython", ats: telegram, token: jobspython}
+  - {name: "Coding Master", ats: telegram, token: codingmaster52}
+  - {name: "Campus Drive Jobs", ats: telegram, token: campusdrivejobs}
+  - {name: "Found The Job", ats: telegram, token: foundthejob}

@@ -238,6 +238,18 @@
   .bars .track-bar i { display: block; height: 100%; width: var(--v); background: var(--accent); border-radius: 999px;
     transition: width .4s var(--ease); }
 
+  /* ---------- channels ---------- */
+  .suggest { margin: 14px 24px 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  .suggest summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--text-2); }
+  .suggest ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .suggest li { display: flex; align-items: center; gap: 10px; min-height: 32px; font-size: 13px; }
+  .suggest li .muted { flex: 1; min-width: 0; font-size: 12.5px; }
+  .suggest li b { flex: none; max-width: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 550; }
+  .pane .post { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; color: var(--text-2);
+    max-height: 420px; overflow-y: auto; padding: 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .facts a { color: var(--accent-2); }
+  .facts a:hover { text-decoration: underline; }
+
   /* ---------- job details pane ---------- */
   .row { cursor: pointer; scroll-margin: 110px 0 24px; }
   .row.cur { background: var(--accent-bg); }
@@ -318,6 +330,7 @@
     .trow .tsub { display: flex; gap: 8px; flex-wrap: wrap; width: 100%; margin-top: 2px; font-size: 12.5px; color: var(--text-3); }
     .trow .tsub b { color: var(--text-2); font-weight: 550; }
     .footnote { padding: 20px 14px; }
+    .suggest { margin: 12px 14px 0; }
     details.failed { margin: 26px 14px 0; }
     details.failed ul { columns: 1; }
   }
@@ -343,6 +356,7 @@
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 3 3 7.5z"/><path d="m10 13.5 4.5-4.5"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
 </svg>
 
@@ -357,6 +371,7 @@
       <button type="button" data-view="new"><svg class="i"><use href="#i-spark"/></svg>New<span class="new-dot" id="newDot" hidden></span><span class="n" id="n-new"></span></button>
       <button type="button" data-view="match"><svg class="i"><use href="#i-target"/></svg>Matches<span class="n" id="n-match"></span></button>
       <button type="button" data-view="all"><svg class="i"><use href="#i-map"/></svg>All in my cities<span class="n" id="n-all"></span></button>
+      <button type="button" data-view="channels"><svg class="i"><use href="#i-send"/></svg>Channels<span class="n" id="n-channels"></span></button>
       <h2>Applications</h2>
       <button type="button" data-view="tracker" id="nav-tracker"><svg class="i"><use href="#i-layers"/></svg>Tracker<span class="n" id="n-tracker"></span></button>
       <div id="stageNav"></div>
@@ -393,6 +408,7 @@
           <button class="clear" id="reset" type="button" hidden>Clear filters</button>
         </div>
       </div>
+      <details class="suggest" id="suggestBox" open hidden><summary id="suggestSummary"></summary><ul id="suggest"></ul></details>
       <div id="list"></div>
       <button class="btn more" id="more" type="button" hidden>Show more</button>
       <details class="failed" id="failedBox" hidden><summary id="failedSummary"></summary><ul id="failed"></ul></details>
@@ -470,8 +486,9 @@ const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not state
 const PLACES = ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Chennai", "Gurugram", "Noida", "Delhi", "Kolkata",
   "Ahmedabad", "Kochi", "Coimbatore", "Remote", "APAC", "Worldwide", "Other India"];
 const SITE_NAMES = { greenhouse: "Greenhouse", lever: "Lever", lever_eu: "Lever EU", ashby: "Ashby",
-  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit", keka: "Keka" };
-const VIEW_TITLES = { new: "New", match: "Matches", all: "All in my cities" };
+  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit", keka: "Keka", telegram: "Telegram" };
+const VIEW_TITLES = { new: "New", match: "Matches", all: "All in my cities", channels: "Channels" };
+const VIEWS = Object.keys(VIEW_TITLES);
 const PAGE = 150;
 const EASE = "cubic-bezier(0.16, 1, 0.3, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
@@ -606,7 +623,8 @@ function filtered() {
   const q = $("q").value.trim().toLowerCase(), co = $("company").value, age = +$("age").value, hide = $("hideTracked").checked;
   const since = age ? Date.now() - age * 864e5 : 0;
   const base = data.jobs.filter(j =>
-    (view === "all" || j.match) && (view !== "new" || j.new) && (!co || j.company === co) &&
+    (view === "all" || view === "channels" || j.match) && (view !== "new" || j.new) &&
+    (view !== "channels" || j.source === "telegram") && (!co || j.company === co) &&
     (!since || Date.parse(j.first_seen) >= since) && (!hide || !tracker[j.id]) &&
     (!q || `${j.company} ${j.title} ${j.location}`.toLowerCase().includes(q)));
   // Each menu's counts apply every other filter, so a count says what choosing it would show.
@@ -763,6 +781,7 @@ function render({ enter = false } = {}) {
         { duration: 240, delay: i * 12, fill: "backwards" }));
   }
   renderPulse(rows, counts);
+  renderSuggest();
   if (paneId) renderPane();
   $("more").hidden = rows.length <= shown;
   $("more").textContent = `Show ${Math.min(PAGE, rows.length - shown).toLocaleString()} more`;
@@ -824,6 +843,32 @@ function renderPulse(rows, counts) {
   box.replaceChildren(seen, stats, levels);
 }
 
+// Job boards that channel posts link to and that job-watch does not watch yet.
+function renderSuggest() {
+  const list = data.suggest || [], box = $("suggestBox");
+  box.hidden = view !== "channels" || !list.length;
+  if (box.hidden) return;
+  $("suggestSummary").textContent = `${list.length} job board${list.length === 1 ? "" : "s"} in these posts ${list.length === 1 ? "is" : "are"} not watched yet`;
+  $("suggest").replaceChildren(...list.map(x => {
+    const li = el("li"), [ats] = x.board.split(":");
+    li.append(avatar(x.company), el("b", x.company), el("span", `${site(ats)} · from ${x.channel}`, { className: "muted" }));
+    if (REPO) {
+      const b = el("button", "Add", { type: "button", className: "btn" });
+      b.prepend(icon("plus"));
+      b.onclick = () => {
+        const f = $("addCompanyForm");
+        f.elements.url.value = x.url; f.elements.name.value = x.company;
+        $("addDialog").showModal();
+      };
+      li.append(b);
+    } else {
+      const url = safeUrl(x.url);
+      if (url) li.append(el("a", "Open", { className: "btn quiet", href: url, target: "_blank", rel: "noopener" }));
+    }
+    return li;
+  }));
+}
+
 // ---------- job details pane ----------
 function openPane(id) {
   const was = paneId;
@@ -869,9 +914,10 @@ function renderPane() {
   if (!j.match) tags.append(el("span", "Outside filters", { className: "tag out" }));
 
   const actions = el("div", null, { className: "pane-actions" });
-  const url = safeUrl(j.url);
+  const url = safeUrl(j.url), post = safeUrl(j.post);
   if (url) {
-    const go = el("a", "Open posting", { className: "btn primary", href: url, target: "_blank", rel: "noopener" });
+    const go = el("a", post && url !== post ? "Open apply link" : post ? "Open post" : "Open posting",
+      { className: "btn primary", href: url, target: "_blank", rel: "noopener" });
     go.prepend(icon("out"));
     actions.append(go);
   }
@@ -895,13 +941,21 @@ function renderPane() {
   const facts = el("dl", null, { className: "facts" });
   for (const [k, v] of [["Location", j.location || "Not given"], ["Cities", place(j).join(", ")],
     ["Experience", j.experience || "Not given"], ["Level", j.level === "Not stated" ? "Not stated" : `${j.level} (guessed)`],
-    ["First seen", when(j.first_seen)], ["Posted", when(j.posted)], ["Job site", site(j.source)],
-    ["Your filters", j.match ? "Matches" : "Outside them"]])
-    facts.append(el("dt", k), el("dd", v));
+    ["First seen", when(j.first_seen)], ["Posted", when(j.posted)],
+    j.post ? ["Channel", el("a", `${j.channel} on Telegram`, { href: post, target: "_blank", rel: "noopener" })] : ["Job site", site(j.source)],
+    ["Your filters", j.match ? "Matches" : "Outside them"]]) {
+    const dd = el("dd");
+    dd.append(v);
+    facts.append(el("dt", k), dd);
+  }
 
   const others = data.jobs.filter(o => o.company === j.company && o.id !== j.id)
     .sort((a, b) => (b.match - a.match) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   const parts = [head, h, ...(tags.childElementCount ? [tags] : []), actions, facts];
+  if (j.text) {  // a channel post is its own description
+    const h3 = el("h3", "Post");
+    parts.push(h3, el("p", j.text, { className: "post" }));
+  }
   if (others.length) {
     const h3 = el("h3", `More at ${j.company}`);
     h3.append(el("span", others.length.toLocaleString(), { className: "n" }));
@@ -1012,7 +1066,7 @@ function trackRow(id, t) {
   const li = el("li", null, { className: "trow" });
   li.dataset.id = id;
   // A tracked job that left its board fades: still yours, no longer open.
-  const gone = data.generated_at && j.source in SITE_NAMES && !byId.has(id);
+  const gone = data.generated_at && j.source in SITE_NAMES && j.source !== "telegram" && !byId.has(id);
   li.classList.toggle("gone", !!gone);
   const ss = el("label", null, { className: "statussel", title: `Status: ${t.status}` });
   const select = el("select");
@@ -1172,7 +1226,7 @@ $("list").replaceChildren(...Array.from({ length: 10 }, (_, i) => {
 
 const p = load(PREFS, {});
 const hashView = location.hash.slice(1);
-view = ["new", "all", "match"].includes(hashView) ? hashView : (["new", "all", "match"].includes(p.view) ? p.view : "match");
+view = VIEWS.includes(hashView) ? hashView : (VIEWS.includes(p.view) ? p.view : "match");
 showView(hashView === "tracker" ? "tracker" : view, true);
 
 fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then(d => {
@@ -1184,6 +1238,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   $("newDot").hidden = !fresh;
   $("n-match").textContent = matches.length.toLocaleString();
   $("n-all").textContent = d.jobs.length.toLocaleString();
+  $("n-channels").textContent = d.jobs.filter(j => j.source === "telegram").length.toLocaleString() || "";
   const hours = (Date.now() - Date.parse(d.generated_at)) / 36e5;
   $("status").className = `status${hours > 3 ? " stale" : ""}`;
   $("status").title = new Date(d.generated_at).toLocaleString();
