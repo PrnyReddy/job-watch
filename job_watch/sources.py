@@ -145,9 +145,10 @@ def normalize(company, raw):
         out = []
         for j in raw:
             loc = _join(*[x for l in j.get("jobLocations") or [] for x in (l.get("city"), l.get("countryName"))])
-            exp = (j.get("experience") or "").strip()
+            # "4-6", "5+ Years", "4 to 5 years", "0–1 year"; anything else ("Fresher") is left out
+            m = re.fullmatch(r"(\d+\s*(?:[-–]|to)\s*\d+|\d+\+?)\s*(?:years?|yrs?)?", (j.get("experience") or "").strip(), re.I)
             out.append(job(j["id"], j.get("title"), loc, f"https://{token}.keka.com/careers/jobdetails/{j['id']}",
-                           j.get("publishedOn"), None, f"{exp} years" if re.fullmatch(r"\d+\s*-\s*\d+|\d+\+?", exp) else None))
+                           j.get("publishedOn"), None, f"{m.group(1)} years" if m else None))
         return out
     if ats == "workday":
         host, site = _workday(token)

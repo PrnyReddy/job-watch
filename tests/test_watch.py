@@ -473,3 +473,6 @@ def test_keka_jobs_and_normalize():
     assert sources.find_board("https://cdn.keka.com/careers/v/2026/") is None
     with pytest.raises(ValueError):
         sources.keka_jobs("acme", get=lambda url: "<html>nothing</html>")
+    exp = [normalize({"name": "K", "ats": "keka", "token": "k"}, [{"id": 1, "experience": e}])[0]["experience"]
+           for e in ("5+ Years", "4 to 5 years", "0–1 year", "12 - 16 Yrs", "Fresher")]
+    assert exp == ["5+ years", "4 to 5 years", "0–1 years", "12 - 16 years", None]
