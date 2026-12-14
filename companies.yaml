@@ -234,3 +234,4 @@ companies:
   - {name: "IT Referral Jobs", ats: telegram, token: itreferral_jobs}
   # Himalayas: remote jobs open to India, from its public search API. The token is the searches, comma-separated.
   - {name: "Himalayas (remote)", ats: himalayas, token: "machine learning, AI engineer, LLM, backend, full stack"}
+  - {name: "cursor", ats: ashby, token: "cursor"}
