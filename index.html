@@ -578,10 +578,12 @@ function trackButton(j) {
   b.onclick = () => {
     if (tracker[j.id]) return showView("tracker");
     const from = b.getBoundingClientRect();
+    const all = [...document.querySelectorAll("#list .track")], next = all[all.indexOf(b) + 1]?.dataset.id;
     tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() };
     save(); render();
-    // Re-rendering replaced the button; keep keyboard focus where it was.
-    document.querySelector(`#list .track[data-id="${CSS.escape(j.id)}"]`)?.focus({ preventScroll: true });
+    // Re-rendering replaced the button; keep keyboard focus there, or on the next job if "Hide tracked" removed this row.
+    const btn = id => id && document.querySelector(`#list .track[data-id="${CSS.escape(id)}"]`);
+    (btn(j.id) || btn(next) || $("q")).focus({ preventScroll: true });
     flyToTracker(from);
   };
   return b;
