@@ -39,18 +39,53 @@ def compile_filters(cfg):
     }
 
 
-def matches(job, f):
-    title, loc = job["title"], job["location"] or ""
+def title_ok(job, f):
+    title = job["title"]
     if not f["include"].search(title):
         return False
     if f["require"] and not f["require"].search(title):
         return False
-    if f["exclude"] and f["exclude"].search(title):
-        return False
+    return not (f["exclude"] and f["exclude"].search(title))
+
+
+def location_ok(job, f):
+    loc = job["location"] or ""
     if f["locations"].search(loc):
         return True
     # "Remote" with no region usually means US-only, so it is opt-in.
     return bool(f["bare_remote"] and re.fullmatch(r"\s*remote\s*", loc, re.I))
+
+
+def matches(job, f):
+    return title_ok(job, f) and location_ok(job, f)
+
+
+# Level is a guess from the title: few boards publish experience, and none in the same way. First rule wins.
+LEVELS = [
+    ("Intern", r"\b(intern|internship|trainee|apprentice)\b"),
+    ("Lead+", r"\b(principal|lead|architect|distinguished|fellow|head|director|manager|vp)\b"),
+    ("Staff", r"(?<!technical )\bstaff\b"),
+    ("Senior", r"\b(senior|sr)\b|\b(iii|3|iv|4)\s*(\)|$|,|-)"),
+    ("Entry", r"\b(junior|jr|entry|graduate|grad|fresher|associate)\b|\b(i|1)\s*(\)|$|,|-)"),
+    ("Mid", r"\b(ii|2)\s*(\)|$|,|-)|\bmid\b"),
+]
+LEVELS = [(name, re.compile(rx, re.I)) for name, rx in LEVELS]
+REMOTE = re.compile(r"\b(remote|virtual|home based|work from home|anywhere|worldwide)\b", re.I)
+PLACES = [
+    ("Bengaluru", r"bengaluru|bangalore|\bblr\b"), ("Hyderabad", r"hyderabad"), ("Pune", r"pune"),
+    ("Mumbai", r"mumbai"), ("Chennai", r"chennai"), ("Gurugram", r"gurugram|gurgaon"), ("Noida", r"noida"),
+    ("Delhi", r"delhi|\bncr\b"), ("Kolkata", r"kolkata"), ("Ahmedabad", r"ahmedabad"), ("Kochi", r"kochi"),
+    ("Coimbatore", r"coimbatore"), ("APAC", r"\bapac\b|asia"), ("Worldwide", r"worldwide|anywhere|global"),
+]
+PLACES = [(name, re.compile(rx, re.I)) for name, rx in PLACES]
+
+
+def enrich(job):
+    """Add the fields the portal filters on: level, remote and places."""
+    title, loc = job["title"], job["location"] or ""
+    level = next((name for name, rx in LEVELS if rx.search(title)), "Not stated")
+    places = [name for name, rx in PLACES if rx.search(loc)]
+    return {**job, "level": level, "remote": bool(REMOTE.search(loc)), "places": places}
 
 
 def diff(state, results):
@@ -163,20 +198,30 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
 
     new_state, new_jobs, seeded = diff(state, results)
     all_jobs = [j for jobs in results.values() if jobs for j in jobs]
-    matched = [j for j in all_jobs if matches(j, filters)]
+    located = [enrich(j) for j in all_jobs if location_ok(j, filters)]
+    matched = [j for j in located if title_ok(j, filters)]
     new_ids = {j["id"] for j in new_jobs}
     new_matches = [j for j in matched if j["id"] in new_ids]
     latest = snapshot(matched, new_ids, prev, set(failed), now)
+    jobs_path = root / "data/jobs.json"
+    prev_jobs = json.loads(jobs_path.read_text())["jobs"] if jobs_path.exists() else []
+    match_ids = {m["id"] for m in latest}
+    in_locations = [{**j, "match": j["id"] in match_ids}
+                    for j in snapshot(located, new_ids, prev_jobs, set(failed), now)]
 
     stats = {"boards": len(entries), "boards_ok": len(entries) - len(failed), "boards_failed": len(failed),
              "boards_seeded": len(seeded), "jobs_seen": len(all_jobs), "matches": len(latest),
-             "new_matches": len(new_matches)}
+             "new_matches": len(new_matches), "jobs_in_locations": len(in_locations)}
     state_path.parent.mkdir(exist_ok=True)
     latest_path.parent.mkdir(exist_ok=True)
     cache_path.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
     state_path.write_text(json.dumps(new_state, indent=1, sort_keys=True) + "\n")
     latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
                                       indent=1) + "\n")
+    # Every job in your locations, any title, for the portal. One job per line keeps the hourly diff small.
+    jobs_path.write_text('{"generated_at": %s, "stats": %s, "failed": %s, "jobs": [\n%s\n]}\n' % (
+        json.dumps(now), json.dumps(stats), json.dumps(failed),
+        ",\n".join(json.dumps(j, ensure_ascii=False) for j in in_locations)))
 
     out = root / "out"
     out.mkdir(exist_ok=True)

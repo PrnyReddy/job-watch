@@ -7,7 +7,7 @@ import yaml
 
 from job_watch import sources
 from job_watch.sources import normalize
-from job_watch.watch import compile_filters, diff, matches, run
+from job_watch.watch import compile_filters, diff, enrich, matches, run
 
 ROOT = Path(__file__).parent.parent
 FIX = Path(__file__).parent / "fixtures"
@@ -271,3 +271,86 @@ def test_url_entry_is_resolved_once_and_seeded(repo):
     run(repo, fixture_fetcher(), env={}, resolver=resolver)
     assert calls.count("https://careers.sarvam.ai/") == 1  # cached
     assert calls.count("https://unknown.example/jobs") == 2  # failures are retried
+
+
+# Workday
+
+WD = {"name": "NVIDIA", "ats": "workday", "token": "nvidia.wd5/NVIDIAExternalCareerSite"}
+
+
+def test_normalize_workday_marks_india_filtered_boards():
+    data = raw("workday")
+    j = normalize(WD, data)[1]
+    assert j["id"] == "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2012342"
+    assert j["location"] == "3 Locations"
+    assert j["url"] == ("https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+                        "/job/Israel-Yokneam/Senior-HPC-and-AI-Cluster-Administrator_JR2012342")
+    assert normalize(WD, {**data, "india": True})[1]["location"] == "3 Locations; India"
+
+
+def test_workday_posted_is_approximate_date():
+    from datetime import date
+    today = date(2026, 12, 14)
+    assert sources._workday_posted("Posted Today", today) == "2026-12-14"
+    assert sources._workday_posted("Posted Yesterday", today) == "2026-12-13"
+    assert sources._workday_posted("Posted 30+ Days Ago", today) == "2026-11-14"
+
+
+def test_india_facet_prefers_country_then_falls_back_to_cities():
+    facets = raw("workday")["facets"]
+    assert sources._india_facet(facets) == {"locationHierarchy1": ["2fcb99c455831013ea52b82135ba3266"]}
+    cities = [{"facetParameter": "locationMainGroup", "values": [{"facetParameter": "locations", "values": [
+        {"descriptor": "IND-Bangalore Electronic City - S1", "id": "a"}, {"descriptor": "Pune, India", "id": "b"},
+        {"descriptor": "Indianapolis, IN", "id": "c"}]}]}]
+    assert sources._india_facet(cities) == {"locations": ["a", "b"]}
+    assert sources._india_facet([]) == {}
+
+
+def test_workday_fetch_pages_with_india_filter(monkeypatch):
+    posts = raw("workday")["jobPostings"]
+    calls = []
+
+    def fake(url, body=None, **kw):
+        calls.append(body)
+        if not body["appliedFacets"]:
+            return raw("workday")
+        page = posts[body["offset"]:body["offset"] + 1]
+        return {"total": 2 if body["offset"] == 0 else 0, "jobPostings": page}
+
+    monkeypatch.setattr(sources, "get_json", fake)
+    monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+    jobs = sources.fetch_workday(WD)
+    assert calls[1]["appliedFacets"] == {"locationHierarchy1": ["2fcb99c455831013ea52b82135ba3266"]}
+    assert len(jobs) == 1 and jobs[0]["location"] == "India, Bengaluru"  # page size 20, total 2: one page
+
+
+def test_find_board_workday():
+    assert sources.find_board("https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/x") == (
+        "workday", "nvidia.wd5/NVIDIAExternalCareerSite")
+
+
+# portal fields
+
+@pytest.mark.parametrize("title,level", [
+    ("Software Engineer II", "Mid"), ("SDE 2, API Platform", "Mid"), ("Senior Backend Engineer", "Senior"),
+    ("Engineer III, Platform", "Senior"), ("Staff AI Engineer", "Staff"), ("Member of Technical Staff", "Not stated"),
+    ("Associate Software Engineer", "Entry"), ("Software Engineer I", "Entry"), ("Lead Software Engineer", "Lead+"),
+    ("Machine Learning Intern", "Intern"), ("Software Engineer, AI", "Not stated"),
+])
+def test_level_from_title(title, level):
+    assert enrich(job(title))["level"] == level
+
+
+def test_enrich_remote_and_places():
+    j = enrich(job("x", "Remote - India; Gurgaon; Bangalore"))
+    assert j["remote"] is True and j["places"] == ["Bengaluru", "Gurugram"]
+
+
+def test_jobs_json_lists_every_job_in_locations_with_match_flag(repo):
+    run(repo, fixture_fetcher({"anthropic": [job("Recruiter", "Pune, India", id="greenhouse:anthropic:7")]}), env={})
+    text = (repo / "data/jobs.json").read_text()
+    jobs = {j["id"]: j for j in json.loads(text)["jobs"]}
+    assert jobs["greenhouse:anthropic:7"]["match"] is False
+    assert jobs["ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2"]["match"] is True
+    assert "lever:levelai:5f299aa0-d358-43ae-a2a4-58b9ac1d426d" not in jobs  # Bay Area: outside locations
+    assert len(text.splitlines()) == len(jobs) + 2  # one job per line
