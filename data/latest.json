@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T22:57:59+00:00",
+ "generated_at": "2026-12-14T23:10:47+00:00",
  "stats": {
-  "boards": 212,
+  "boards": 213,
   "boards_ok": 170,
-  "boards_failed": 42,
-  "boards_seeded": 6,
-  "jobs_seen": 25494,
+  "boards_failed": 43,
+  "boards_seeded": 0,
+  "jobs_seen": 25488,
   "matches": 613,
   "new_matches": 0,
   "jobs_in_locations": 8588
@@ -52,7 +52,8 @@
   "workday:visa.wd5/Visa_Early_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run"
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
   {
