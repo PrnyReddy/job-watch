@@ -1,22 +1,21 @@
 {
- "generated_at": "2026-12-14T18:31:06+00:00",
+ "generated_at": "2026-12-14T18:37:35+00:00",
  "stats": {
-  "boards": 183,
-  "boards_ok": 145,
-  "boards_failed": 38,
-  "boards_seeded": 0,
-  "jobs_seen": 24652,
-  "matches": 452,
+  "boards": 194,
+  "boards_ok": 158,
+  "boards_failed": 36,
+  "boards_seeded": 11,
+  "jobs_seen": 25353,
+  "matches": 481,
   "new_matches": 0,
-  "jobs_in_locations": 7558
+  "jobs_in_locations": 7797
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
   "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ciena.wd5/Careers": "HTTPError: 429",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
@@ -37,7 +36,6 @@
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "lever:paytm": "TimeoutError: The read operation timed out",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
@@ -51,6 +49,527 @@
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run"
  },
  "matches": [
+  {
+   "id": "keka:amantya:96873",
+   "company": "Amantya Technologies",
+   "title": "Software Engineer-Java Backend Stack",
+   "location": "New Delhi; India",
+   "url": "https://amantya.keka.com/careers/jobdetails/96873",
+   "posted": "2026-11-30T05:54:09.637Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Delhi"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:ceremorphictechnologies:19646",
+   "company": "Ceremorphic",
+   "title": "Machine Learning Algorithm Engineer",
+   "location": "Hyderabad",
+   "url": "https://ceremorphictechnologies.keka.com/careers/jobdetails/19646",
+   "posted": "2022-05-13T10:49:01.1Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:ceremorphictechnologies:19644",
+   "company": "Ceremorphic",
+   "title": "Machine Learning Compiler Engineer",
+   "location": "Hyderabad",
+   "url": "https://ceremorphictechnologies.keka.com/careers/jobdetails/19644",
+   "posted": "2022-05-13T10:50:37.953Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:coditude:169126",
+   "company": "Coditude",
+   "title": "AI / AI Engineering Lead",
+   "location": "Pune; India",
+   "url": "https://coditude.keka.com/careers/jobdetails/169126",
+   "posted": "2026-11-04T10:28:36.353Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5+ years",
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:coditude:172989",
+   "company": "Coditude",
+   "title": "Cloud Platform and Integration Engineer (Azure, DevOps, Java, SQL)",
+   "location": "Pune; India",
+   "url": "https://coditude.keka.com/careers/jobdetails/172989",
+   "posted": "2026-12-07T06:02:41.527Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:coditude:167363",
+   "company": "Coditude",
+   "title": "Senior AI Engineer, Knowledge Graph & GenAI",
+   "location": "Pune; India",
+   "url": "https://coditude.keka.com/careers/jobdetails/167363",
+   "posted": "2026-10-21T12:01:37.22Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "6-10 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fairdealmarket:172813",
+   "company": "Fairdeal.Market",
+   "title": "Senior Full stack Developer  (React + Node.js)",
+   "location": "Gurgaon; India",
+   "url": "https://fairdealmarket.keka.com/careers/jobdetails/172813",
+   "posted": "2026-12-04T10:17:35.647Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5-8 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fairdealmarket:172811",
+   "company": "Fairdeal.Market",
+   "title": "Senior Full stack Developer (MERN Stack \u2014 AI-First)",
+   "location": "Gurgaon; India",
+   "url": "https://fairdealmarket.keka.com/careers/jobdetails/172811",
+   "posted": "2026-12-04T10:17:23.683Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5-8 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fynd:138840",
+   "company": "Fynd",
+   "title": "Agentic DevSecOps Engineer | SDE\u20112",
+   "location": "Mumbai; India",
+   "url": "https://fynd.keka.com/careers/jobdetails/138840",
+   "posted": "2026-08-25T07:24:50.567Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fynd:137763",
+   "company": "Fynd",
+   "title": "FullStack Developer | SDE - 2 | TMS",
+   "location": "Mumbai; India",
+   "url": "https://fynd.keka.com/careers/jobdetails/137763",
+   "posted": "2026-08-14T09:21:18.477Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fynd:144220",
+   "company": "Fynd",
+   "title": "Fullstack Developer | SDE 1/2 | X Team",
+   "location": "Mumbai; India",
+   "url": "https://fynd.keka.com/careers/jobdetails/144220",
+   "posted": "2026-10-12T16:01:04.437Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:fynd:141084",
+   "company": "Fynd",
+   "title": "Fullstack Javascript Engineer",
+   "location": "Tirupati; India",
+   "url": "https://fynd.keka.com/careers/jobdetails/141084",
+   "posted": "2026-09-08T05:52:32.69Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "2+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:gdtc:118833",
+   "company": "GDTC",
+   "title": "Lead GenAI Engineer",
+   "location": "Mumbai; India; Pune",
+   "url": "https://gdtc.keka.com/careers/jobdetails/118833",
+   "posted": "2026-02-09T12:52:39.293Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5-8 years",
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Pune",
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:gdtc:118752",
+   "company": "GDTC",
+   "title": "Sr Full Stack Developer",
+   "location": "Mumbai; India; Navi Mumbai",
+   "url": "https://gdtc.keka.com/careers/jobdetails/118752",
+   "posted": "2026-02-09T07:00:52.17Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4-7 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:gdtc:143619",
+   "company": "GDTC",
+   "title": "System Architect \u2013 Platform, Development & Security",
+   "location": "Navi Mumbai; India; Mumbai",
+   "url": "https://gdtc.keka.com/careers/jobdetails/143619",
+   "posted": "2026-10-06T06:59:21.39Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "12-18 years",
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:gokwik:167257",
+   "company": "GoKwik",
+   "title": "Software Development Engineer II (Backend)",
+   "location": "Gurugram; India",
+   "url": "https://gokwik.keka.com/careers/jobdetails/167257",
+   "posted": "2026-12-10T12:47:56.923Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3 - 6 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:gokwik:167631",
+   "company": "GoKwik",
+   "title": "Software Development Engineer III (Backend)",
+   "location": "Bangalore; India",
+   "url": "https://gokwik.keka.com/careers/jobdetails/167631",
+   "posted": "2026-12-10T07:43:35.83Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "8 - 11 years",
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:impactanalytics:43287",
+   "company": "Impact Analytics",
+   "title": "Lead Software Engineer (Backend - Python)",
+   "location": "Bengaluru; India",
+   "url": "https://impactanalytics.keka.com/careers/jobdetails/43287",
+   "posted": "2026-10-07T04:27:38.857Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "6+ years",
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:impactanalytics:63569",
+   "company": "Impact Analytics",
+   "title": "Senior Software Engineer - Backend - Python",
+   "location": "Bengaluru; India",
+   "url": "https://impactanalytics.keka.com/careers/jobdetails/63569",
+   "posted": "2026-10-27T09:57:19.777Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4 -7 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:impactanalytics:41977",
+   "company": "Impact Analytics",
+   "title": "Software Engineer - Backend",
+   "location": "Bengaluru; India",
+   "url": "https://impactanalytics.keka.com/careers/jobdetails/41977",
+   "posted": "2026-12-11T12:27:16.583Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "1-3 years",
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:metaplore:58284",
+   "company": "Metaplore",
+   "title": "Full Stack Developer (React & Database Focus)",
+   "location": "Bengaluru; India",
+   "url": "https://metaplore.keka.com/careers/jobdetails/58284",
+   "posted": "2026-02-11T09:47:18.827Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4-6 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:metaplore:82998",
+   "company": "Metaplore",
+   "title": "Full Stack Developer \u2013 AI/ML Integration",
+   "location": "Bengaluru; India",
+   "url": "https://metaplore.keka.com/careers/jobdetails/82998",
+   "posted": "2026-08-04T09:40:54.537Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "2+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:metaplore:88669",
+   "company": "Metaplore",
+   "title": "Full Stack Engineer - Web & AI Applications",
+   "location": "Bengaluru; India",
+   "url": "https://metaplore.keka.com/careers/jobdetails/88669",
+   "posted": "2026-09-16T06:42:48.89Z",
+   "updated": null,
+   "source": "keka",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:metaplore:68576",
+   "company": "Metaplore",
+   "title": "Sr. Developer (Full Stack , React & Node.js/NestJS)",
+   "location": "Bengaluru; India",
+   "url": "https://metaplore.keka.com/careers/jobdetails/68576",
+   "posted": "2026-04-29T09:37:15.193Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5-8 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:techdome:172868",
+   "company": "Techdome",
+   "title": "AEM Full Stack Developer",
+   "location": ".; India",
+   "url": "https://techdome.keka.com/careers/jobdetails/172868",
+   "posted": "2026-12-04T13:07:47.153Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:techdome:168363",
+   "company": "Techdome",
+   "title": "AI/ML Engineer",
+   "location": "Hyderabad; India; Indore; Mumbai; .",
+   "url": "https://techdome.keka.com/careers/jobdetails/168363",
+   "posted": "2026-10-29T09:03:35.58Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad",
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:techdome:168372",
+   "company": "Techdome",
+   "title": "Full Stack Developer",
+   "location": "Hyderabad; India; Indore; Mumbai; .",
+   "url": "https://techdome.keka.com/careers/jobdetails/168372",
+   "posted": "2026-10-29T09:34:57.487Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad",
+    "Mumbai"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:techdome:173823",
+   "company": "Techdome",
+   "title": "Senior Full-Stack Engineer, Ownership & Reliability",
+   "location": "Hyderabad; India; Indore",
+   "url": "https://techdome.keka.com/careers/jobdetails/173823",
+   "posted": "2026-12-12T08:23:06.73Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:tripjack:48681",
+   "company": "TripJack",
+   "title": "SDE 1 - Backend (Java)",
+   "location": "Delhi; India; New Delhi",
+   "url": "https://tripjack.keka.com/careers/jobdetails/48681",
+   "posted": "2026-07-27T10:39:12.307Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "2-4 years",
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Delhi"
+   ],
+   "first_seen": "2026-12-14T18:37:35+00:00",
+   "new": false
+  },
   {
    "id": "keka:10decoders:149847",
    "company": "10decoders",
@@ -477,15 +996,15 @@
    "new": false
   },
   {
-   "company": "Cadence",
-   "experience": null,
    "id": "workday:cadence.wd1/External_Careers:R56737-1",
-   "location": "PUNE 05; India",
-   "posted": "2026-11-14",
-   "source": "workday",
+   "company": "Cadence",
    "title": "Lead Java Full Stack Developer",
-   "updated": null,
+   "location": "PUNE 05; India",
    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PUNE-05/Lead-Software-Engineer_R56737-1",
+   "posted": "2026-11-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Lead+",
    "remote": false,
    "places": [
@@ -495,15 +1014,15 @@
    "new": false
   },
   {
-   "company": "Cadence",
-   "experience": null,
    "id": "workday:cadence.wd1/External_Careers:R52298-1",
-   "location": "BANGALORE; India",
-   "posted": "2026-11-14",
-   "source": "workday",
+   "company": "Cadence",
    "title": "Lead Software Engineer (Back-End Engineer)",
-   "updated": null,
+   "location": "BANGALORE; India",
    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Lead-Software-Engineer--Back-End-Engineer-_R52298-1",
+   "posted": "2026-11-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Lead+",
    "remote": false,
    "places": [
