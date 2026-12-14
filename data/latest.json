@@ -1,17 +1,21 @@
 {
- "generated_at": "2026-12-14T16:53:21+00:00",
+ "generated_at": "2026-12-14T17:48:11+00:00",
  "stats": {
   "boards": 174,
-  "boards_ok": 140,
-  "boards_failed": 34,
-  "boards_seeded": 4,
-  "jobs_seen": 24843,
+  "boards_ok": 136,
+  "boards_failed": 38,
+  "boards_seeded": 0,
+  "jobs_seen": 24631,
   "matches": 215,
-  "new_matches": 3,
-  "jobs_in_locations": 3085
+  "new_matches": 0,
+  "jobs_in_locations": 3084
  },
  "failed": {
-  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
+  "workday:adobe.wd5/external_experienced": "HTTPError: 429",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -201,7 +205,7 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:NielsenIQ:744000166892229",
@@ -219,7 +223,7 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "greenhouse:okta:8484344",
@@ -237,7 +241,7 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:expedia.wd108/search:R-111412",
@@ -1697,24 +1701,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:databricks:8585164002",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-   "posted": "2026-06-16T01:56:24-04:00",
-   "updated": "2026-12-10T17:06:20-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:databricks:8593505002",
    "company": "Databricks",
    "title": "Specialist Solutions Architect - AI/ML",
@@ -1728,6 +1714,24 @@
    "remote": false,
    "places": [
     "Mumbai"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:databricks:8585164002",
+   "company": "Databricks",
+   "title": "Specialist Solutions Architect - AI/ML",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "posted": "2026-06-16T01:56:24-04:00",
+   "updated": "2026-12-10T17:06:20-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -3066,6 +3070,42 @@
    "new": false
   },
   {
+   "id": "greenhouse:rubrik:8358790",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+   "posted": "2026-11-21T03:44:36-05:00",
+   "updated": "2026-12-14T11:24:42-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8273834",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
+   "posted": "2026-10-15T01:43:23-04:00",
+   "updated": "2026-12-14T11:24:40-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:rubrik:8273808",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
@@ -3102,12 +3142,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273834",
+   "id": "greenhouse:rubrik:8273724",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
-   "posted": "2026-10-15T01:43:23-04:00",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+   "posted": "2026-10-21T08:35:37-04:00",
    "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -3145,42 +3185,6 @@
    "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
    "posted": "2026-11-25T01:37:05-05:00",
    "updated": "2026-12-14T11:24:41-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273724",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-   "posted": "2026-10-21T08:35:37-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8358790",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-   "posted": "2026-11-21T03:44:36-05:00",
-   "updated": "2026-12-14T11:24:42-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -3631,24 +3635,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -3662,6 +3648,24 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
