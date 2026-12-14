@@ -1,7 +1,8 @@
 # job-watch
 
-Watches the public job boards of about 120 companies and tells you within about an hour when a
-role that matches your filters appears. It runs on a GitHub Actions cron, so it costs nothing to
+Watches the public job boards of about 130 companies and tells you within about an hour when a
+role that matches your filters appears. Every open match is listed on a
+[portal page](https://prnyreddy.github.io/job-watch/). It runs on a GitHub Actions cron, so it costs nothing to
 run and needs no server, database, paid API or LLM.
 
 It reads only the official, unauthenticated job-board APIs that these companies publish for their
@@ -12,6 +13,14 @@ own careers pages. It never scrapes LinkedIn, Naukri or any other site.
 | Greenhouse | `boards-api.greenhouse.io/v1/boards/{token}/jobs` | [Job Board API](https://docs.greenhouse.io/job-board.html) |
 | Lever | `api.lever.co/v0/postings/{company}?mode=json` | [Postings API](https://github.com/lever/postings-api) |
 | Ashby | `api.ashbyhq.com/posting-api/job-board/{name}` | [Public job posting API](https://developers.ashbyhq.com/docs/public-job-posting-api) |
+| SmartRecruiters | `api.smartrecruiters.com/v1/companies/{id}/postings` | [Posting API](https://developers.smartrecruiters.com/docs/posting-api) |
+| Recruitee | `{company}.recruitee.com/api/offers/` | [Careers site API](https://docs.recruitee.com/reference/offers) |
+
+Not supported:
+- **Workday.** Most large employers use it, including many big Indian IT firms. Its JSON endpoint
+  is internal and undocumented.
+- **Workable.** Its only documented jobs API needs an API key.
+- **In-house careers sites,** such as Flipkart's. Reading those means scraping each site.
 
 ## A live run
 
@@ -49,25 +58,33 @@ Every hour, at minute 23, [`watch.yml`](.github/workflows/watch.yml) runs `pytho
    anything up.
 6. Writes every open match to [`data/latest.json`](data/latest.json), with `first_seen` and a
    `new` flag, so other tools can read it.
-7. Commits `state/seen.json` and `data/latest.json` back to the repo.
+7. Commits `state/` and `data/latest.json` back to the repo. The [portal](index.html) is a static
+   page on GitHub Pages that reads `data/latest.json` straight from the branch.
+
+The workflow also runs as soon as you push a change to `companies.yaml` or `filters.yaml`, so a
+company you add shows up on the portal within a minute or two.
 
 ## Use it for your own search
 
 1. Fork this repo.
-2. Edit [`companies.yaml`](companies.yaml). The token is the board name in the company's job URL:
-   `boards.greenhouse.io/<token>`, `jobs.lever.co/<token>` or `jobs.ashbyhq.com/<token>`. Use
-   `lever_eu` for boards on `jobs.eu.lever.co`. To check a token:
-   `curl -s https://boards-api.greenhouse.io/v1/boards/<token>/jobs | head -c 200`
+2. Edit [`companies.yaml`](companies.yaml). The easiest way is to paste the company's careers page:
+   `- {url: https://careers.example.com/}`. job-watch looks for a supported board in the URL, then
+   in the page's links, then tries the domain name on each ATS's API. It caches the answer in
+   `state/resolved.json`. If it can't find one, the URL is listed under "could not be read" on the
+   portal. You can also name the board yourself:
+   `- {name: Example, ats: greenhouse, token: example}`. The token is the board name in the job
+   URL, as in `boards.greenhouse.io/<token>` or `jobs.lever.co/<token>`.
 3. Edit [`filters.yaml`](filters.yaml). A title must contain an `include` word and a
    `require_any` word, and no `exclude` word. The location must contain one of the
    `location.include` words. Every entry is a case-insensitive regex matched as a whole word, so
    `india` does not match "Indiana" and `ml` does not match "HTML". A bare "Remote" location is
    usually US-only, so it is off unless you set `allow_bare_remote: true`.
-4. Delete `state/seen.json` and `data/latest.json`, so your first run seeds from your own list.
+4. Delete `state/` and `data/latest.json`, so your first run seeds from your own list.
 5. Under **Actions**, enable workflows. GitHub disables scheduled workflows on forks until you do.
    Then run **watch** once with **Run workflow**.
 6. Under **Watch** on your fork, choose at least "Participating and @mentions", so the issues
    assigned to you reach you.
+7. For the portal: under **Settings > Pages**, deploy from the `main` branch, root folder.
 
 ### Optional: Telegram
 
@@ -114,4 +131,5 @@ uv run python -m job_watch
 
 The tests use trimmed, recorded responses from each ATS in [`tests/fixtures`](tests/fixtures).
 They cover normalization, the filter edge cases, dedupe, first-run seeding, a newly added board,
-and a failed board. CI runs them on every push.
+a failed board, both new sources, SmartRecruiters paging, and resolving a careers URL. CI runs them
+on every push.
