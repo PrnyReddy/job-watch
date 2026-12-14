@@ -1,0 +1,172 @@
+"""Poll every board, filter, diff against state, and write alerts.
+
+State (state/seen.json) maps each board ("ats:token") to the sorted ids of ALL its open
+jobs, not only the matches. So:
+  - a board with no entry yet (first run, newly added company, a fresh fork) is seeded silently;
+  - a board whose fetch failed keeps its old ids, so its backlog does not re-alert when it recovers;
+  - widening filters.yaml does not flood you with old postings.
+"""
+
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+from job_watch.sources import fetch
+
+MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
+TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
+
+
+def _rx(patterns):
+    return re.compile(r"\b(?:" + "|".join(patterns) + r")\b", re.I) if patterns else None
+
+
+def compile_filters(cfg):
+    return {
+        "include": _rx(cfg["title"]["include"]),
+        "require": _rx(cfg["title"].get("require_any")),
+        "exclude": _rx(cfg["title"].get("exclude")),
+        "locations": _rx(cfg["location"]["include"]),
+        "bare_remote": cfg["location"].get("allow_bare_remote", False),
+    }
+
+
+def matches(job, f):
+    title, loc = job["title"], job["location"] or ""
+    if not f["include"].search(title):
+        return False
+    if f["require"] and not f["require"].search(title):
+        return False
+    if f["exclude"] and f["exclude"].search(title):
+        return False
+    if f["locations"].search(loc):
+        return True
+    # "Remote" with no region usually means US-only, so it is opt-in.
+    return bool(f["bare_remote"] and re.fullmatch(r"\s*remote\s*", loc, re.I))
+
+
+def diff(state, results):
+    """Return (new_state, new_jobs, seeded_boards). results maps board key -> jobs, or None if the fetch failed."""
+    new_state, new_jobs, seeded = {}, [], []
+    for key, jobs in results.items():
+        if jobs is None:
+            if key in state:
+                new_state[key] = state[key]
+            continue
+        if key in state:
+            known = set(state[key])
+            new_jobs += [j for j in jobs if j["id"] not in known]
+        else:
+            seeded.append(key)
+        new_state[key] = sorted({j["id"] for j in jobs})
+    return new_state, new_jobs, seeded
+
+
+def snapshot(jobs, new_ids, prev, failed_keys, now):
+    """All currently open matches, carrying first_seen across runs. Failed boards keep last run's matches."""
+    prev_by_id = {m["id"]: m for m in prev}
+    out = []
+    for j in jobs:
+        first = prev_by_id.get(j["id"], {}).get("first_seen", now)
+        out.append({**j, "first_seen": first, "new": j["id"] in new_ids})
+    out += [{**m, "new": False} for m in prev if m["id"].rsplit(":", 1)[0] in failed_keys]
+    return sorted(out, key=lambda m: (m["first_seen"], m["company"], m["title"]), reverse=True)
+
+
+def issue_body(new_matches, latest_url):
+    lines = [f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j['location'] or 'no location'})"
+             for j in new_matches[:MAX_ISSUE_ITEMS]]
+    if len(new_matches) > MAX_ISSUE_ITEMS:
+        lines.append(f"\n...and {len(new_matches) - MAX_ISSUE_ITEMS} more.")
+    lines.append(f"\nAll open matches: {latest_url}")
+    return "\n".join(lines) + "\n"
+
+
+def send_telegram(new_matches, token, chat_id):
+    lines = [f"{j['company']}: {j['title']} ({j['location']})\n{j['url']}" for j in new_matches]
+    chunks, cur = [], f"{len(new_matches)} new matching job(s)"
+    for line in lines:
+        if len(cur) + len(line) + 2 > TELEGRAM_LIMIT:
+            chunks.append(cur)
+            cur = ""
+        cur += "\n\n" + line
+    chunks.append(cur)
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    for text in chunks:
+        data = urllib.parse.urlencode({"chat_id": chat_id, "text": text[:4096], "disable_web_page_preview": "true"})
+        try:
+            urllib.request.urlopen(url, data=data.encode(), timeout=30).read()
+        except Exception as e:  # never print the URL: it contains the token
+            print(f"telegram send failed: {type(e).__name__} {getattr(e, 'code', '')}", file=sys.stderr)
+            return
+
+
+def _fetch_one(company):
+    try:
+        return fetch(company), None
+    except Exception as e:
+        return None, f"{type(e).__name__}: {getattr(e, 'code', '') or e}"
+
+
+def run(root, fetcher=_fetch_one, env=os.environ):
+    root = Path(root)
+    companies = yaml.safe_load((root / "companies.yaml").read_text())["companies"]
+    filters = compile_filters(yaml.safe_load((root / "filters.yaml").read_text()))
+    state_path, latest_path = root / "state/seen.json", root / "data/latest.json"
+    state = json.loads(state_path.read_text()) if state_path.exists() else {}
+    prev = json.loads(latest_path.read_text())["matches"] if latest_path.exists() else []
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    keys = [f"{c['ats']}:{c['token']}" for c in companies]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        fetched = list(pool.map(fetcher, companies))
+    results = {k: jobs for k, (jobs, _) in zip(keys, fetched)}
+    failed = {k: err for k, (jobs, err) in zip(keys, fetched) if jobs is None}
+
+    new_state, new_jobs, seeded = diff(state, results)
+    all_jobs = [j for jobs in results.values() if jobs for j in jobs]
+    matched = [j for j in all_jobs if matches(j, filters)]
+    new_ids = {j["id"] for j in new_jobs}
+    new_matches = [j for j in matched if j["id"] in new_ids]
+    latest = snapshot(matched, new_ids, prev, set(failed), now)
+
+    stats = {"boards": len(companies), "boards_ok": len(companies) - len(failed), "boards_failed": len(failed),
+             "boards_seeded": len(seeded), "jobs_seen": len(all_jobs), "matches": len(latest),
+             "new_matches": len(new_matches)}
+    state_path.parent.mkdir(exist_ok=True)
+    latest_path.parent.mkdir(exist_ok=True)
+    state_path.write_text(json.dumps(new_state, indent=1, sort_keys=True) + "\n")
+    latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
+                                      indent=1) + "\n")
+
+    out = root / "out"
+    out.mkdir(exist_ok=True)
+    for f in out.glob("issue*"):
+        f.unlink()
+    if new_matches:
+        repo_url = f"{env.get('GITHUB_SERVER_URL', 'https://github.com')}/{env.get('GITHUB_REPOSITORY', '')}"
+        (out / "issue_title.txt").write_text(f"{len(new_matches)} new matching job(s), {now[:16].replace('T', ' ')} UTC\n")
+        (out / "issue.md").write_text(issue_body(new_matches, f"{repo_url}/blob/main/data/latest.json"))
+        if env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
+            send_telegram(new_matches, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"])
+
+    summary = ", ".join(f"{k} {v}" for k, v in stats.items())
+    print(summary)
+    for k, err in failed.items():
+        print(f"failed {k}: {err}")
+    if env.get("GITHUB_STEP_SUMMARY"):
+        with open(env["GITHUB_STEP_SUMMARY"], "a") as fh:
+            fh.write(f"**{summary}**\n\n" + "".join(f"- failed `{k}`: {e}\n" for k, e in failed.items()))
+    return stats
+
+
+def main():
+    run(sys.argv[1] if len(sys.argv) > 1 else ".")
