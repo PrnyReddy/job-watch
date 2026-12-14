@@ -9,6 +9,9 @@ Only official, unauthenticated job-board endpoints are used:
   Zoho Recruit  the job list embedded in the company's public careers page (robots.txt allows /jobs/).
   Workday     no public docs: the same JSON endpoint that the company's own myworkdayjobs.com careers
               site calls, which its robots.txt does not disallow. Fetched politely, India only.
+  Keka        the public job list each company's {company}.keka.com/careers page loads.
+  Telegram    a public channel's web preview, t.me/s/{channel}, which anyone can open without logging in.
+              Each post becomes a job; its company, role, location and experience are read from the text.
 """
 
 import gzip
@@ -150,6 +153,15 @@ def normalize(company, raw):
             out.append(job(j["id"], j.get("title"), loc, f"https://{token}.keka.com/careers/jobdetails/{j['id']}",
                            j.get("publishedOn"), None, f"{m.group(1)} years" if m else None))
         return out
+    if ats == "telegram":
+        out = []
+        for p in raw:
+            f = telegram_fields(p["text"], p["links"])
+            url = f["apply"] or f"https://t.me/{token}/{p['id']}"
+            out.append({**job(p["id"], f["role"], f["location"], url, p["date"], None, f["experience"]),
+                        "company": f["company"] or name, "channel": token, "text": p["text"][:1500],
+                        "post": f"https://t.me/{token}/{p['id']}", "board": f["board"]})
+        return out
     if ats == "workday":
         host, site = _workday(token)
         today = datetime.now(timezone.utc).date()
@@ -252,6 +264,83 @@ def keka_jobs(subdomain, get=None):
     return get_json(f"https://{subdomain}.keka.com/careers/api/embedjobs/default/active/{m.group(1)}")
 
 
+TELEGRAM_POST = re.compile(r'data-post="[\w]+/(\d+)"')
+
+
+def telegram_posts(page):
+    """The posts on a t.me/s/{channel} page: [{id, date, text, links}], oldest first."""
+    posts = []
+    for chunk in page.split('class="tgme_widget_message_wrap')[1:]:
+        m, date = TELEGRAM_POST.search(chunk), re.search(r'<time datetime="([^"]+)"', chunk)
+        body = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', chunk, re.S)
+        if not (m and date and body):
+            continue  # a photo or a poll with no text
+        links = [html.unescape(u) for u in re.findall(r'href="(https?://[^"]+)"', body.group(1))]
+        text = re.sub(r"<br\s*/?>", "\n", body.group(1))
+        text = html.unescape(re.sub(r"<[^>]+>", "", text)).strip()
+        posts.append({"id": int(m.group(1)), "date": date.group(1), "text": text, "links": links})
+    return posts
+
+
+def _field(text, names):
+    """The value after "Role:" or "📌 Role -" on a line of its own."""
+    m = re.search(rf"^\W*(?:{names})\s*(?:name|required)?\s*[:\-–]\s*(.+)$", text, re.I | re.M)
+    return m and m.group(1).strip(" *_")
+
+
+NOT_JOB_LINKS = re.compile(r"//([\w-]+\.)?(t\.me|telegram\.(me|org)|whatsapp\.com|instagram\.com|youtube\.com|"
+                           r"youtu\.be|twitter\.com|x\.com|facebook\.com)/", re.I)
+
+
+YEARS = re.compile(r"\b(\d{1,2}\s*(?:[-–]|to)\s*\d{1,2}|\d{1,2}\+?)\s*(?:years?|yrs?)\b", re.I)
+
+
+def telegram_fields(text, links):
+    """Read company, role, location, experience and the apply link from a free-form channel post."""
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    first = lines[0] if lines else ""
+    company = _field(text, "company|organi[sz]ation|employer")
+    role = _field(text, "role|job role|position|designation|job title|title|profile|post")
+    # "We're hiring | Role | Company", "Hiring: Role", "Acme is hiring for an SDE 1 role"
+    if m := re.search(r"^\W*(?:(?:we['’]?re|we are|now|urgent(?:ly)?)\s+)?hiring\b\W*(.+)$", first, re.I):
+        parts = [x.strip(" |–-") for x in re.split(r"\s[|–]\s|\|", m.group(1)) if x.strip(" |–-")]
+        role = role or (parts[0] if parts else None)
+        company = company or (parts[1] if len(parts) > 1 else None)
+    elif m := re.search(r"^\W*(.+?)\s+(?:(?:is|are)\s+)?hiring\b(?:\s+for\b)?(?:\s+an?\b)?\s*(.*?)(?:\s+roles?)?\W*$", first, re.I):
+        company, role = company or m.group(1), role or m.group(2)
+    role = re.sub(r"\s+", " ", re.sub(r"^\W+|\W+$", "", role or first))
+    location = _field(text, "location|job location|work location|city|locations")
+    if not location:  # a city named anywhere in the post
+        found = [m.group(0).title() for m in INDIA.finditer(text)]
+        location = _join(*found, "Remote" if re.search(r"\b(remote|work from home|wfh)\b", text, re.I) else "")
+    exp = _field(text, "experience|exp|yoe|work experience|experience required") or ""
+    m = YEARS.search(exp) or (None if exp else YEARS.search(text))  # "6 months" or "Freshers" is no year count
+    jobs = [l for l in links if not NOT_JOB_LINKS.search(l)]
+    boards = [(l, b) for l in jobs if (b := find_board(l))]
+    return {"company": company and re.sub(r"^\W+|\W+$", "", company)[:80] or None, "role": role[:160],
+            "location": location or "", "experience": f"{m.group(1)} years" if m else None,
+            "apply": boards[0][0] if boards else jobs[0] if jobs else None,
+            "board": f"{boards[0][1][0]}:{boards[0][1][1]}" if boards else None}
+
+
+def telegram_channel(name, get=None, pages=2):
+    """The latest posts of a public channel: its web preview shows about 20 a page, newest last."""
+    get = get or get_text
+    posts, before = [], ""
+    for _ in range(pages):
+        page = get(f"https://t.me/s/{name}{before}")
+        got = telegram_posts(page)
+        if not got and not posts:
+            if "tgme_channel_info" not in page:
+                raise ValueError("not a public Telegram channel with a web preview")
+            return []
+        posts = got + posts
+        if len(got) < 10:
+            break
+        before = f"?before={got[0]['id']}"
+    return posts
+
+
 def fetch(company):
     if company["ats"] == "workday":
         return fetch_workday(company)
@@ -259,6 +348,8 @@ def fetch(company):
         return normalize(company, zoho_jobs(get_text(f"https://{company['token']}/jobs/Careers")))
     if company["ats"] == "keka":
         return normalize(company, keka_jobs(company["token"]))
+    if company["ats"] == "telegram":
+        return normalize(company, telegram_channel(company["token"]))
     url = URLS[company["ats"]]
     if company["ats"] != "smartrecruiters":
         return normalize(company, get_json(url.format(token=company["token"])))
@@ -321,7 +412,9 @@ def resolve(entry, get=get_text, fetcher=None):
     if entry.get("ats"):
         return entry
     url = entry["url"]
-    found = find_board(url)
+    # A Telegram channel only counts when it is the URL itself: a careers page linking its channel is no job board.
+    tg = re.search(r"//(?:t\.me|telegram\.me)/(?:s/)?([A-Za-z]\w{4,31})/?(?:$|\?)", url)
+    found = ("telegram", tg.group(1)) if tg else find_board(url)
     if not found:
         try:
             found = find_board(get(url))

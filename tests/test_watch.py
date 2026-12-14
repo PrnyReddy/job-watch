@@ -476,3 +476,54 @@ def test_keka_jobs_and_normalize():
     exp = [normalize({"name": "K", "ats": "keka", "token": "k"}, [{"id": 1, "experience": e}])[0]["experience"]
            for e in ("5+ Years", "4 to 5 years", "0–1 year", "12 - 16 Yrs", "Fresher")]
     assert exp == ["5+ years", "4 to 5 years", "0–1 years", "12 - 16 years", None]
+
+
+# Telegram (fixture trimmed from the public web preview of t.me/s/offcampus_phodenge)
+
+TG = {"name": "Off Campus Phodenge", "ats": "telegram", "token": "offcampus_phodenge"}
+
+
+def test_telegram_posts_and_normalize():
+    posts = sources.telegram_posts((FIX / "telegram.html").read_text())
+    assert [p["id"] for p in posts] == [4215, 4233, 4235, 4236]
+    jobs = {j["id"]: j for j in normalize(TG, posts)}
+    sf = jobs["telegram:offcampus_phodenge:4233"]
+    assert (sf["company"], sf["title"]) == ("Salesforce", "Software Engineer Intern")
+    assert sf["url"].startswith("https://salesforce.wd12.myworkdayjobs.com/")  # the job board, not the WhatsApp promo
+    assert sf["board"] == "workday:salesforce.wd12/External_Career_Site"
+    assert sf["post"] == "https://t.me/offcampus_phodenge/4233" and sf["source"] == "telegram"
+    pl = jobs["telegram:offcampus_phodenge:4236"]
+    assert (pl["company"], pl["title"], pl["experience"]) == ("Pluang", "SDE 1", "0-1 years")
+    assert jobs["telegram:offcampus_phodenge:4235"]["company"] == "Off Campus Phodenge"  # no company named
+
+
+@pytest.mark.parametrize("text, company, role, exp", [
+    ("We're Hiring | Software Engineer Freshers | Capgemini\nmore", "Capgemini", "Software Engineer Freshers", None),
+    ("Microsoft Hiring Applied Science Intern\nLocation: Bengaluru", "Microsoft", "Applied Science Intern", None),
+    ("Hiring: Python Developer\nExperience: 6 months Internship", None, "Python Developer", None),
+    ("🏢 Company: Acme\n💻 Role: ML Engineer\n💼 Experience: 2–4 Years", "Acme", "ML Engineer", "2–4 years"),
+    ("WE'RE HIRING | AI ENGINEERS\nwith 6-8 Years of experience", None, "AI ENGINEERS", "6-8 years"),
+])
+def test_telegram_fields(text, company, role, exp):
+    f = sources.telegram_fields(text, [])
+    assert (f["company"], f["role"], f["experience"]) == (company, role, exp)
+
+
+def test_telegram_run_keeps_posts_without_a_city_and_suggests_boards(repo):
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, TG]}))
+    posts = sources.telegram_posts((FIX / "telegram.html").read_text())
+    ok = fixture_fetcher()
+    run(repo, lambda c: (normalize(c, posts), None) if c["ats"] == "telegram" else ok(c), env={})
+    data = json.loads((repo / "data/jobs.json").read_text())
+    ids = {j["id"] for j in data["jobs"]}
+    assert "telegram:offcampus_phodenge:4236" in ids  # Pluang names no city, still listed
+    assert data["suggest"] == [{"board": "workday:salesforce.wd12/External_Career_Site",
+                                "url": next(j["url"] for j in data["jobs"] if j["company"] == "Salesforce"),
+                                "company": "Salesforce", "channel": "offcampus_phodenge"}]
+
+
+def test_resolve_telegram_channel_only_from_its_own_url():
+    assert sources.resolve({"url": "https://t.me/AiIndiaJobs"})["ats"] == "telegram"
+    assert sources.resolve({"url": "https://t.me/s/AiIndiaJobs"})["token"] == "AiIndiaJobs"
+    page = '<a href="https://t.me/acme_news">our channel</a> <a href="https://boards.greenhouse.io/acme">jobs</a>'
+    assert sources.resolve({"url": "https://acme.com/careers"}, get=lambda u: page)["ats"] == "greenhouse"

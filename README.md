@@ -21,6 +21,7 @@ Naukri.
 | Zoho Recruit | the job list embedded in `{token}/jobs/Careers`, which robots.txt allows |
 | Keka | `{token}.keka.com/careers/api/embedjobs/...`, the job list its careers page loads, which robots.txt allows |
 | Workday | `{tenant}.{wdN}.myworkdayjobs.com/wday/cxs/...` |
+| Telegram | a public channel's web preview, `t.me/s/{token}`; company, role, location and experience are read from each post |
 
 Workday has no public docs. This is the endpoint its own careers site calls, and its robots.txt
 allows it. Only India postings are fetched, one board at a time.
@@ -28,6 +29,10 @@ allows it. Only India postings are fetched, one board at a time.
 **Workday limit:** Workday usually answers GitHub's servers with HTTP 429 (too many requests),
 even for a single request. Each run stops Workday at the first 429, after one request, so
 the other boards are never delayed. Workday boards fill in only on runs that Workday lets through.
+
+**Telegram channels:** posts are free-form, so company, role, location and experience are a best
+effort. A post that names no city is kept. The portal's Channels view lists every post, and suggests
+adding the job boards that posts link to. WhatsApp channels have no public feed and can't be read.
 
 Workable (its jobs API needs a key) and in-house careers sites such as Flipkart's are not supported.
 

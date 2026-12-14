@@ -55,6 +55,8 @@ def location_ok(job, f):
     loc = job["location"] or ""
     if f["locations"].search(loc):
         return True
+    if job.get("source") == "telegram" and not loc:
+        return True  # channel posts often name no city; the channels you follow are already about India
     # "Remote" with no region usually means US-only, so it is opt-in.
     return bool(f["bare_remote"] and re.fullmatch(r"\s*remote\s*", loc, re.I))
 
@@ -239,6 +241,13 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     match_ids = {m["id"] for m in latest}
     in_locations = [{**j, "match": j["id"] in match_ids}
                     for j in snapshot(located, new_ids, prev_jobs, set(failed), now)]
+    # Job boards that channel posts link to and that are not watched yet: one click away from being added.
+    suggest, channel_names = {}, {c["name"] for c in companies if c["ats"] == "telegram"}
+    for j in all_jobs:
+        if j.get("board") and j["board"] not in keys and j["board"] not in suggest:
+            # A post that named no company carries its channel's name: use the board's own name instead.
+            name = j["company"] if j["company"] not in channel_names else re.split(r"[./]", j["board"].split(":", 1)[1])[0]
+            suggest[j["board"]] = {"board": j["board"], "url": j["url"], "company": name, "channel": j["channel"]}
 
     stats = {"boards": len(entries), "boards_ok": len(entries) - len(failed), "boards_failed": len(failed),
              "boards_seeded": len(seeded), "jobs_seen": len(all_jobs), "matches": len(latest),
@@ -251,8 +260,8 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
                                       indent=1) + "\n")
     # Every job in your locations, any title, for the portal. One job per line keeps the hourly diff small.
-    jobs_path.write_text('{"generated_at": %s, "stats": %s, "failed": %s, "jobs": [\n%s\n]}\n' % (
-        json.dumps(now), json.dumps(stats), json.dumps(failed),
+    jobs_path.write_text('{"generated_at": %s, "stats": %s, "failed": %s, "suggest": %s, "jobs": [\n%s\n]}\n' % (
+        json.dumps(now), json.dumps(stats), json.dumps(failed), json.dumps(list(suggest.values()), ensure_ascii=False),
         ",\n".join(json.dumps(j, ensure_ascii=False) for j in in_locations)))
 
     out = root / "out"
