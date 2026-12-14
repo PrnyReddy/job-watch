@@ -81,6 +81,11 @@ about jobs posted after that.
 
 - **Filters:** matches or every role in your locations; experience level (guessed from the title);
   city or Remote; job site; company; how recently the job first appeared.
+- **Details:** click a job to open its details beside the list, with other roles at the same
+  company. Keys: `j`/`k` move, Enter opens, `t` tracks, `Esc` closes, `/` searches.
+- **Summary:** the sidebar shows how many jobs in the list were first seen each day over 14 days,
+  and a count per level; click a level to filter by it.
+- **Export:** download the list on screen, with its filters, as CSV or JSON.
 - **Tracker:** press Track on a job, or add one from LinkedIn, Naukri or a referral. Move it through
   Saved, Applied, Interviewing, Offer, Rejected or Withdrawn, with an applied date and notes.
 - **Privacy:** the tracker lives only in your browser's local storage, never in this public repo.

@@ -214,6 +214,69 @@
     box-shadow: 0 8px 20px -6px rgb(0 0 0 / .5); }
   .flyer svg { fill: currentColor; width: 14px; height: 14px; }
 
+  /* ---------- pulse: what the list on screen holds ---------- */
+  .side { overflow-y: auto; scrollbar-width: thin; }
+  .pulse { display: grid; gap: 12px; padding: 0 8px; font-size: 12px; color: var(--text-3); }
+  .pulse h2 { margin: 0; font-size: 12px; font-weight: 550; color: var(--text-3); }
+  .pulse section { display: grid; gap: 6px; }
+  .spark { display: flex; align-items: flex-end; gap: 2px; height: 36px; }
+  .spark i { flex: 1; height: var(--v); min-height: 1px; border-radius: 4px 4px 0 0;
+    background: color-mix(in srgb, var(--accent) 42%, transparent); transition: height .4s var(--ease); }
+  .spark i.zero { background: var(--line-2); }
+  .spark i.today { background: var(--accent); }
+  .axis { display: flex; justify-content: space-between; font-size: 11px; }
+  .stats { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; margin: 0; }
+  .stats dt { color: var(--text-2); }
+  .stats dd { margin: 0; color: var(--text); text-align: right; }
+  .bars { display: grid; gap: 1px; margin: 0 -6px; }
+  .bars button { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; border: 0; background: none; padding: 4px 6px;
+    border-radius: 6px; cursor: pointer; text-align: left; color: var(--text-2); font-size: 12px; transition: background .15s, color .15s; }
+  .bars button:hover { background: var(--hover); color: var(--text); }
+  .bars button[aria-pressed=true] { background: var(--accent-bg); color: var(--text); }
+  .bars .n { color: var(--text-3); }
+  .bars .track-bar { grid-column: 1 / -1; height: 3px; border-radius: 999px; background: var(--line); overflow: hidden; }
+  .bars .track-bar i { display: block; height: 100%; width: var(--v); background: var(--accent); border-radius: 999px;
+    transition: width .4s var(--ease); }
+
+  /* ---------- job details pane ---------- */
+  .row { cursor: pointer; scroll-margin: 110px 0 24px; }
+  .row.cur { background: var(--accent-bg); }
+  .title .linkish { border: 0; background: none; padding: 0; color: var(--text); cursor: pointer;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pane { position: fixed; top: 0; right: 0; bottom: 0; z-index: 15; width: var(--pane-w); overflow-y: auto;
+    display: flex; flex-direction: column; gap: 16px; padding: 14px 20px 24px; background: var(--panel);
+    border-left: 1px solid var(--line); box-shadow: -12px 0 32px -18px rgb(0 0 0 / .55); }
+  .app { --pane-w: 420px; }
+  .pane-head { display: flex; align-items: center; gap: 9px; min-height: 30px; }
+  .pane-head .co { flex: 1; color: var(--text-2); }
+  .pane h2 { margin: 0; font-size: 16.5px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
+  .pane h2:focus { outline: 0; }
+  .pane .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -6px; }
+  .pane .tag.new { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .pane-actions { display: flex; gap: 8px; }
+  .pane-actions .btn { padding: 6px 12px; }
+  .pane-actions .btn.on svg { fill: currentColor; color: var(--accent); }
+  .facts { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 8px 12px; margin: 0; padding: 14px 0;
+    border-block: 1px solid var(--line); font-size: 13px; }
+  .facts dt { color: var(--text-3); }
+  .facts dd { margin: 0; color: var(--text); overflow-wrap: anywhere; }
+  .pane h3 { margin: 4px 0 -8px; font-size: 12.5px; font-weight: 600; color: var(--text-2); display: flex; gap: 8px; align-items: baseline; }
+  .pane h3 .n { color: var(--text-3); font-weight: 500; }
+  .pane h3 .clear { margin-left: auto; padding: 0; }
+  .others { list-style: none; margin: 0 -8px; padding: 0; }
+  .others button { display: grid; gap: 1px; width: 100%; border: 0; background: none; padding: 7px 8px; border-radius: 6px;
+    cursor: pointer; text-align: left; color: var(--text); transition: background .12s; }
+  .others button:hover { background: var(--hover); }
+  .others small { color: var(--text-3); font-size: 12px; }
+  .keys { margin: auto 0 0; padding-top: 8px; font-size: 12px; color: var(--text-3); }
+  .keys kbd { font: 500 11px/1 Inter; color: var(--text-2); border: 1px solid var(--line-2); border-radius: 4px; padding: 2px 5px; }
+  @media (min-width: 1200px) {
+    .app.paned .main { margin-right: var(--pane-w); }
+    /* the pane shows location and site, so the list gives their room to the title */
+    .app.paned .row { grid-template-columns: 22px minmax(100px, 140px) minmax(0, 1fr) 40px 34px; }
+    .app.paned .row > .muted { display: none; }
+  }
+
   @media (max-width: 1100px) {
     .row { grid-template-columns: 22px minmax(110px, 150px) minmax(0, 1fr) minmax(0, 150px) 74px 34px; }
     .row .site { display: none; }
@@ -225,7 +288,10 @@
       border-bottom: 1px solid var(--line); }
     .side-top { display: flex; align-items: center; gap: 8px; }
     .nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 0 12px; }
-    .nav h2, .nav .sub, #stageNav, .side .status, .side .add { display: none; }
+    .nav h2, .nav .sub, #stageNav, .side .status, .side .add, .side .pulse { display: none; }
+    .side { overflow: visible; }
+    .pane { width: 100%; border-left: 0; z-index: 30; }
+    .keys { display: none; }
     .nav button { width: auto; flex: none; white-space: nowrap; border: 1px solid var(--line-2); border-radius: 999px; padding: 4px 11px; }
     .nav button[aria-current=true] { border-color: transparent; background: var(--accent-bg); }
     .nav button .n { margin-left: 4px; }
@@ -276,6 +342,7 @@
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
 </svg>
 
@@ -294,6 +361,7 @@
       <button type="button" data-view="tracker" id="nav-tracker"><svg class="i"><use href="#i-layers"/></svg>Tracker<span class="n" id="n-tracker"></span></button>
       <div id="stageNav"></div>
     </nav>
+    <div class="pulse" id="pulse" hidden></div>
     <button class="btn add" type="button" data-add hidden><svg class="i"><use href="#i-plus"/></svg>Add company</button>
     <div class="status loading" id="status"><i></i><div><b id="statusMain">Loading…</b><span id="statusSub"></span></div></div>
   </aside>
@@ -304,6 +372,8 @@
         <div class="head-row">
           <h1 id="viewTitle">Matches<span class="n" id="viewCount"></span></h1>
           <span class="spacer"></span>
+          <button class="btn quiet" id="listCsv" type="button" title="Download every job in this list as CSV"><svg class="i"><use href="#i-down"/></svg>CSV</button>
+          <button class="btn quiet" id="listJson" type="button" title="Download every job in this list as JSON"><svg class="i"><use href="#i-down"/></svg>JSON</button>
           <label class="search"><svg class="i"><use href="#i-search"/></svg>
             <input type="search" id="q" placeholder="Search company, role, city" aria-label="Search company, role or city"><kbd>/</kbd></label>
         </div>
@@ -345,6 +415,7 @@
       <p class="footnote"><span id="importMsg" role="status"></span> Saved only in this browser. Export to back up or move to another device.</p>
     </section>
   </main>
+  <aside class="pane" id="pane" hidden aria-labelledby="paneTitle"></aside>
 </div>
 
 <dialog id="addDialog" aria-labelledby="addTitle">
@@ -405,7 +476,7 @@ const PAGE = 150;
 const EASE = "cubic-bezier(0.16, 1, 0.3, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
-let data = { jobs: [] }, byId = new Map(), shown = PAGE, view = "match", stageFilter = "", openMenu = null;
+let data = { jobs: [] }, byId = new Map(), shown = PAGE, view = "match", stageFilter = "", openMenu = null, paneId = null;
 let tracker = load(STORE, {});
 const sel = { levels: new Set(), places: new Set(), sites: new Set() };
 
@@ -619,10 +690,20 @@ function emptyState(title, text) {
 }
 
 function jobRow(j) {
-  const li = el("li", null, { className: "row" });
+  const li = el("li", null, { className: `row${j.id === paneId ? " cur" : ""}` });
+  li.dataset.id = j.id;
   const title = el("div", null, { className: "title" });
   if (j.new) title.append(el("span", null, { className: "dot", title: "New in the last run" }));
-  title.append(link(j));
+  const url = safeUrl(j.url);
+  const name = url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" })
+    : el("button", j.title, { type: "button", className: "linkish" });
+  name.dataset.open = "";
+  name.onclick = e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;  // new tab: leave it to the browser
+    e.preventDefault(); openPane(j.id);
+  };
+  li.onclick = e => { if (!e.target.closest("a, button")) openPane(j.id); };
+  title.append(name);
   if (j.level !== "Not stated") title.append(el("span", j.level, { className: "tag" }));
   if (j.experience) title.append(el("span", j.experience, { className: "tag" }));
   if (j.remote) title.append(el("span", "Remote", { className: "tag" }));
@@ -681,12 +762,195 @@ function render({ enter = false } = {}) {
       animate(r, [{ opacity: 0, transform: "translateY(4px)" }, { opacity: 1, transform: "none" }],
         { duration: 240, delay: i * 12, fill: "backwards" }));
   }
+  renderPulse(rows, counts);
+  if (paneId) renderPane();
   $("more").hidden = rows.length <= shown;
   $("more").textContent = `Show ${Math.min(PAGE, rows.length - shown).toLocaleString()} more`;
   localStorage.setItem(PREFS, JSON.stringify({ view, q: $("q").value, company: $("company").value, age: $("age").value,
     sort: $("sort").value, hideTracked: $("hideTracked").checked,
     levels: [...sel.levels], places: [...sel.places], sites: [...sel.sites] }));
 }
+
+// ---------- pulse ----------
+const dayKey = t => new Date(t).toLocaleDateString("en-CA");  // YYYY-MM-DD in local time
+function renderPulse(rows, counts) {
+  const box = $("pulse");
+  box.hidden = false;
+  // When each job in this list was first seen, over the last 14 days.
+  const days = Array.from({ length: 14 }, (_, i) => dayKey(Date.now() - (13 - i) * 864e5));
+  const per = Object.fromEntries(days.map(d => [d, 0]));
+  for (const j of rows) { const d = dayKey(j.first_seen); if (d in per) per[d]++; }
+  const top = Math.max(1, ...Object.values(per)), total = days.reduce((a, d) => a + per[d], 0);
+  const fmt = d => new Date(`${d}T12:00`).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  const spark = el("div", null, { className: "spark" });
+  spark.setAttribute("role", "img");
+  spark.setAttribute("aria-label", `Jobs first seen per day, last 14 days: ${days.map(d => `${fmt(d)} ${per[d]}`).join(", ")}`);
+  spark.append(...days.map((d, i) => {
+    const b = el("i", null, { className: per[d] ? (i === 13 ? "today" : "") : "zero", title: `${fmt(d)}: ${per[d]}` });
+    b.style.setProperty("--v", `${(per[d] / top) * 100}%`);
+    return b;
+  }));
+  const axis = el("div", null, { className: "axis" });
+  axis.append(el("span", fmt(days[0])), el("span", "Today"));
+  const seen = el("section");
+  seen.append(el("h2", `${total.toLocaleString()} first seen in 14 days`), spark, axis);
+
+  const week = Date.now() - 7 * 864e5;
+  const stats = el("dl", null, { className: "stats" });
+  for (const [k, v] of [["Companies", new Set(rows.map(j => j.company)).size], ["Remote", rows.filter(j => j.remote).length],
+    ["New this week", rows.filter(j => Date.parse(j.first_seen) >= week).length]])
+    stats.append(el("dt", k), el("dd", v.toLocaleString()));
+
+  // Level counts ignore the level filter itself, like the Level menu, so each says what choosing it shows.
+  const lv = LEVELS.filter(l => counts.levels[l] || sel.levels.has(l));
+  const most = Math.max(1, ...lv.map(l => counts.levels[l] || 0));
+  const bars = el("div", null, { className: "bars" });
+  bars.append(...lv.map(l => {
+    const n = counts.levels[l] || 0;
+    const b = el("button", null, { type: "button", title: sel.levels.has(l) ? `Stop filtering by ${l}` : `Show only ${l}` });
+    b.setAttribute("aria-pressed", sel.levels.has(l));
+    const bar = el("span", null, { className: "track-bar" }), fill = el("i");
+    fill.style.setProperty("--v", `${(n / most) * 100}%`);
+    bar.append(fill);
+    b.append(el("span", l), el("span", n.toLocaleString(), { className: "n" }), bar);
+    b.onclick = () => {
+      sel.levels.has(l) ? sel.levels.delete(l) : sel.levels.add(l); shown = PAGE; render({ enter: true });
+      $("pulse").querySelector(`.bars button:nth-child(${lv.indexOf(l) + 1})`)?.focus({ preventScroll: true });
+    };
+    return b;
+  }));
+  const levels = el("section");
+  levels.append(el("h2", "Level"), bars);
+  box.replaceChildren(seen, stats, levels);
+}
+
+// ---------- job details pane ----------
+function openPane(id) {
+  const was = paneId;
+  paneId = id;
+  document.querySelectorAll("#list .row.cur").forEach(r => r.classList.remove("cur"));
+  document.querySelector(`#list .row[data-id="${CSS.escape(id)}"]`)?.classList.add("cur");
+  renderPane();
+  const pane = $("pane");
+  if (!was) {
+    pane.hidden = false;
+    document.querySelector(".app").classList.add("paned");
+    animate(pane, [{ opacity: 0, transform: "translateX(24px)" }, { opacity: 1, transform: "none" }], { duration: 260 });
+    if (matchMedia("(max-width: 860px)").matches) $("paneTitle").focus();
+  }
+  pane.scrollTop = 0;
+}
+function closePane(refocus) {
+  if (!paneId) return;
+  const id = paneId;
+  paneId = null;
+  $("pane").hidden = true;
+  document.querySelector(".app").classList.remove("paned");
+  const row = document.querySelector(`#list .row[data-id="${CSS.escape(id)}"]`);
+  row?.classList.remove("cur");
+  if (refocus) row?.querySelector("[data-open]")?.focus({ preventScroll: true });
+}
+function renderPane() {
+  const j = byId.get(paneId);
+  if (!j) return closePane();
+  const t = tracker[j.id];
+  const head = el("div", null, { className: "pane-head" });
+  const close = el("button", null, { type: "button", className: "btn quiet icon", title: "Close (Esc)" });
+  close.setAttribute("aria-label", "Close job details");
+  close.append(icon("x"));
+  close.onclick = () => closePane(true);
+  head.append(avatar(j.company), el("span", j.company, { className: "co" }), close);
+  const h = el("h2", j.title, { id: "paneTitle", tabIndex: -1 });
+
+  const tags = el("div", null, { className: "tags" });
+  if (j.new) tags.append(el("span", "New in the last run", { className: "tag new" }));
+  if (j.level !== "Not stated") tags.append(el("span", j.level, { className: "tag" }));
+  if (j.remote) tags.append(el("span", "Remote", { className: "tag" }));
+  if (!j.match) tags.append(el("span", "Outside filters", { className: "tag out" }));
+
+  const actions = el("div", null, { className: "pane-actions" });
+  const url = safeUrl(j.url);
+  if (url) {
+    const go = el("a", "Open posting", { className: "btn primary", href: url, target: "_blank", rel: "noopener" });
+    go.prepend(icon("out"));
+    actions.append(go);
+  }
+  const tb = el("button", t ? `Tracked · ${t.status}` : "Track", { type: "button", className: `btn${t ? " on" : ""}` });
+  tb.prepend(icon("bookmark"));
+  tb.onclick = () => {
+    if (tracker[j.id]) return showView("tracker");
+    const from = tb.getBoundingClientRect();
+    tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() };
+    save(); render();
+    $("pane").querySelector(".pane-actions .btn.on")?.focus({ preventScroll: true });
+    flyToTracker(from);
+  };
+  actions.append(tb);
+
+  const when = iso => {
+    if (!iso) return "Not given";
+    const date = new Date(iso).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+    return Date.now() - Date.parse(iso) < 14 * 864e5 ? `${date} (${ago(iso)})` : date;
+  };
+  const facts = el("dl", null, { className: "facts" });
+  for (const [k, v] of [["Location", j.location || "Not given"], ["Cities", place(j).join(", ")],
+    ["Experience", j.experience || "Not given"], ["Level", j.level === "Not stated" ? "Not stated" : `${j.level} (guessed)`],
+    ["First seen", when(j.first_seen)], ["Posted", when(j.posted)], ["Job site", site(j.source)],
+    ["Your filters", j.match ? "Matches" : "Outside them"]])
+    facts.append(el("dt", k), el("dd", v));
+
+  const others = data.jobs.filter(o => o.company === j.company && o.id !== j.id)
+    .sort((a, b) => (b.match - a.match) || (b.first_seen || "").localeCompare(a.first_seen || ""));
+  const parts = [head, h, ...(tags.childElementCount ? [tags] : []), actions, facts];
+  if (others.length) {
+    const h3 = el("h3", `More at ${j.company}`);
+    h3.append(el("span", others.length.toLocaleString(), { className: "n" }));
+    if ($("company").value !== j.company) {
+      const all = el("button", "Show all in the list", { type: "button", className: "clear" });
+      all.onclick = () => { $("company").value = j.company; shown = PAGE; render({ enter: true }); };
+      h3.append(all);
+    }
+    const ul = el("ul", null, { className: "others" });
+    ul.append(...others.slice(0, 8).map(o => {
+      const li = el("li"), b = el("button", null, { type: "button" });
+      b.append(el("span", o.title), el("small", [o.level !== "Not stated" && o.level, place(o).join(", "), ago(o.first_seen)].filter(Boolean).join(" · ")));
+      b.onclick = () => openPane(o.id);
+      li.append(b);
+      return li;
+    }));
+    parts.push(h3, ul);
+  }
+  const keys = el("p", null, { className: "keys" });
+  keys.innerHTML = "<kbd>j</kbd> <kbd>k</kbd> next and previous · <kbd>t</kbd> track · <kbd>Esc</kbd> close";
+  parts.push(keys);
+  $("pane").replaceChildren(...parts);
+}
+
+// Move through the list from the keyboard; with the pane open, it follows.
+function moveRow(step) {
+  let rows = [...document.querySelectorAll("#list .row")];
+  if (!rows.length) return;
+  let i = rows.findIndex(r => r.contains(document.activeElement));
+  if (i < 0) i = rows.findIndex(r => r.classList.contains("cur"));
+  if (i < 0) i = step > 0 ? -1 : rows.length;
+  if (i + step >= rows.length && !$("more").hidden) { $("more").click(); rows = [...document.querySelectorAll("#list .row")]; }
+  const next = rows[i + step];
+  if (!next) return;
+  next.querySelector("[data-open]").focus({ preventScroll: true });
+  next.scrollIntoView({ block: "nearest", behavior: calm.matches ? "auto" : "smooth" });
+  if (paneId) openPane(next.dataset.id);
+  else { document.querySelectorAll("#list .row.cur").forEach(r => r.classList.remove("cur")); next.classList.add("cur"); }
+}
+
+// ---------- list export ----------
+$("listCsv").onclick = () => {
+  const q = v => `"${String(v ?? "").replaceAll('"', '""')}"`;
+  const lines = [["Company", "Role", "Level", "Experience", "Location", "Remote", "Job site", "First seen", "Posted", "Matches filters", "Link"].map(q).join(",")];
+  for (const j of filtered().rows) lines.push([j.company, j.title, j.level, j.experience, j.location, j.remote ? "Yes" : "No",
+    site(j.source), j.first_seen, j.posted, j.match ? "Yes" : "No", j.url].map(q).join(","));
+  download(`job-watch-${view}-${today()}.csv`, lines.join("\n"), "text/csv");
+};
+$("listJson").onclick = () => download(`job-watch-${view}-${today()}.json`, JSON.stringify(filtered().rows, null, 1), "application/json");
 
 // ---------- tracker ----------
 function setStatus(id, status) {
@@ -844,6 +1108,7 @@ if (REPO) {
 // ---------- views ----------
 function showView(v, instant) {
   const toTracker = v === "tracker";
+  closePane();
   if (!toTracker) { view = v; stageFilter = ""; }
   const wasJobs = !$("jobsView").hidden;
   $("jobsView").hidden = toTracker;
@@ -868,11 +1133,22 @@ $("q").addEventListener("input", () => { clearTimeout(typing); typing = setTimeo
 for (const id of ["company", "age", "sort", "hideTracked"])
   $(id).addEventListener("change", () => { shown = PAGE; render({ enter: true }); });
 addEventListener("keydown", e => {
-  if (e.key === "Escape") closeMenu(true);
-  if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
+  if (document.querySelector("dialog[open]")) return;
+  if (e.key === "Escape") { if (openMenu) closeMenu(true); else closePane(true); return; }
+  if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "/") {
     e.preventDefault();
     if ($("jobsView").hidden) showView(view);
     $("q").focus();
+    return;
+  }
+  if ($("jobsView").hidden || openMenu) return;
+  // j/k always; the arrow keys only while the pane is open, so they still scroll the page otherwise.
+  const step = { j: 1, k: -1 }[e.key] ?? (paneId ? { ArrowDown: 1, ArrowUp: -1 }[e.key] : undefined);
+  if (step) { e.preventDefault(); moveRow(step); return; }
+  if (e.key === "t") {
+    const row = document.activeElement.closest?.("#list .row") || document.querySelector("#list .row.cur");
+    row?.querySelector(".track:not(.on)")?.click();
   }
 });
 $("more").onclick = () => {
