@@ -78,7 +78,8 @@ def snapshot(jobs, new_ids, prev, failed_keys, now):
         first = prev_by_id.get(j["id"], {}).get("first_seen", now)
         out.append({**j, "first_seen": first, "new": j["id"] in new_ids})
     out += [{**m, "new": False} for m in prev if m["id"].rsplit(":", 1)[0] in failed_keys]
-    return sorted(out, key=lambda m: (m["first_seen"], m["company"], m["title"]), reverse=True)
+    out.sort(key=lambda m: (m["company"].lower(), m["title"]))
+    return sorted(out, key=lambda m: m["first_seen"], reverse=True)  # newest first, then company A-Z
 
 
 def issue_body(new_matches, latest_url):
