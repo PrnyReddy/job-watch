@@ -1,0 +1,69 @@
+# Every entry is a case-insensitive regular expression, matched as a whole word
+# (wrapped in \b...\b). Plain words work as they are; use regex only when you need it.
+title:
+  # A title must contain at least one of these...
+  include:
+    - ai
+    - ml
+    - machine learning
+    - llms?
+    - gen ?ai
+    - agents?
+    - agentic
+    - full[\s-]?stack
+    - platform
+    - back[\s-]?end
+  # ...and at least one of these, so "Support Agent" or "Platform Marketing Lead" stay out.
+  require_any:
+    - engineers?
+    - engineering
+    - developer
+    - sde
+    - swe
+    - scientist
+    - architect
+    - programmer
+    - member of technical staff
+  # ...and none of these.
+  exclude:
+    - (senior|sr\.?)\s*staff
+    - principal
+    - managers?
+    - director
+    - head of
+    - vp
+    - vice president
+    - interns?
+    - internship
+    - sales
+
+location:
+  # The location text must contain one of these. Lever's country code and Ashby's
+  # address country are added to the location text, so "India" covers most boards.
+  include:
+    - india
+    - bengaluru
+    - bangalore
+    - hyderabad
+    - pune
+    - mumbai
+    - (new )?delhi
+    - ncr
+    - gurgaon
+    - gurugram
+    - noida
+    - chennai
+    - kolkata
+    - ahmedabad
+    - kochi
+    - jaipur
+    - chandigarh
+    - coimbatore
+    - apac
+    - asia[\s-]?pacific
+    - asia
+    - worldwide
+    - anywhere
+    - global
+  # A bare "Remote" with no region is usually US-only. Set true to include it anyway.
+  allow_bare_remote: false
