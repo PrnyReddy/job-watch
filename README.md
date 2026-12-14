@@ -13,6 +13,22 @@ own careers pages. It never scrapes LinkedIn, Naukri or any other site.
 | Lever | `api.lever.co/v0/postings/{company}?mode=json` | [Postings API](https://github.com/lever/postings-api) |
 | Ashby | `api.ashbyhq.com/posting-api/job-board/{name}` | [Public job posting API](https://developers.ashbyhq.com/docs/public-job-posting-api) |
 
+## A live run
+
+The first [`workflow_dispatch` run](https://github.com/PrnyReddy/job-watch/actions/runs/49213071754),
+on 2026-12-14, seeded the state:
+
+| | |
+| --- | --- |
+| Boards checked | 121 (61 Greenhouse, 12 Lever, 48 Ashby), 0 failed |
+| Open jobs seen | 16,469 |
+| Jobs matching the default filters | 149, at 52 companies |
+| Alerts on that run | 0, by design: the first run seeds and does not alert on the backlog |
+| Whole job, checkout to commit | 14 s |
+
+The [second run](https://github.com/PrnyReddy/job-watch/actions/runs/49213131712) seeded 0 boards and
+found 0 new matches, so it opened no issue.
+
 ## How it works
 
 Every hour, at minute 23, [`watch.yml`](.github/workflows/watch.yml) runs `python -m job_watch`. It:
