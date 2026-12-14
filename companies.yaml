@@ -185,3 +185,4 @@ companies:
   - {name: Zenoti, ats: greenhouse, token: zenoti}
   - {name: Zeta, ats: lever, token: zeta}
   - {name: Zscaler, ats: greenhouse, token: zscaler}
+  - {name: "Postman", ats: workday, token: "postman.wd108/careers"}
