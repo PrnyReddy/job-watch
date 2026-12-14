@@ -1,0 +1,45 @@
+name: watch
+
+on:
+  schedule:
+    - cron: "23 * * * *"  # hourly, off the top of the hour when GitHub's scheduler is busiest
+  workflow_dispatch:
+
+permissions:
+  contents: write  # commit state/seen.json and data/latest.json
+  issues: write    # open the alert issue
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.13"
+      - run: uv sync --locked --no-dev
+      - name: Poll boards
+        run: uv run --no-dev python -m job_watch
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Open an issue for new matches
+        if: hashFiles('out/issue.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "$(cat out/issue_title.txt)" --body-file out/issue.md \
+            --assignee "${{ github.repository_owner }}"
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/seen.json data/latest.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Update seen jobs and latest matches"
+          git pull -q --rebase && git push -q
