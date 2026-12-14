@@ -1,16 +1,54 @@
 {
- "generated_at": "2026-12-14T18:00:13+00:00",
+ "generated_at": "2026-12-14T18:22:38+00:00",
  "stats": {
   "boards": 174,
-  "boards_ok": 174,
-  "boards_failed": 0,
-  "boards_seeded": 31,
-  "jobs_seen": 29256,
-  "matches": 429,
-  "new_matches": 1,
-  "jobs_in_locations": 7386
+  "boards_ok": 137,
+  "boards_failed": 37,
+  "boards_seeded": 0,
+  "jobs_seen": 24673,
+  "matches": 428,
+  "new_matches": 0,
+  "jobs_in_locations": 7383
  },
- "failed": {},
+ "failed": {
+  "workday:analogdevices.wd1/External": "HTTPError: 429",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run"
+ },
  "matches": [
   {
    "company": "Cadence",
@@ -3523,7 +3561,7 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": true
+   "new": false
   },
   {
    "company": "Sprinklr",
@@ -3788,15 +3826,15 @@
    "new": false
   },
   {
-   "company": "Adobe",
-   "experience": null,
    "id": "workday:adobe.wd5/external_experienced:R173685",
-   "location": "Noida; India",
-   "posted": "2026-11-24",
-   "source": "workday",
+   "company": "Adobe",
    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
-   "updated": null,
+   "location": "Noida; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Senior",
    "remote": false,
    "places": [
@@ -3806,15 +3844,15 @@
    "new": false
   },
   {
-   "company": "Adobe",
-   "experience": null,
    "id": "workday:adobe.wd5/external_experienced:R171487-1",
-   "location": "2 Locations; India",
-   "posted": "2026-12-14",
-   "source": "workday",
+   "company": "Adobe",
    "title": "Machine Learning Engineer 3",
-   "updated": null,
+   "location": "2 Locations; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Machine-Learning-Engineer-3_R171487-1",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Senior",
    "remote": false,
    "places": [],
@@ -4985,24 +5023,6 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:agoda:8063904",
-   "company": "Agoda",
-   "title": "Backend Lead Software Engineer (Level 5) | Gurugram based",
-   "location": "Gurugram",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/8063904",
-   "posted": "2026-07-14T01:23:02-04:00",
-   "updated": "2026-12-10T04:36:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
   {
@@ -6813,30 +6833,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273834",
+   "id": "greenhouse:rubrik:8273724",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
-   "posted": "2026-10-15T01:43:23-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "posted": "2026-10-21T08:26:49-04:00",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+   "posted": "2026-10-21T08:35:37-04:00",
    "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -6867,12 +6869,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273724",
+   "id": "greenhouse:rubrik:8273808",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-   "posted": "2026-10-21T08:35:37-04:00",
+   "location": "Bangalore, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
+   "posted": "2026-10-21T08:26:49-04:00",
    "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -6885,13 +6887,13 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8318044",
+   "id": "greenhouse:rubrik:8273834",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-   "posted": "2026-10-28T00:05:46-04:00",
-   "updated": "2026-12-14T11:24:41-05:00",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
+   "posted": "2026-10-15T01:43:23-04:00",
+   "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -6909,6 +6911,24 @@
    "location": "Bengaluru, India",
    "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
    "posted": "2026-11-25T01:37:05-05:00",
+   "updated": "2026-12-14T11:24:41-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8318044",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bengaluru, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+   "posted": "2026-10-28T00:05:46-04:00",
    "updated": "2026-12-14T11:24:41-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -7360,24 +7380,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -7391,6 +7393,24 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
