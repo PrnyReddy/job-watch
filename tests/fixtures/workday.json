@@ -1,0 +1,67 @@
+{
+ "total": 2,
+ "facets": [
+  {
+   "facetParameter": "locationMainGroup",
+   "values": [
+    {
+     "facetParameter": "locationHierarchy1",
+     "descriptor": "Locations",
+     "values": [
+      {
+       "descriptor": "India",
+       "id": "2fcb99c455831013ea52b82135ba3266",
+       "count": 228
+      },
+      {
+       "descriptor": "Armenia",
+       "id": "d21cf68980ad0128000fd2c6b107c000",
+       "count": 5
+      }
+     ]
+    },
+    {
+     "facetParameter": "locations",
+     "descriptor": "Sites",
+     "values": [
+      {
+       "descriptor": "India, Bengaluru",
+       "id": "91336993fab910af6d6fb9748af4c1df",
+       "count": 179
+      },
+      {
+       "descriptor": "India, Gurugram",
+       "id": "f28ae3c49d2601aff203e114d301695f",
+       "count": 9
+      },
+      {
+       "descriptor": "Armenia, Remote",
+       "id": "d21cf68980ad01f2f9f0b1bdb5075e07",
+       "count": 2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "jobPostings": [
+  {
+   "title": "Senior Director, Real Estate and Site Services",
+   "externalPath": "/job/India-Bengaluru/Senior-Director--Real-Estate-and-Site-Services_JR2031626",
+   "locationsText": "India, Bengaluru",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR2031626"
+   ]
+  },
+  {
+   "title": "Senior HPC AI Cluster Engineer",
+   "externalPath": "/job/Israel-Yokneam/Senior-HPC-and-AI-Cluster-Administrator_JR2012342",
+   "locationsText": "3 Locations",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "JR2012342"
+   ]
+  }
+ ]
+}

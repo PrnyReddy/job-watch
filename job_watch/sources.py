@@ -6,6 +6,8 @@ Only official, unauthenticated job-board endpoints are used:
   Ashby       https://developers.ashbyhq.com/docs/public-job-posting-api
   SmartRecruiters  https://developers.smartrecruiters.com/docs/posting-api
   Recruitee   https://docs.recruitee.com/reference/offers
+  Workday     no public docs: the same JSON endpoint that the company's own myworkdayjobs.com careers
+              site calls, which its robots.txt does not disallow. Fetched politely, India only.
 """
 
 import gzip
@@ -15,7 +17,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 USER_AGENT = "job-watch/0.1 (+https://github.com/PrnyReddy/job-watch)"
 
@@ -29,9 +31,14 @@ URLS = {
 }
 
 
-def get_json(url, timeout=30, retries=1):
-    """GET a JSON document. One retry, with backoff, on 429 and 5xx."""
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"})
+def get_json(url, timeout=30, retries=1, body=None):
+    """GET (or POST, with a JSON body) a JSON document. One retry, with backoff, on 429 and 5xx."""
+    headers = {"User-Agent": USER_AGENT, "Accept-Encoding": "gzip", "Accept": "application/json"}
+    data = None
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+        data = json.dumps(body).encode()
+    req = urllib.request.Request(url, data=data, headers=headers)
     for attempt in range(retries + 1):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -121,10 +128,91 @@ def normalize(company, raw):
             loc = _join(j.get("location"), j.get("city"), j.get("country"), *others)
             out.append(job(j["id"], j.get("title"), loc, j.get("careers_url"), j.get("published_at"), j.get("updated_at")))
         return out
+    if ats == "workday":
+        host, site = _workday(token)
+        today = datetime.now(timezone.utc).date()
+        # Workday writes "3 Locations" for multi-site jobs; a board fetched with its India filter is all India.
+        def loc(text):
+            return _join(text, "India") if raw.get("india") and "india" not in (text or "").lower() else text or ""
+        return [job(j["externalPath"].rsplit("_", 1)[-1] if "_" in j["externalPath"] else j["externalPath"],
+                    j.get("title"), loc(j.get("locationsText")), f"https://{host}/{site}{j['externalPath']}",
+                    _workday_posted(j.get("postedOn"), today), None)
+                for j in raw["jobPostings"] if j.get("externalPath")]
     raise ValueError(f"unknown ats {ats!r}")
 
 
+def _workday(token):
+    """'nvidia.wd5/NVIDIAExternalCareerSite' -> ('nvidia.wd5.myworkdayjobs.com', 'NVIDIAExternalCareerSite')."""
+    tenant_dc, site = token.split("/", 1)
+    return f"{tenant_dc}.myworkdayjobs.com", site
+
+
+def _workday_posted(text, today):
+    """Workday only says "Posted Today", "Posted 3 Days Ago" or "Posted 30+ Days Ago"."""
+    if not text:
+        return None
+    t = text.lower()
+    days = 0 if "today" in t else 1 if "yesterday" in t else int(m.group(1)) if (m := re.search(r"(\d+)", t)) else None
+    return None if days is None else (today - timedelta(days=days)).isoformat()
+
+
+INDIA = re.compile(r"\b(india|ind|bangalore|bengaluru|hyderabad|pune|mumbai|chennai|gurgaon|gurugram|noida|delhi|"
+                   r"karnataka|kolkata|ahmedabad|kochi)\b", re.I)
+
+
+def _facet_values(facets, parent=None):
+    """Flatten Workday's nested facets to (parameter, value) pairs."""
+    for f in facets or []:
+        for v in f.get("values") or []:
+            if "facetParameter" in v:
+                yield from _facet_values([v])
+            else:
+                yield f["facetParameter"], v
+
+
+def _india_facet(facets):
+    """The filter that limits a Workday board to India: its country value if it has one, else every
+    location value in India. Returns {parameter: [ids]}, or {} if the board has neither."""
+    values = list(_facet_values(facets))
+    for param, v in values:
+        if v.get("descriptor") == "India":
+            return {param: [v["id"]]}
+    by_param = {}
+    for param, v in values:
+        if "location" in param.lower() and INDIA.search(v.get("descriptor") or ""):
+            by_param.setdefault(param, []).append(v["id"])
+    if not by_param:
+        return {}
+    param = max(by_param, key=lambda p: len(by_param[p]))
+    return {param: by_param[param]}
+
+
+def fetch_workday(company, max_pages=100):
+    """Workday pages at 20 postings. Ask for India only when the tenant has an India filter.
+
+    shortcut: India is hardcoded and pages are capped at 100 (2,000 postings); make the country a
+    per-company option if you watch Workday boards elsewhere.
+    """
+    host, site = _workday(company["token"])
+    tenant = host.split(".")[0]
+    url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    first = get_json(url, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
+    facets = _india_facet(first.get("facets"))
+    postings, total, offset = [], None, 0
+    for _ in range(max_pages):
+        page = get_json(url, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
+        total = total or page.get("total") or 0  # later pages may report total 0
+        postings += page.get("jobPostings") or []
+        offset += 20
+        if not page.get("jobPostings") or offset >= total:
+            break
+        time.sleep(0.2)
+    return normalize(company, {"jobPostings": postings, "india": bool(facets)})
+
+
 def fetch(company):
+    if company["ats"] == "workday":
+        return fetch_workday(company)
     url = URLS[company["ats"]]
     if company["ats"] != "smartrecruiters":
         return normalize(company, get_json(url.format(token=company["token"])))
@@ -147,6 +235,7 @@ BOARD_PATTERNS = [
     (r"jobs\.ashbyhq\.com/([\w.%-]+)", "ashby"),
     (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
     (r"//(?!www\.|app\.|api\.)([\w-]+)\.recruitee\.com", "recruitee"),
+    (r"([\w-]+\.wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?!wday\b)([\w-]+)", "workday"),
 ]
 
 
@@ -154,7 +243,7 @@ def find_board(text):
     """First supported job board named in a URL or page. None if there is none."""
     for pattern, ats in BOARD_PATTERNS:
         if m := re.search(pattern, text):
-            return ats, m.group(1)
+            return ats, "/".join(m.groups())
     return None
 
 
