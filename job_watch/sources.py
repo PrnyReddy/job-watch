@@ -247,6 +247,8 @@ def keka_jobs(subdomain, get=None):
     m = re.search(r"/ats/documents/([0-9a-f-]{36})/", page)
     if not m:
         raise ValueError("no Keka careers portal on this page")
+    # shortcut: only the "default" portal is read; a company with a named portal would show 0 jobs. Read
+    # khConfig.portalName from the page if one turns up.
     return get_json(f"https://{subdomain}.keka.com/careers/api/embedjobs/default/active/{m.group(1)}")
 
 
