@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from job_watch import sources, watch
+from job_watch import sources, watch, workday_cache
 from job_watch.sources import normalize
 from job_watch.watch import compile_filters, diff, enrich, matches, run
 
@@ -451,3 +451,47 @@ def test_zoho_jobs_and_normalize():
     assert sources.find_board("https://acme.zohorecruit.in/jobs/Careers") == ("zoho", "acme.zohorecruit.in")
     with pytest.raises(ValueError):
         sources.zoho_jobs("<html>no jobs</html>")
+
+
+# Workday jobs fetched on another machine (job_watch/workday_cache.py)
+
+def test_workday_cache_build_keeps_last_good_jobs_on_failure(repo):
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(2)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, *wd]}))
+    job = {"id": "workday:w0.wd1/x:1", "title": "ML Engineer", "location": "Bengaluru, India"}
+    calls = []
+
+    def first(c):
+        calls.append(c["token"])
+        return ([job], None) if c["token"] == "w0.wd1/x" else (None, "HTTPError: 429")
+
+    ok, failed = workday_cache.build(repo, first, pause=0, rate_limit_pause=0)
+    assert calls == ["w0.wd1/x", "w1.wd1/x"]  # Workday boards only
+    assert ok == 1 and list(failed) == ["workday:w1.wd1/x"]
+    cache = json.loads((repo / "state/workday_cache.json").read_text())
+    assert cache["boards"]["workday:w0.wd1/x"]["jobs"] == [job]
+
+    ok, failed = workday_cache.build(repo, lambda c: (None, "HTTPError: 429"), pause=0, rate_limit_pause=0)
+    again = json.loads((repo / "state/workday_cache.json").read_text())["boards"]
+    assert ok == 0 and again["workday:w0.wd1/x"] == cache["boards"]["workday:w0.wd1/x"]
+
+
+def test_run_uses_fresh_workday_cache_and_fetches_when_stale(repo):
+    from datetime import datetime, timedelta, timezone
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(2)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": wd}))
+    now = datetime.now(timezone.utc)
+    (repo / "state").mkdir(exist_ok=True)
+    workday_cache.write_cache(repo / "state/workday_cache.json", now.isoformat(), {
+        "workday:w0.wd1/x": {"at": now.isoformat(), "jobs": []},
+        "workday:w1.wd1/x": {"at": (now - timedelta(hours=7)).isoformat(), "jobs": []},
+    })
+    calls = []
+
+    def fetch(c):
+        calls.append(c["token"])
+        return [], None
+
+    stats = run(repo, fetch, env={})
+    assert calls == ["w1.wd1/x"]  # w0 came from the fresh cache, w1's cache was stale
+    assert stats["boards_failed"] == 0

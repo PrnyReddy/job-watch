@@ -25,6 +25,7 @@ from job_watch.sources import fetch, resolve
 MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
 WORKDAY_COOLDOWN_S = 60  # pause after Workday says 429, before one more try
+WORKDAY_CACHE_MAX_AGE_H = 6  # use jobs from state/workday_cache.json while they are this fresh
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
 
@@ -200,8 +201,15 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     wd_path = root / "state/workday.json"
     wd_ok = json.loads(wd_path.read_text()) if wd_path.exists() else {}
     deadline, tripped, cooled = time.monotonic() + WORKDAY_BUDGET_S, [], []
+    # Jobs a machine Workday accepts fetched for us (job_watch/workday_cache.py); fresh ones replace a live fetch.
+    cache_file = root / "state/workday_cache.json"
+    wd_cache = json.loads(cache_file.read_text())["boards"] if cache_file.exists() else {}
+    fresh_after = datetime.now(timezone.utc).timestamp() - WORKDAY_CACHE_MAX_AGE_H * 3600
 
     def workday_fetch(c):
+        hit = wd_cache.get(f"workday:{c['token']}")
+        if hit and datetime.fromisoformat(hit["at"]).timestamp() > fresh_after:
+            return hit["jobs"], None
         while True:
             if tripped or time.monotonic() > deadline:
                 return None, "skipped: Workday rate limit or time budget reached this run"

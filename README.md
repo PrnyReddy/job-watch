@@ -25,8 +25,17 @@ Workday has no public docs. This is the endpoint its own careers site calls, and
 allows it. Only India postings are fetched, one board at a time.
 
 **Workday limit:** Workday usually answers GitHub's servers with HTTP 429 (too many requests),
-even for a single request. Each run stops Workday at the first 429, after one request, so
-the other boards are never delayed. Workday boards fill in only on runs that Workday lets through.
+even for a single request, while it answers a home connection normally. So Workday is fetched from
+a Mac instead: `scripts/install-workday-mac.sh` makes a separate clone and a launchd job that runs
+every hour while the Mac is awake. The job fetches the Workday boards and pushes
+`state/workday_cache.json`, which starts a watch run. Runs use those jobs while they are under 6 hours
+old. Without them, a run tries Workday itself: it pauses once on a 429, then stops, so other boards
+are never delayed.
+
+```bash
+scripts/install-workday-mac.sh          # set up; log in ~/Library/Logs/job-watch-workday.log
+launchctl bootout gui/$(id -u)/job-watch.workday   # stop it
+```
 
 Workable (its jobs API needs a key) and in-house careers sites such as Flipkart's are not supported.
 
