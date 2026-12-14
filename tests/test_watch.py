@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from job_watch import sources
+from job_watch import sources, watch
 from job_watch.sources import normalize
 from job_watch.watch import compile_filters, diff, enrich, matches, run
 
@@ -398,7 +398,8 @@ def test_add_company_rejects_bad_input_and_unknown_boards(repo):
     assert (repo / "companies.yaml").read_text() == before
 
 
-def test_workday_stops_after_first_429_and_other_boards_still_run(repo):
+def test_workday_pauses_once_on_429_then_stops_and_other_boards_still_run(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_COOLDOWN_S", 0)
     wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
     (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, *wd]}))
     calls = []
@@ -409,10 +410,33 @@ def test_workday_stops_after_first_429_and_other_boards_still_run(repo):
         return (None, "HTTPError: 429") if c["ats"] == "workday" else ok(c)
 
     stats = run(repo, fetch, env={})
-    assert calls.count("w0.wd1/x") == 1 and "w1.wd1/x" not in calls and "w2.wd1/x" not in calls
+    assert calls.count("w0.wd1/x") == 2 and "w1.wd1/x" not in calls and "w2.wd1/x" not in calls
     assert stats["boards_failed"] == 3 and stats["boards_ok"] == 1
     failed = json.loads((repo / "data/latest.json").read_text())["failed"]
     assert failed["workday:w2.wd1/x"].startswith("skipped")
+
+
+def test_workday_recovers_after_pause_and_oldest_boards_go_first(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_COOLDOWN_S", 0)
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [*wd]}))
+    (repo / "state").mkdir(exist_ok=True)
+    (repo / "state/workday.json").write_text(json.dumps({"workday:w0.wd1/x": "2026-12-14T10:00:00+00:00",
+                                                         "workday:w1.wd1/x": "2026-12-14T09:00:00+00:00"}))
+    calls, limited = [], {"w2.wd1/x": 1}
+
+    def fetch(c):
+        calls.append(c["token"])
+        if limited.get(c["token"]):
+            limited[c["token"]] -= 1
+            return None, "HTTPError: 429"
+        return [], None
+
+    stats = run(repo, fetch, env={})
+    # never-fetched w2 first (and retried after its pause), then the older w1, then w0
+    assert calls == ["w2.wd1/x", "w2.wd1/x", "w1.wd1/x", "w0.wd1/x"]
+    assert stats["boards_failed"] == 0
+    assert set(json.loads((repo / "state/workday.json").read_text())) == {f"workday:w{i}.wd1/x" for i in range(3)}
 
 
 # Zoho Recruit (fixture trimmed from AIVOX's public careers page)

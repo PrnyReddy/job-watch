@@ -23,7 +23,8 @@ import yaml
 from job_watch.sources import fetch, resolve
 
 MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
-WORKDAY_BUDGET_S = 240  # all Workday boards together, per run
+WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
+WORKDAY_COOLDOWN_S = 60  # pause after Workday says 429, before one more try
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
 
@@ -192,22 +193,33 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     keys = [f"{c['ats']}:{c['token']}" for c in companies]
-    # Workday rate-limits hard, so its boards go one at a time, stop at the first 429, and get a time budget.
-    # The other boards never wait on them; a skipped board keeps its state and is tried again next run.
-    deadline, tripped = time.monotonic() + WORKDAY_BUDGET_S, []
+    # Workday rate-limits per burst of requests, so its boards go one at a time within a time budget. On a 429
+    # they pause once and try again; a second 429 ends Workday for this run. Boards refreshed longest ago go
+    # first, so over a few runs every board gets its turn. Others never wait on them; a skipped board keeps
+    # its state and is tried again next run.
+    wd_path = root / "state/workday.json"
+    wd_ok = json.loads(wd_path.read_text()) if wd_path.exists() else {}
+    deadline, tripped, cooled = time.monotonic() + WORKDAY_BUDGET_S, [], []
 
     def workday_fetch(c):
-        if tripped or time.monotonic() > deadline:
-            return None, "skipped: Workday rate limit or time budget reached this run"
-        jobs, err = fetcher(c)
-        if err and "429" in err:
-            tripped.append(c["token"])
-        return jobs, err
+        while True:
+            if tripped or time.monotonic() > deadline:
+                return None, "skipped: Workday rate limit or time budget reached this run"
+            jobs, err = fetcher(c)
+            if not (err and "429" in err):
+                return jobs, err
+            if cooled or deadline - time.monotonic() < WORKDAY_COOLDOWN_S + 30:
+                tripped.append(c["token"])
+                return jobs, err
+            cooled.append(c["token"])
+            time.sleep(WORKDAY_COOLDOWN_S)
 
+    order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday", wd_ok.get(keys[i], "")))
     with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
-        futures = [workday.submit(workday_fetch, c) if c["ats"] == "workday" else pool.submit(fetcher, c)
-                   for c in companies]
-        fetched = [f.result() for f in futures]
+        futures = {i: workday.submit(workday_fetch, companies[i]) if companies[i]["ats"] == "workday"
+                   else pool.submit(fetcher, companies[i]) for i in order}
+        fetched = [futures[i].result() for i in range(len(companies))]
+    wd_ok.update({k: now for c, k, (jobs, _) in zip(companies, keys, fetched) if c["ats"] == "workday" and jobs is not None})
     # A known board that suddenly returns no jobs is treated as failed, so its backlog does not re-alert later.
     fetched = [(None, "empty response") if jobs == [] and state.get(k) else (jobs, err)
                for k, (jobs, err) in zip(keys, fetched)]
@@ -234,6 +246,7 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     state_path.parent.mkdir(exist_ok=True)
     latest_path.parent.mkdir(exist_ok=True)
     cache_path.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
+    wd_path.write_text(json.dumps(wd_ok, indent=1, sort_keys=True) + "\n")
     state_path.write_text(json.dumps(new_state, indent=1, sort_keys=True) + "\n")
     latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
                                       indent=1) + "\n")
