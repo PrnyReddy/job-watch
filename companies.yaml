@@ -19,6 +19,7 @@ companies:
   - {name: Agoda, ats: greenhouse, token: agoda}
   - {name: Airbnb, ats: greenhouse, token: airbnb}
   - {name: Airwallex, ats: ashby, token: airwallex}
+  - {name: Amantya Technologies, ats: keka, token: amantya}
   - {name: Amplitude, ats: ashby, token: amplitude}
   - {name: Analog Devices, ats: workday, token: analogdevices.wd1/External}
   - {name: Anthropic, ats: greenhouse, token: anthropic}
@@ -38,11 +39,13 @@ companies:
   - {name: Cadence, ats: workday, token: cadence.wd1/External_Careers}
   - {name: Canonical, ats: greenhouse, token: canonical}
   - {name: Cerebras, ats: ashby, token: cerebras}
+  - {name: Ceremorphic, ats: keka, token: ceremorphictechnologies}
   - {name: Ciena, ats: workday, token: ciena.wd5/Careers}
   - {name: Citi, ats: workday, token: citi.wd5/2}
   - {name: ClickHouse, ats: ashby, token: clickhouse}
   - {name: Cloudflare, ats: greenhouse, token: cloudflare}
   - {name: Cockroach Labs, ats: greenhouse, token: cockroachlabs}
+  - {name: Coditude, ats: keka, token: coditude}
   - {name: Cognition, ats: ashby, token: cognition}
   - {name: Cohere, ats: ashby, token: cohere}
   - {name: Coinbase, ats: greenhouse, token: coinbase}
@@ -73,14 +76,18 @@ companies:
   - {name: Experian, ats: smartrecruiters, token: Experian}
   - {name: F5, ats: workday, token: ffive.wd5/f5jobs}
   - {name: Factory, ats: ashby, token: factory}
+  - {name: "Fairdeal.Market", ats: keka, token: fairdealmarket}
   - {name: FamPay, ats: lever, token: fampay}
   - {name: Fastly, ats: greenhouse, token: fastly}
   - {name: Figma, ats: greenhouse, token: figma}
   - {name: Fivetran, ats: greenhouse, token: fivetran}
   - {name: Freshworks, ats: smartrecruiters, token: Freshworks}
+  - {name: Fynd, ats: keka, token: fynd}
+  - {name: GDTC, ats: keka, token: gdtc}
   - {name: GitLab, ats: greenhouse, token: gitlab}
   - {name: Glance, ats: greenhouse, token: glance}
   - {name: Glean, ats: greenhouse, token: gleanwork}
+  - {name: GoKwik, ats: keka, token: gokwik}
   - {name: Grab, ats: smartrecruiters, token: Grab}
   - {name: Grafana Labs, ats: greenhouse, token: grafanalabs}
   - {name: Groww, ats: greenhouse, token: groww}
@@ -93,6 +100,7 @@ companies:
   - {name: HP, ats: workday, token: hp.wd5/ExternalCareerSite}
   - {name: HPE, ats: workday, token: hpe.wd5/Jobsathpe}
   - {name: Identixweb, ats: keka, token: identixweb}
+  - {name: Impact Analytics, ats: keka, token: impactanalytics}
   - {name: InMobi, ats: greenhouse, token: inmobi}
   - {name: Intel, ats: workday, token: intel.wd1/External}
   - {name: Kickdrum, ats: keka, token: kickdrum}
@@ -112,6 +120,7 @@ companies:
   - {name: Medtronic, ats: workday, token: medtronic.wd1/MedtronicCareers}
   - {name: Meesho, ats: lever, token: meesho}
   - {name: MetaMask, ats: greenhouse, token: consensys}
+  - {name: Metaplore, ats: keka, token: metaplore}
   - {name: Micron, ats: workday, token: micron.wd1/External}
   - {name: Mindbody, ats: ashby, token: mindbody}
   - {name: Mindtickle, ats: lever, token: mindtickle}
@@ -173,11 +182,13 @@ companies:
   - {name: Supabase, ats: ashby, token: supabase}
   - {name: Swiggy, ats: smartrecruiters, token: Swiggy}
   - {name: Target, ats: workday, token: target.wd5/targetcareers}
+  - {name: Techdome, ats: keka, token: techdome}
   - {name: Temporal, ats: ashby, token: temporal}
   - {name: Thomson Reuters, ats: workday, token: thomsonreuters.wd5/External_Career_Site}
   - {name: Toast, ats: greenhouse, token: toast}
   - {name: Together AI, ats: greenhouse, token: togetherai}
   - {name: Toptal, ats: lever, token: toptal}
+  - {name: TripJack, ats: keka, token: tripjack}
   - {name: TrueFoundry, ats: greenhouse, token: truefoundry}
   - {name: Turing, ats: greenhouse, token: turing}
   - {name: Turno, ats: keka, token: turno}
