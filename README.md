@@ -27,7 +27,11 @@ Workable (its jobs API needs a key) and in-house careers sites such as Flipkart'
 
 ## Add a company
 
-Add a line to [`companies.yaml`](companies.yaml). Either paste the careers page:
+On the portal, press **+ Add company** and paste the careers page. It opens a prefilled GitHub
+issue; submit it. A workflow finds the job board, adds the company, starts a run and replies on
+the issue. It acts only on issues the repo owner opens.
+
+Or add a line to [`companies.yaml`](companies.yaml) yourself. Either paste the careers page:
 
 ```yaml
   - {url: https://razorpay.com/jobs/}

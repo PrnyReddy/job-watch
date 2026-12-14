@@ -84,6 +84,12 @@
   details.add form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 14px; margin-top: 12px; }
   .note { color: var(--ink-3); font-size: 13px; }
   details.failed { margin-top: 24px; color: var(--ink-2); }
+  dialog { border: 1px solid var(--rule); border-radius: 10px; background: var(--card); color: var(--ink);
+    padding: 20px; width: min(460px, 92vw); }
+  dialog::backdrop { background: rgb(0 0 0 / .45); }
+  dialog h2 { margin: 0 0 6px; font-size: 17px; }
+  dialog form { display: grid; gap: 12px; margin-top: 12px; }
+  dialog .actions { display: flex; gap: 8px; justify-content: flex-end; }
   @media (max-width: 760px) { td.src, th.src, td.when, th.when { display: none; } td.co { white-space: normal; } }
 </style>
 </head>
@@ -96,6 +102,7 @@
       <button role="tab" id="tab-jobs" aria-selected="true" aria-controls="jobs">Jobs</button>
       <button role="tab" id="tab-tracker" aria-selected="false" aria-controls="tracker">Tracker <span id="trackCount"></span></button>
     </nav>
+    <button type="button" class="btn primary" id="addCompany" hidden>+ Add company</button>
   </header>
 
   <section class="panel" id="jobs" role="tabpanel" aria-labelledby="tab-jobs">
@@ -167,6 +174,21 @@
     </table>
   </section>
 </main>
+<dialog id="addDialog" aria-labelledby="addTitle">
+  <h2 id="addTitle">Add a company</h2>
+  <p class="note">Paste its careers page. This opens a prefilled issue on GitHub; submit it there. A workflow
+    finds the job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee or Workday), adds the company,
+    starts a run and replies on the issue. Its jobs show up here a few minutes later.</p>
+  <form id="addCompanyForm" method="dialog">
+    <label class="field"><span>Careers page or job board URL</span>
+      <input name="url" type="url" required placeholder="https://razorpay.com/jobs/"></label>
+    <label class="field"><span>Company name (optional)</span><input name="name" maxlength="80"></label>
+    <div class="actions">
+      <button class="btn" type="button" id="addCancel">Cancel</button>
+      <button class="btn primary" type="submit">Continue on GitHub</button>
+    </div>
+  </form>
+</dialog>
 <script>
 "use strict";
 // On GitHub Pages, read the data straight from the branch, so the page is current after every run.
@@ -174,6 +196,7 @@ const onPages = location.hostname.endsWith(".github.io");
 const SRC = onPages
   ? `https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/data/jobs.json`
   : "data/jobs.json";
+const REPO = onPages ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
 const STORE = "job-watch:tracker:v1", PREFS = "job-watch:filters:v1";
 const STATUSES = ["Saved", "Applied", "Interviewing", "Offer", "Rejected", "Withdrawn"];
 const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not stated"];
@@ -374,6 +397,20 @@ $("addForm").onsubmit = e => {
     status: f.status, applied_on: f.status === "Saved" ? "" : today(), notes: "", updated: today() };
   save(); e.target.reset(); render();
 };
+
+// ---------- add a company: a prefilled issue that .github/workflows/add-company.yml acts on ----------
+if (REPO) {
+  $("addCompany").hidden = false;
+  $("addCompany").onclick = () => $("addDialog").showModal();
+  $("addCancel").onclick = () => $("addDialog").close();
+  $("addCompanyForm").onsubmit = e => {
+    const f = new FormData(e.target);
+    const params = new URLSearchParams({ template: "add-company.yml", title: `Add company: ${f.get("name") || f.get("url")}`,
+      url: f.get("url"), name: f.get("name") });
+    window.open(`https://github.com/${REPO}/issues/new?${params}`, "_blank", "noopener");
+    e.target.reset();
+  };
+}
 
 // ---------- tabs, controls, load ----------
 for (const [tab, panel] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
