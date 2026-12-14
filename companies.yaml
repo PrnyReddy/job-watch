@@ -108,6 +108,7 @@ companies:
   - {name: PostHog, ats: ashby, token: posthog}
   - {name: Postscript, ats: greenhouse, token: postscript}
   - {name: Pure Storage, ats: greenhouse, token: purestorage}
+  - {name: Razorpay, url: https://razorpay.com/jobs/}
   - {name: Railway, ats: ashby, token: railway}
   - {name: Redis, ats: ashby, token: redis}
   - {name: Replit, ats: ashby, token: replit}
