@@ -10,6 +10,8 @@ Only official, unauthenticated job-board endpoints are used:
   Workday     no public docs: the same JSON endpoint that the company's own myworkdayjobs.com careers
               site calls, which its robots.txt does not disallow. Fetched politely, India only.
   Keka        the public job list each company's {company}.keka.com/careers page loads.
+  Himalayas   its free public search API, https://himalayas.app/api (no key), for remote jobs open to India.
+              Its terms: apply links unchanged, and a visible link to the job on Himalayas.
   Telegram    a public channel's web preview, t.me/s/{channel}, which anyone can open without logging in.
               Each post becomes a job; its company, role, location and experience are read from the text.
 """
@@ -165,6 +167,17 @@ def normalize(company, raw):
                         "company": f["company"] or name, "channel": token, "text": p["text"][:1500],
                         "post": f"https://t.me/{token}/{p['id']}", "board": f["board"]})
         return out
+    if ats == "himalayas":
+        out = []
+        for j in raw:
+            places = j.get("locationRestrictions") or []
+            # A job open to 80 countries lists them all; India is what matters here.
+            where = ("India and %d other countries" % (len(places) - 1) if len(places) > 3 and "India" in places
+                     else "; ".join(places) or "Worldwide")
+            posted = datetime.fromtimestamp(int(j["pubDate"]), timezone.utc).isoformat(timespec="seconds") if j.get("pubDate") else None
+            out.append({**job(j["guid"].split("/companies/")[-1], j.get("title"), f"Remote; {where}", j["applicationLink"],
+                              posted, None), "company": j.get("companyName") or name, "via": j["guid"]})
+        return out
     if ats == "workday":
         host, site = _workday(token)
         today = datetime.now(timezone.utc).date()
@@ -224,27 +237,40 @@ def _india_facet(facets):
     return {param: by_param[param]}
 
 
+# Each board's India filter, by token. run() loads and saves it with its state, so the request that discovers
+# a board's filters is made once, not every run.
+WORKDAY_FACETS = {}
+
+
 def fetch_workday(company, max_pages=100):
-    """Workday pages at 20 postings. Ask for India only when the tenant has an India filter.
+    """Workday pages at 20 postings, newest first. Ask for India only when the tenant has an India filter.
+
+    With company["known"] (the job ids seen before), stop at the first page that holds a known job: the rest
+    were seen already. A board then costs one request a run instead of one per 20 jobs.
 
     shortcut: India is hardcoded and pages are capped at 100 (2,000 postings); make the country a
     per-company option if you watch Workday boards elsewhere.
     """
     host, site = _workday(company["token"])
-    tenant = host.split(".")[0]
+    tenant, token, known = host.split(".")[0], company["token"], company.get("known")
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    first = get_json(url, retries=1, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
-    facets = _india_facet(first.get("facets"))
-    postings, total, offset = [], None, 0
+    if token not in WORKDAY_FACETS:
+        first = get_json(url, retries=1, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
+        WORKDAY_FACETS[token] = _india_facet(first.get("facets"))
+        time.sleep(1)
+    facets = WORKDAY_FACETS[token]
+    jobs, total, offset = [], None, 0
     for _ in range(max_pages):
-        time.sleep(0.5)
+        if offset:
+            time.sleep(1)
         page = get_json(url, retries=1, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
         total = total or page.get("total") or 0  # later pages may report total 0
-        postings += page.get("jobPostings") or []
+        got = normalize(company, {"jobPostings": page.get("jobPostings") or [], "india": bool(facets)})
+        jobs += got
         offset += 20
-        if not page.get("jobPostings") or offset >= total:
+        if not got or offset >= total or (known and any(j["id"] in known for j in got)):
             break
-    return normalize(company, {"jobPostings": postings, "india": bool(facets)})
+    return jobs
 
 
 def zoho_jobs(page):
@@ -359,6 +385,19 @@ def telegram_channel(name, get=None, pages=2):
     return posts
 
 
+def himalayas_jobs(queries, pages=2, get=None):
+    """Remote jobs open to India for each comma-separated search, newest first, without repeats."""
+    get = get or get_json
+    seen, out = set(), []
+    for q in [q.strip() for q in queries.split(",") if q.strip()]:
+        for page in range(1, pages + 1):
+            got = get(f"https://himalayas.app/jobs/api/search?country=IN&sort=recent&page={page}&q={urllib.parse.quote(q)}")
+            out += [j for j in got.get("jobs") or [] if j["guid"] not in seen and not seen.add(j["guid"])]
+            if len(got.get("jobs") or []) < 20:
+                break
+    return out
+
+
 def fetch(company):
     if company["ats"] == "workday":
         return fetch_workday(company)
@@ -368,6 +407,8 @@ def fetch(company):
         return normalize(company, keka_jobs(company["token"]))
     if company["ats"] == "telegram":
         return normalize(company, telegram_channel(company["token"]))
+    if company["ats"] == "himalayas":
+        return normalize(company, himalayas_jobs(company["token"]))
     url = URLS[company["ats"]]
     if company["ats"] != "smartrecruiters":
         return normalize(company, get_json(url.format(token=company["token"])))

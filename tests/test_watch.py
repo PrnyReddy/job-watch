@@ -320,6 +320,7 @@ def test_workday_fetch_pages_with_india_filter(monkeypatch):
 
     monkeypatch.setattr(sources, "get_json", fake)
     monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+    monkeypatch.setattr(sources, "WORKDAY_FACETS", {})
     jobs = sources.fetch_workday(WD)
     assert calls[1]["appliedFacets"] == {"locationHierarchy1": ["2fcb99c455831013ea52b82135ba3266"]}
     assert len(jobs) == 1 and jobs[0]["location"] == "India, Bengaluru"  # page size 20, total 2: one page
@@ -546,3 +547,68 @@ def test_resolve_telegram_channel_only_from_its_own_url():
     assert sources.resolve({"url": "https://t.me/s/AiIndiaJobs"})["token"] == "AiIndiaJobs"
     page = '<a href="https://t.me/acme_news">our channel</a> <a href="https://boards.greenhouse.io/acme">jobs</a>'
     assert sources.resolve({"url": "https://acme.com/careers"}, get=lambda u: page)["ats"] == "greenhouse"
+
+
+
+def test_workday_partial_read_uses_saved_filter_and_stops_at_a_known_job(monkeypatch):
+    posts = raw("workday")["jobPostings"] * 30  # three full pages
+    calls = []
+
+    def fake(url, body=None, **kw):
+        calls.append(body)
+        return {"total": len(posts), "jobPostings": posts[body["offset"]:body["offset"] + 20]}
+
+    monkeypatch.setattr(sources, "get_json", fake)
+    monkeypatch.setattr(sources.time, "sleep", lambda s: None)
+    monkeypatch.setattr(sources, "WORKDAY_FACETS", {WD["token"]: {"locations": ["x"]}})
+    known = {f"workday:{WD['token']}:JR2012342"}
+    sources.fetch_workday({**WD, "known": known})
+    assert len(calls) == 1 and calls[0]["appliedFacets"] == {"locations": ["x"]}  # no filter lookup, one page
+
+
+def test_run_reads_workday_partially_between_full_reads(repo, monkeypatch):
+    from datetime import datetime, timezone
+    W = {"name": "W", "ats": "workday", "token": "w.wd1/x"}
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [W]}))
+    old = {"id": "workday:w.wd1/x:1", "company": "W", "title": "ML Engineer", "location": "Bengaluru, India",
+           "url": "https://w/1", "posted": None, "updated": None, "source": "workday", "experience": None}
+    seen = []
+
+    def fetch(c):
+        seen.append(c.get("known"))
+        return ([old] if len(seen) == 1 else [{**old, "id": "workday:w.wd1/x:2", "url": "https://w/2"}]), None
+
+    run(repo, fetch, env={})  # first run: a full read
+    state = json.loads((repo / "state/workday.json").read_text())["workday:w.wd1/x"]
+    assert state["full"] <= datetime.now(timezone.utc).isoformat()
+    stats = run(repo, fetch, env={})  # second run: partial, only the new job comes back
+    assert seen == [None, {"workday:w.wd1/x:1"}]
+    ids = {j["id"] for j in json.loads((repo / "data/jobs.json").read_text())["jobs"]}
+    assert ids == {"workday:w.wd1/x:1", "workday:w.wd1/x:2"} and stats["new_matches"] == 1
+    assert json.loads((repo / "state/seen.json").read_text())["workday:w.wd1/x"] == ["workday:w.wd1/x:1", "workday:w.wd1/x:2"]
+
+
+# Himalayas (fixture trimmed from its public search API)
+
+def test_himalayas_jobs_and_normalize():
+    data = raw("himalayas")
+    urls = []
+
+    def get(url):
+        urls.append(url)
+        return data if "page=1" in url and "q=AI" in url else {"jobs": data["jobs"][:1]}
+
+    got = sources.himalayas_jobs("AI engineer, LLM", get=get)
+    assert len(got) == 3 and urls[0].startswith("https://himalayas.app/jobs/api/search?country=IN&sort=recent&page=1&q=AI%20engineer")
+    jobs = normalize({"name": "Himalayas", "ats": "himalayas", "token": "AI engineer"}, got)
+    assert jobs[0]["location"] == "Remote; Worldwide" and jobs[0]["url"] == data["jobs"][0]["applicationLink"]
+    assert jobs[0]["via"] == data["jobs"][0]["guid"] and jobs[0]["company"] == data["jobs"][0]["companyName"]
+    assert jobs[2]["location"] == "Remote; India and 3 other countries"
+    assert jobs[0]["posted"].startswith("20")
+
+
+def test_add_company_goes_into_companies_not_into_not_suggested(repo):
+    (repo / "companies.yaml").write_text("not_suggested:\n  - greenhouse:x  # 404\n\ncompanies:\n  - {name: A, ats: lever, token: a}\n")
+    add_company(repo, "https://t.me/AiIndiaJobs", "AI Jobs")
+    cfg = yaml.safe_load((repo / "companies.yaml").read_text())
+    assert cfg["not_suggested"] == ["greenhouse:x"] and cfg["companies"][-1]["token"] == "AiIndiaJobs"

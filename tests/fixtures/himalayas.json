@@ -1,0 +1,46 @@
+{
+ "totalCount": 893,
+ "jobs": [
+  {
+   "title": "AI Trainer (ML Engineering)",
+   "companyName": "micro1",
+   "companySlug": "micro1",
+   "locationRestrictions": [],
+   "pubDate": 1797253210,
+   "applicationLink": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
+   "guid": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
+   "seniority": [
+    "Mid-level"
+   ]
+  },
+  {
+   "title": "Launch your own AI product: monthly allowance from day one + profit share",
+   "companyName": "Arkscale Ventures",
+   "companySlug": "arkscale-ventures",
+   "locationRestrictions": [],
+   "pubDate": 1797199103,
+   "applicationLink": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share?utm_source=api",
+   "guid": "https://himalayas.app/companies/arkscale-ventures/jobs/launch-your-own-ai-product-monthly-allowance-from-day-one-profit-share",
+   "seniority": [
+    "Mid-level"
+   ]
+  },
+  {
+   "title": "AI Engineer",
+   "companyName": "Synthlane Technologies Private Limited",
+   "companySlug": "synthlane-technologies-private-limited",
+   "locationRestrictions": [
+    "Afghanistan",
+    "Albania",
+    "India",
+    "Japan"
+   ],
+   "pubDate": 1797279679,
+   "applicationLink": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer?utm_source=api",
+   "guid": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
+   "seniority": [
+    "Mid-level"
+   ]
+  }
+ ]
+}

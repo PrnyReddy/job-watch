@@ -15,16 +15,18 @@ import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
 
+from job_watch import sources
 from job_watch.sources import fetch, resolve
 
 MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
 WORKDAY_COOLDOWN_S = 60  # pause after Workday says 429, before one more try
+WORKDAY_FULL_EVERY_H = 24  # read every page of a Workday board this often; in between, only its new jobs
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
 
@@ -200,8 +202,18 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     # they pause once and try again; a second 429 ends Workday for this run. Boards refreshed longest ago go
     # first, so over a few runs every board gets its turn. Others never wait on them; a skipped board keeps
     # its state and is tried again next run.
+    # Workday lists newest first, so between full reads a board is read only up to its first known job, and its
+    # India filter is remembered: one request a board instead of one per 20 jobs plus one to find the filter.
     wd_path = root / "state/workday.json"
-    wd_ok = json.loads(wd_path.read_text()) if wd_path.exists() else {}
+    wd = {k: v if isinstance(v, dict) else {"ok": v} for k, v in
+          (json.loads(wd_path.read_text()) if wd_path.exists() else {}).items()}
+    sources.WORKDAY_FACETS.update({c["token"]: wd[k]["facets"] for c, k in zip(companies, keys) if "facets" in wd.get(k, {})})
+    full_after = (datetime.now(timezone.utc) - timedelta(hours=WORKDAY_FULL_EVERY_H)).isoformat(timespec="seconds")
+    partial = {k for c, k in zip(companies, keys)
+               if c["ats"] == "workday" and state.get(k) and wd.get(k, {}).get("full", "") > full_after}
+    companies = [{**c, "known": set(state[k])} if k in partial else c for c, k in zip(companies, keys)]
+    jobs_path = root / "data/jobs.json"
+    prev_jobs = json.loads(jobs_path.read_text())["jobs"] if jobs_path.exists() else []
     deadline, tripped, cooled = time.monotonic() + WORKDAY_BUDGET_S, [], []
 
     def workday_fetch(c):
@@ -217,12 +229,27 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
             cooled.append(c["token"])
             time.sleep(WORKDAY_COOLDOWN_S)
 
-    order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday", wd_ok.get(keys[i], "")))
+    # Cheap partial reads first, then full reads, longest-unread first: a 429 then costs the fewest boards.
+    order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday", keys[i] not in partial,
+                                                         wd.get(keys[i], {}).get("ok", "")))
     with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
         futures = {i: workday.submit(workday_fetch, companies[i]) if companies[i]["ats"] == "workday"
                    else pool.submit(fetcher, companies[i]) for i in order}
         fetched = [futures[i].result() for i in range(len(companies))]
-    wd_ok.update({k: now for c, k, (jobs, _) in zip(companies, keys, fetched) if c["ats"] == "workday" and jobs is not None})
+    for i, (c, k) in enumerate(zip(companies, keys)):
+        jobs, err = fetched[i]
+        if c["ats"] != "workday" or jobs is None:
+            continue
+        entry = wd.setdefault(k, {})
+        entry["ok"] = now
+        if k in partial:  # a partial read: the board's other jobs are last run's
+            got = {j["id"] for j in jobs}
+            fetched[i] = (jobs + [{x: v for x, v in p.items() if x not in ("match", "new", "first_seen")} for p in prev_jobs
+                                  if p["id"].rsplit(":", 1)[0] == k and p["id"] not in got], err)
+        else:
+            entry["full"] = now
+        if c["token"] in sources.WORKDAY_FACETS:
+            entry["facets"] = sources.WORKDAY_FACETS[c["token"]]
     # A known board that suddenly returns no jobs is treated as failed, so its backlog does not re-alert later.
     fetched = [(None, "empty response") if jobs == [] and state.get(k) else (jobs, err)
                for k, (jobs, err) in zip(keys, fetched)]
@@ -231,14 +258,14 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     failed.update(unresolved)
 
     new_state, new_jobs, seeded = diff(state, results)
+    for k in partial & set(new_state):  # a partial read does not see closed jobs: keep known ids until a full read
+        new_state[k] = sorted(set(new_state[k]) | set(state[k]))
     all_jobs = [j for jobs in results.values() if jobs for j in jobs]
     located = [enrich(j) for j in all_jobs if location_ok(j, filters)]
     matched = [j for j in located if title_ok(j, filters)]
     new_ids = {j["id"] for j in new_jobs}
     new_matches = [j for j in matched if j["id"] in new_ids]
     latest = snapshot(matched, new_ids, prev, set(failed), now)
-    jobs_path = root / "data/jobs.json"
-    prev_jobs = json.loads(jobs_path.read_text())["jobs"] if jobs_path.exists() else []
     match_ids = {m["id"] for m in latest}
     in_locations = [{**j, "match": j["id"] in match_ids}
                     for j in snapshot(located, new_ids, prev_jobs, set(failed), now)]
@@ -256,7 +283,7 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     state_path.parent.mkdir(exist_ok=True)
     latest_path.parent.mkdir(exist_ok=True)
     cache_path.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
-    wd_path.write_text(json.dumps(wd_ok, indent=1, sort_keys=True) + "\n")
+    wd_path.write_text(json.dumps(wd, indent=1, sort_keys=True) + "\n")
     state_path.write_text(json.dumps(new_state, indent=1, sort_keys=True) + "\n")
     latest_path.write_text(json.dumps({"generated_at": now, "stats": stats, "failed": failed, "matches": latest},
                                       indent=1) + "\n")
