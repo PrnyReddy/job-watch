@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:  # run right away when you add a company or change a filter
     branches: [main]
-    paths: [companies.yaml, filters.yaml, state/workday_cache.json]  # also when the Mac pushes Workday jobs
+    paths: [companies.yaml, filters.yaml]
 
 permissions:
   contents: write  # commit state/ and data/
