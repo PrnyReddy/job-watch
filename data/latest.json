@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T23:10:47+00:00",
+ "generated_at": "2026-12-14T23:12:23+00:00",
  "stats": {
-  "boards": 213,
-  "boards_ok": 170,
+  "boards": 214,
+  "boards_ok": 171,
   "boards_failed": 43,
-  "boards_seeded": 0,
-  "jobs_seen": 25488,
-  "matches": 613,
+  "boards_seeded": 1,
+  "jobs_seen": 25501,
+  "matches": 616,
   "new_matches": 0,
-  "jobs_in_locations": 8588
+  "jobs_in_locations": 8603
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -56,6 +56,60 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "keka:linearloop:124727",
+   "company": "Linear Loop",
+   "title": "AI/ML Developer - LL",
+   "location": "Ahmedabad; India",
+   "url": "https://linearloop.keka.com/careers/jobdetails/124727",
+   "posted": "2026-01-23T05:40:08.91Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "0-2 years",
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Ahmedabad"
+   ],
+   "first_seen": "2026-12-14T23:12:23+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:linearloop:48981",
+   "company": "Linear Loop",
+   "title": "Full Stack Developer",
+   "location": "Ahmedabad; India",
+   "url": "https://linearloop.keka.com/careers/jobdetails/48981",
+   "posted": "2025-06-02T09:25:24.683Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3-5 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Ahmedabad"
+   ],
+   "first_seen": "2026-12-14T23:12:23+00:00",
+   "new": false
+  },
+  {
+   "id": "keka:linearloop:172530",
+   "company": "Linear Loop",
+   "title": "Senior Full-Stack Developer \u2013 Architecture & AI",
+   "location": "Ahmedabad; India",
+   "url": "https://linearloop.keka.com/careers/jobdetails/172530",
+   "posted": "2026-12-02T11:50:49.143Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "5 to 8 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Ahmedabad"
+   ],
+   "first_seen": "2026-12-14T23:12:23+00:00",
+   "new": false
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:99brightminds/jobs/full-stack-engineer-node-js-react-next-js",
    "company": "99brightminds",
@@ -10199,42 +10253,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "posted": "2026-10-21T08:26:49-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8318044",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-   "posted": "2026-10-28T00:05:46-04:00",
-   "updated": "2026-12-14T11:24:41-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:rubrik:8318071",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
@@ -10253,12 +10271,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273717",
+   "id": "greenhouse:rubrik:8273724",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
-   "posted": "2026-10-21T08:34:00-04:00",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+   "posted": "2026-10-21T08:35:37-04:00",
    "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -10271,12 +10289,12 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8273724",
+   "id": "greenhouse:rubrik:8273808",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-   "posted": "2026-10-21T08:35:37-04:00",
+   "location": "Bangalore, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
+   "posted": "2026-10-21T08:26:49-04:00",
    "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
@@ -10307,6 +10325,24 @@
    "new": false
   },
   {
+   "id": "greenhouse:rubrik:8318044",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bengaluru, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+   "posted": "2026-10-28T00:05:46-04:00",
+   "updated": "2026-12-14T11:24:41-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:rubrik:8358790",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
@@ -10314,6 +10350,24 @@
    "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
    "posted": "2026-11-21T03:44:36-05:00",
    "updated": "2026-12-14T11:24:42-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8273717",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
+   "posted": "2026-10-21T08:34:00-04:00",
+   "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -10764,24 +10818,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -10795,6 +10831,24 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
