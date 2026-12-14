@@ -6,11 +6,13 @@ Only official, unauthenticated job-board endpoints are used:
   Ashby       https://developers.ashbyhq.com/docs/public-job-posting-api
   SmartRecruiters  https://developers.smartrecruiters.com/docs/posting-api
   Recruitee   https://docs.recruitee.com/reference/offers
+  Zoho Recruit  the job list embedded in the company's public careers page (robots.txt allows /jobs/).
   Workday     no public docs: the same JSON endpoint that the company's own myworkdayjobs.com careers
               site calls, which its robots.txt does not disallow. Fetched politely, India only.
 """
 
 import gzip
+import html
 import json
 import re
 import time
@@ -74,7 +76,7 @@ def normalize(company, raw):
     """Turn one board's raw response into a list of jobs in the shared schema."""
     ats, token, name = company["ats"], company["token"], company["name"]
 
-    def job(job_id, title, location, url, posted, updated):
+    def job(job_id, title, location, url, posted, updated, experience=None):
         return {
             "id": f"{ats}:{token}:{job_id}",
             "company": name,
@@ -84,6 +86,7 @@ def normalize(company, raw):
             "posted": _iso(posted),
             "updated": _iso(updated),
             "source": ats,
+            "experience": experience,
         }
 
     if ats == "greenhouse":
@@ -127,6 +130,16 @@ def normalize(company, raw):
             others = [x for l in j.get("locations") or [] for x in (l.get("name"), l.get("country"))]
             loc = _join(j.get("location"), j.get("city"), j.get("country"), *others)
             out.append(job(j["id"], j.get("title"), loc, j.get("careers_url"), j.get("published_at"), j.get("updated_at")))
+        return out
+    if ats == "zoho":
+        out = []
+        for j in raw:
+            title = j.get("Posting_Title") or ""
+            loc = _join(j.get("City"), j.get("State"), j.get("Country"), "Remote" if j.get("Remote_Job") else "")
+            if re.search(r"\bindia\b", title, re.I) and "india" not in loc.lower():
+                loc = _join(loc, "India")  # Zoho remote jobs often name the country only in the title
+            out.append(job(j["id"], title, loc, f"https://{token}/jobs/Careers/{j['id']}", j.get("Date_Opened"), None,
+                           exp if (exp := (j.get("Work_Experience") or "").strip()) and re.fullmatch(r"[\d\s+\-–to]+(years?|yrs?)?", exp, re.I) else None))
         return out
     if ats == "workday":
         host, site = _workday(token)
@@ -210,9 +223,20 @@ def fetch_workday(company, max_pages=100):
     return normalize(company, {"jobPostings": postings, "india": bool(facets)})
 
 
+def zoho_jobs(page):
+    """Zoho Recruit careers pages carry their job list as JSON in <input type="hidden" id="jobs" value="...">."""
+    tag = re.search(r'<input\b[^>]*\bid="jobs"[^>]*>', page)
+    value = tag and re.search(r'\bvalue="([^"]*)"', tag.group(0))
+    if not value:
+        raise ValueError("no job list on this Zoho Recruit page")
+    return json.loads(html.unescape(value.group(1)))
+
+
 def fetch(company):
     if company["ats"] == "workday":
         return fetch_workday(company)
+    if company["ats"] == "zoho":
+        return normalize(company, zoho_jobs(get_text(f"https://{company['token']}/jobs/Careers")))
     url = URLS[company["ats"]]
     if company["ats"] != "smartrecruiters":
         return normalize(company, get_json(url.format(token=company["token"])))
@@ -235,6 +259,7 @@ BOARD_PATTERNS = [
     (r"jobs\.ashbyhq\.com/([\w.%-]+)", "ashby"),
     (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
     (r"//(?!www\.|app\.|api\.)([\w-]+)\.recruitee\.com", "recruitee"),
+    (r"([\w-]+\.zohorecruit\.(?:com|in|eu|com\.au|jp))", "zoho"),
     (r"([\w-]+\.wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?!wday\b)([\w-]+)", "workday"),
 ]
 
@@ -289,6 +314,6 @@ def resolve(entry, get=get_text, fetcher=None):
             except Exception:
                 continue
     if not found:
-        raise ValueError("no supported job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee) found")
+        raise ValueError("no supported job board found")
     ats, token = found
     return {**entry, "ats": ats, "token": token, "name": entry.get("name") or token}

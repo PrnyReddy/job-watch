@@ -37,7 +37,8 @@ def test_normalize_greenhouse():
     assert j == {"id": "greenhouse:anthropic:5505190008", "company": "Anthropic",
                  "title": "Account Executive, Beneficial Deployments - India", "location": "Bangalore, India",
                  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505190008",
-                 "posted": "2026-12-10T10:00:41-05:00", "updated": "2026-12-11T09:33:23-05:00", "source": "greenhouse"}
+                 "posted": "2026-12-10T10:00:41-05:00", "updated": "2026-12-11T09:33:23-05:00", "source": "greenhouse",
+                 "experience": None}
 
 
 def test_normalize_lever_adds_country_and_converts_epoch_ms():
@@ -412,3 +413,17 @@ def test_workday_stops_after_first_429_and_other_boards_still_run(repo):
     assert stats["boards_failed"] == 3 and stats["boards_ok"] == 1
     failed = json.loads((repo / "data/latest.json").read_text())["failed"]
     assert failed["workday:w2.wd1/x"].startswith("skipped")
+
+
+# Zoho Recruit (fixture trimmed from AIVOX's public careers page)
+
+def test_zoho_jobs_and_normalize():
+    data = sources.zoho_jobs((FIX / "zoho.html").read_text())
+    jobs = normalize({"name": "AIVOX", "ats": "zoho", "token": "aivox.zohorecruit.com"}, data)
+    assert [j["location"] for j in jobs] == ["Remote", "Remote; India", "Johannesburg; Gauteng; South Africa"]
+    assert jobs[0]["url"] == "https://aivox.zohorecruit.com/jobs/Careers/773269000001197056"
+    assert [j["experience"] for j in jobs] == ["1-3 years", None, None]  # description text is not experience
+    assert enrich(jobs[0])["level"] == "Entry"  # from "1-3 years", since the title says nothing
+    assert sources.find_board("https://acme.zohorecruit.in/jobs/Careers") == ("zoho", "acme.zohorecruit.in")
+    with pytest.raises(ValueError):
+        sources.zoho_jobs("<html>no jobs</html>")

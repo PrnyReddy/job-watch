@@ -86,6 +86,9 @@ def enrich(job):
     """Add the fields the portal filters on: level, remote and places."""
     title, loc = job["title"], job["location"] or ""
     level = next((name for name, rx in LEVELS if rx.search(title)), "Not stated")
+    if level == "Not stated" and (m := re.match(r"\s*(\d+)", job.get("experience") or "")):
+        years = int(m.group(1))  # the low end of "1-3 years", from boards that publish experience
+        level = "Entry" if years < 2 else "Mid" if years < 5 else "Senior" if years < 8 else "Staff"
     places = [name for name, rx in PLACES if rx.search(loc)]
     return {**job, "level": level, "remote": bool(REMOTE.search(loc)), "places": places}
 

@@ -39,7 +39,7 @@ def add_company(root, url, name="", resolver=resolve):
         board = resolver({"url": url, "name": name})
     except Exception as e:
         return False, (f"Could not find a supported job board at {url} ({e}). Supported: Greenhouse, Lever, "
-                       "Ashby, SmartRecruiters, Recruitee and Workday. In-house careers sites can't be read.")
+                       "Ashby, SmartRecruiters, Recruitee, Zoho Recruit and Workday. In-house careers sites can't be read.")
     ats, token = board["ats"], board["token"]
     for c in companies:
         if (c.get("ats"), c.get("token")) == (ats, token) or c.get("url") == url:
