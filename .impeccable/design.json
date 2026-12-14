@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "title": "Design System: job-watch",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#0d0e11",
+        "cssVar": "--bg",
+        "light": "#fbfbfc",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414245",
+          "#606165",
+          "#818286",
+          "#a4a5a8",
+          "#c8c9cc",
+          "#eeeef0"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Sidebar",
+        "canonical": "#111216",
+        "cssVar": "--side",
+        "light": "#f4f4f6",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242528",
+          "#414245",
+          "#606166",
+          "#818287",
+          "#a4a5a9",
+          "#c8c9cc",
+          "#edeef1"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#15161b",
+        "cssVar": "--panel",
+        "light": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242528",
+          "#414246",
+          "#606167",
+          "#818288",
+          "#a3a5aa",
+          "#c8c9cd",
+          "#edeef2"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover",
+        "canonical": "#1c1d23",
+        "cssVar": "--hover",
+        "light": "#f0f0f3",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242529",
+          "#414247",
+          "#606167",
+          "#818289",
+          "#a3a5ab",
+          "#c8c9ce",
+          "#edeef2"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#1f2026",
+        "cssVar": "--raised",
+        "light": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242529",
+          "#414247",
+          "#606167",
+          "#818289",
+          "#a3a5ab",
+          "#c8c9ce",
+          "#edeef2"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#24252c",
+        "cssVar": "--line",
+        "light": "#e8e8ec",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#242529",
+          "#414247",
+          "#5f6168",
+          "#80828a",
+          "#a3a4ab",
+          "#c8c9ce",
+          "#edeef3"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#31323a",
+        "cssVar": "--line-2",
+        "light": "#dcdce2",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#242529",
+          "#414148",
+          "#5f6169",
+          "#80828a",
+          "#a3a4ac",
+          "#c8c9cf",
+          "#edeef3"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#ececef",
+        "cssVar": "--text",
+        "light": "#1b1c21",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424244",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Text",
+        "canonical": "#a4a6b0",
+        "cssVar": "--text-2",
+        "light": "#5d5f69",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#24252a",
+          "#404248",
+          "#5f6169",
+          "#80828b",
+          "#a3a4ac",
+          "#c7c9cf",
+          "#edeef3"
+        ]
+      },
+      "text-tertiary": {
+        "role": "neutral",
+        "displayName": "Tertiary Text",
+        "canonical": "#8a8c97",
+        "cssVar": "--text-3",
+        "light": "#696b76",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#24252a",
+          "#404248",
+          "#5f6169",
+          "#80828b",
+          "#a3a4ad",
+          "#c7c9cf",
+          "#edeef3"
+        ]
+      },
+      "indigo": {
+        "role": "primary",
+        "displayName": "Indigo",
+        "canonical": "#7b7ff6",
+        "cssVar": "--accent",
+        "light": "#5b5fe6",
+        "tonalRamp": [
+          "#08022c",
+          "#1d1957",
+          "#363487",
+          "#5151b9",
+          "#7074e0",
+          "#939bf7",
+          "#bac2ff",
+          "#e2eaff"
+        ]
+      },
+      "indigo-bright": {
+        "role": "primary",
+        "displayName": "Bright Indigo",
+        "canonical": "#9da0ff",
+        "cssVar": "--accent-2",
+        "light": "#4a4ed8",
+        "tonalRamp": [
+          "#080525",
+          "#1f1d4c",
+          "#3a3878",
+          "#5656a6",
+          "#7678cb",
+          "#999de6",
+          "#bfc3ff",
+          "#e6eaff"
+        ]
+      },
+      "indigo-wash": {
+        "role": "primary",
+        "displayName": "Indigo Wash",
+        "canonical": "rgb(123 127 246 / .14)",
+        "cssVar": "--accent-bg",
+        "light": "rgb(91 95 230 / .1)"
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "On Accent",
+        "canonical": "#ffffff",
+        "cssVar": "--on-accent",
+        "light": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "green": {
+        "role": "status",
+        "displayName": "Green",
+        "canonical": "#4cb782",
+        "cssVar": "--green",
+        "light": "#2f9e66",
+        "tonalRamp": [
+          "#001203",
+          "#003016",
+          "#00512e",
+          "#007548",
+          "#349768",
+          "#6cb88f",
+          "#9dd9b7",
+          "#cefbe0"
+        ]
+      },
+      "red": {
+        "role": "status",
+        "displayName": "Red",
+        "canonical": "#eb5757",
+        "cssVar": "--red",
+        "light": "#d64545",
+        "tonalRamp": [
+          "#250000",
+          "#4f0006",
+          "#7c0f19",
+          "#ad272e",
+          "#d54f4e",
+          "#f17e79",
+          "#ffaba5",
+          "#ffd9d3"
+        ]
+      },
+      "orange": {
+        "role": "status",
+        "displayName": "Orange",
+        "canonical": "#f0884a",
+        "cssVar": "--orange",
+        "light": "#d9702f",
+        "tonalRamp": [
+          "#200000",
+          "#461100",
+          "#6f2900",
+          "#9c4300",
+          "#c2662c",
+          "#df8f62",
+          "#fbb894",
+          "#ffe2c6"
+        ]
+      },
+      "grey": {
+        "role": "status",
+        "displayName": "Grey",
+        "canonical": "#8a8c96",
+        "cssVar": "--grey",
+        "light": "#8a8c96",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#24252a",
+          "#404248",
+          "#5f6169",
+          "#80828b",
+          "#a3a4ac",
+          "#c7c9cf",
+          "#edeef3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "View titles and dialog titles."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "The job-watch wordmark only."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text: job titles and row content."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons and menu items."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Filter pills, group headings, field labels, metadata, footnotes."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Nav counts, sidebar section heading, run status."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 12px 32px -12px rgb(0 0 0 / .6), 0 0 0 1px var(--line-2)",
+        "light": "0 12px 32px -14px rgb(20 20 40 / .22), 0 0 0 1px var(--line-2)",
+        "purpose": "Popovers and dialogs only."
+      },
+      {
+        "name": "flyer",
+        "value": "0 8px 20px -6px rgb(0 0 0 / .5)",
+        "purpose": "The bookmark tile in flight to the Tracker."
+      },
+      {
+        "name": "status-halo",
+        "value": "0 0 0 3px rgb(76 183 130 / .15)",
+        "purpose": "Run status dot; orange variant rgb(240 136 74 / .15) when stale."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px var(--accent-bg)",
+        "purpose": "Focused inputs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "House easing for all UI motion (--ease)."
+      },
+      {
+        "name": "ui-transition",
+        "value": "120ms to 150ms",
+        "purpose": "Hover colour and background on rows, buttons, pills, inputs."
+      },
+      {
+        "name": "press",
+        "value": "transform 100ms, scale(.97)",
+        "purpose": "Button active state."
+      },
+      {
+        "name": "menu-pop",
+        "value": "160ms, scale(.97) translateY(-4px) to none",
+        "purpose": "Popover opening from its pill."
+      },
+      {
+        "name": "view-fade",
+        "value": "240ms, translateY(6px) to none",
+        "purpose": "View cross-fade."
+      },
+      {
+        "name": "row-stagger",
+        "value": "240ms per row, 12ms stagger",
+        "purpose": "Rows settling after a filter change."
+      },
+      {
+        "name": "dialog",
+        "value": "220ms open, 140ms ease-in close",
+        "purpose": "Dialog pop and backdrop fade."
+      },
+      {
+        "name": "flip",
+        "value": "420ms",
+        "purpose": "Tracker row sliding to its new status group, with an indigo-wash flash."
+      },
+      {
+        "name": "bookmark-fly",
+        "value": "640ms, then 380ms nav count bump",
+        "purpose": "Bookmark flying to the Tracker nav item."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "CSS transitions to .01ms; dialogs fade only",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1100px",
+        "purpose": "Site column drops."
+      },
+      {
+        "name": "phone",
+        "value": "860px",
+        "purpose": "Sidebar becomes a top bar with pill nav; rows collapse."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default action button on panel with a strong hairline.",
+      "html": "<button class=\"ds-btn\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg>Add company</button>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-btn{display:inline-flex;align-items:center;gap:6px;font:550 13px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}.ds-btn:hover{background:var(--hover)}.ds-btn:active{transform:scale(.97)}.ds-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action per view.",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg>Add application</button>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-btn{display:inline-flex;align-items:center;gap:6px;font:550 13px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}.ds-btn:hover{background:var(--hover)}.ds-btn:active{transform:scale(.97)}.ds-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.ds-btn-primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}.ds-btn-primary:hover{background:var(--accent-2)}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Borderless secondary actions such as export and import.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4v11m-5-5 5 5 5-5M5 20h14\"/></svg>CSV</button>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-btn{display:inline-flex;align-items:center;gap:6px;font:550 13px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;cursor:pointer;transition:background .15s,border-color .15s,transform .1s}.ds-btn:hover{background:var(--hover)}.ds-btn:active{transform:scale(.97)}.ds-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.ds-btn-quiet{border-color:transparent;background:none;color:var(--text-2)}.ds-btn-quiet:hover{background:var(--hover);color:var(--text)}"
+    },
+    {
+      "name": "Filter Pill",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Dashed when unset, indigo wash when set.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-pill\">Level</button><button class=\"ds-pill ds-on\">City <span class=\"ds-v\">Bengaluru</span></button></div>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-row{display:flex;gap:6px}.ds-pill{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:999px;border:1px dashed var(--line-2);background:none;color:var(--text-2);font:500 12.5px Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background .15s,border-color .15s,color .15s}.ds-pill:hover{background:var(--hover);color:var(--text)}.ds-pill:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.ds-pill:active{transform:scale(.97)}.ds-on{border-style:solid;border-color:transparent;background:var(--accent-bg);color:var(--text)}.ds-v{color:var(--accent-2)}"
+    },
+    {
+      "name": "Menu Popover",
+      "kind": "custom",
+      "refersTo": "popover",
+      "description": "Menu that pops from a pill: checkboxes and counts.",
+      "html": "<div class=\"ds-pop\"><button class=\"ds-it\" aria-checked=\"true\"><span class=\"ds-box\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12 5 5 9-10\"/></svg></span>Bengaluru<span class=\"ds-n\">142</span></button><button class=\"ds-it\" aria-checked=\"false\"><span class=\"ds-box\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12 5 5 9-10\"/></svg></span>Hyderabad<span class=\"ds-n\">61</span></button><button class=\"ds-it ds-zero\" aria-checked=\"false\"><span class=\"ds-box\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12 5 5 9-10\"/></svg></span>Kochi<span class=\"ds-n\">0</span></button></div>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-pop{width:220px;background:var(--raised);border-radius:10px;box-shadow:var(--shadow);padding:5px}.ds-it{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;padding:6px 8px;border-radius:6px;cursor:pointer;color:var(--text);font:13px Inter,ui-sans-serif,system-ui,sans-serif;text-align:left}.ds-it:hover,.ds-it:focus-visible{background:var(--hover);outline:0}.ds-it:active{background:var(--hover)}.ds-box{width:15px;height:15px;border-radius:4px;border:1px solid var(--line-2);display:grid;place-items:center;color:#fff}.ds-box svg{opacity:0}[aria-checked=true] .ds-box{background:var(--accent);border-color:var(--accent)}[aria-checked=true] .ds-box svg{opacity:1}.ds-n{margin-left:auto;color:var(--text-3);font-size:12px}.ds-zero{opacity:.45}"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Panel input with indigo focus halo and a / key hint.",
+      "html": "<label class=\"ds-search\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input placeholder=\"Search company, role, city\"><kbd>/</kbd></label>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-search{position:relative;display:block;width:300px}.ds-search svg{position:absolute;left:9px;top:50%;translate:0 -50%;color:var(--text-3)}.ds-search input{box-sizing:border-box;width:100%;font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line-2);border-radius:6px;padding:6px 30px;transition:border-color .15s,box-shadow .15s}.ds-search input:hover{border-color:var(--text-3)}.ds-search input:focus,.ds-search input:focus-visible{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-bg)}.ds-search input:active{border-color:var(--accent)}.ds-search input::placeholder{color:var(--text-3)}.ds-search kbd{position:absolute;right:7px;top:50%;translate:0 -50%;font:500 11px/1 Inter,sans-serif;color:var(--text-3);border:1px solid var(--line-2);border-radius:4px;padding:2px 5px}"
+    },
+    {
+      "name": "Sidebar Nav",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Views with counts; current item takes the hover tone.",
+      "html": "<nav class=\"ds-nav\"><button class=\"ds-nb\" aria-current=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3.5\"/></svg>Matches<span class=\"ds-n\">215</span></button><button class=\"ds-nb\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"><path d=\"M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6\"/></svg>New<span class=\"ds-dot\"></span><span class=\"ds-n\">3</span></button></nav>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-nav{display:grid;gap:1px;width:212px;padding:10px;background:#111216}.ds-nb{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;color:var(--text-2);padding:6px 8px;border-radius:6px;cursor:pointer;font:500 13.5px Inter,ui-sans-serif,system-ui,sans-serif;text-align:left;transition:background .15s,color .15s}.ds-nb:hover,.ds-nb[aria-current=true]{background:var(--hover);color:var(--text)}.ds-nb:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.ds-nb:active{background:var(--hover)}.ds-n{margin-left:auto;font-size:12px;color:var(--text-3)}.ds-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:auto}.ds-dot+.ds-n{margin-left:6px}"
+    },
+    {
+      "name": "Job Row",
+      "kind": "card",
+      "refersTo": "job-row",
+      "description": "Signature: one job per 42px row, new dot, tile, bookmark.",
+      "html": "<div class=\"ds-grp\"><span class=\"ds-gd\"></span>New in the 14:00 run <span class=\"ds-gn\">3</span></div><div class=\"ds-jr\"><span class=\"ds-ava\" style=\"--h:212\">S</span><span class=\"ds-co\">Sarvam AI</span><span class=\"ds-ti\"><span class=\"ds-nd\"></span><a href=\"#\">Platform Engineer</a><span class=\"ds-tag\">Senior</span></span><span class=\"ds-mu\">Bengaluru</span><span class=\"ds-fa\">12m ago</span><button class=\"ds-bm\" aria-label=\"Track\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"><path d=\"M6 4h12v17l-6-4-6 4z\"/></svg></button></div>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-grp{display:flex;align-items:center;gap:8px;padding:18px 24px 6px;font-size:12.5px;font-weight:600;color:var(--accent-2)}.ds-gd{width:7px;height:7px;border-radius:50%;background:var(--accent)}.ds-gn{color:var(--text-3);font-weight:500}.ds-jr{display:grid;grid-template-columns:22px 150px minmax(0,1fr) 140px 78px 34px;align-items:center;gap:12px;padding:0 16px 0 24px;min-height:42px;border-bottom:1px solid var(--line);background:var(--bg);transition:background .12s}.ds-jr:hover{background:var(--hover)}.ds-ava{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-size:11px;font-weight:650;color:#fff;background:hsl(var(--h) 42% 40%)}.ds-co{font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-ti{display:flex;align-items:center;gap:8px;min-width:0}.ds-ti a{color:var(--text);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-ti a:hover{text-decoration:underline;text-decoration-color:var(--text-3)}.ds-ti a:focus-visible,.ds-bm:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:6px}.ds-nd{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}.ds-tag{font-size:11.5px;font-weight:500;line-height:18px;padding:0 7px;border-radius:999px;border:1px solid var(--line-2);color:var(--text-2)}.ds-mu{color:var(--text-2)}.ds-fa{color:var(--text-3);font-size:12.5px;text-align:right}.ds-bm{width:28px;height:28px;border:0;border-radius:6px;background:none;color:var(--text-3);cursor:pointer;display:grid;place-items:center;transition:background .15s,color .15s}.ds-bm:hover{background:var(--raised);color:var(--text)}.ds-bm:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Stage Icons",
+      "kind": "custom",
+      "refersTo": "tag",
+      "description": "The tracker's one circular status family, verbatim from the build.",
+      "html": "<div class=\"ds-stages\"><span class=\"ds-stage\" style=\"color:var(--grey)\" title=\"Saved\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"2.4 2\"/></svg>Saved</span><span class=\"ds-stage\" style=\"color:var(--accent)\" title=\"Applied\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"8\" cy=\"8\" r=\"2.2\" fill=\"currentColor\"/></svg>Applied</span><span class=\"ds-stage\" style=\"color:var(--orange)\" title=\"Interviewing\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M8 4a4 4 0 0 1 0 8z\" fill=\"currentColor\"/></svg>Interviewing</span><span class=\"ds-stage\" style=\"color:var(--green)\" title=\"Offer\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"currentColor\"/><path d=\"m5 8.2 2 2 4-4.4\" fill=\"none\" stroke=\"var(--bg)\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Offer</span><span class=\"ds-stage\" style=\"color:var(--red)\" title=\"Rejected\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"currentColor\"/><path d=\"m5.8 5.8 4.4 4.4m0-4.4-4.4 4.4\" stroke=\"var(--bg)\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>Rejected</span><span class=\"ds-stage\" style=\"color:var(--grey)\" title=\"Withdrawn\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><path d=\"M5 8h6\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>Withdrawn</span></div>",
+      "css": ":host{--bg:#0d0e11;--panel:#15161b;--hover:#1c1d23;--raised:#1f2026;--line:#24252c;--line-2:#31323a;--text:#ececef;--text-2:#a4a6b0;--text-3:#8a8c97;--accent:#7b7ff6;--accent-2:#9da0ff;--accent-bg:rgb(123 127 246 / .14);--on-accent:#fff;--green:#4cb782;--red:#eb5757;--orange:#f0884a;--grey:#8a8c96;--shadow:0 12px 32px -12px rgb(0 0 0 / .6),0 0 0 1px var(--line-2);--ease:cubic-bezier(0.16,1,0.3,1);font:13.5px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--text)}.ds-stages{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--text-2)}.ds-stage{display:inline-flex;align-items:center;gap:6px}.ds-stage:hover{color:var(--text)}.ds-stage:focus-visible{outline:2px solid var(--accent)}.ds-stage:active{opacity:.8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Work Queue",
+    "overview": "job-watch is a work app, not a job board. It looks like a well-kept issue tracker: a sidebar of views on the left, a dense list on the right, and the newest run's roles at the top of that list. The page answers \"what appeared since I last looked?\" before anything else. The calm comes from near-black surfaces separated by hairlines rather than shadows, cool greys for everything secondary, and one indigo that marks what needs attention.\n\nDensity is a feature. A job is one 42px row with company tile, company, title, location, site, first-seen time and a bookmark. Rows group by recency: New in the latest run, then Today, Yesterday, This week and Earlier. Filters are small pills that open menus with counts. Motion is quick and functional. Views cross-fade, menus pop from their pill, rows settle in with a short stagger, and a bookmark flies to the Tracker nav item. Nothing animates for decoration.\n\nThe system rejects the job-board card feed, any themed costume (the newspaper-supplement direction was tried and rejected), and yellow anywhere. Dark is the default; the light version follows the device setting and keeps every role.",
+    "keyCharacteristics": [
+      "Near-black tonal layers (bg, sidebar, panel, hover, raised) divided by 1px hairlines.",
+      "One indigo accent for new markers, active filters, checked boxes, the primary action and the Applied stage.",
+      "Inter at small, crisp sizes (12 to 16.5px), tabular numerals throughout.",
+      "Dense grouped rows, recency first.",
+      "Status shown by one family of circular stage icons, never by text badges alone."
+    ],
+    "rules": [
+      {
+        "name": "The One Indigo Rule",
+        "body": "Indigo is the only hue that is not a status. If something is coloured and it is not a stage or a freshness signal, it is indigo, and it means new, selected or primary.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Yellow Rule",
+        "body": "No yellow or mustard anywhere in the palette, in either mode. Orange (#f0884a) is the warmest hue allowed.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Rows, the sidebar and the header separate with a 1px line, never a shadow. A shadow means the element floats.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep indigo (#7b7ff6) for new, selected and primary only; every other colour is a stage or freshness signal.",
+      "**Do** separate rows and regions with 1px hairlines (#24252c) and reserve the Float shadow for popovers and dialogs.",
+      "**Do** lead every list with the newest run's group, marked by the indigo dot.",
+      "**Do** use the dashed border to mean \"not set\" or \"not yet\", as on inactive pills, outside-place tags and the Saved stage.",
+      "**Do** show stage with the circular stage icon family.",
+      "**Do** use 16px stroke icons (1.7 stroke, round caps) from the inline SVG sprite.",
+      "**Do** keep numerals tabular and sizes between 11 and 16.5px.",
+      "**Do** ease UI motion with `cubic-bezier(0.16, 1, 0.3, 1)` and keep UI transitions at or under 240ms.",
+      "**Do** define every surface and text colour for both dark and light."
+    ],
+    "donts": [
+      "**Don't** use yellow or mustard anywhere, in either mode.",
+      "**Don't** turn jobs into cards, tiles or a feed; a job is one row.",
+      "**Don't** add a display face, a second family, gradients or a themed costume.",
+      "**Don't** add a second accent hue.",
+      "**Don't** put shadows on rows, the sidebar, the header or buttons.",
+      "**Don't** use text glyphs or emoji as icons."
+    ]
+  }
+}
