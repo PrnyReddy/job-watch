@@ -63,7 +63,7 @@ location:
     - asia[\s-]?pacific
     - asia
     - worldwide
-    - anywhere
+    - anywhere(?!\s+in\b)  # "Anywhere", but not "Anywhere in the US"
     - global
   # A bare "Remote" with no region is usually US-only. Set true to include it anyway.
   allow_bare_remote: false
