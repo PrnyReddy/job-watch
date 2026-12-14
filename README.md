@@ -22,21 +22,19 @@ Not supported:
 - **Workable.** Its only documented jobs API needs an API key.
 - **In-house careers sites,** such as Flipkart's. Reading those means scraping each site.
 
-## A live run
+## Live runs
 
-The first [`workflow_dispatch` run](https://github.com/PrnyReddy/job-watch/actions/runs/49213071754),
-on 2026-12-14, seeded the state:
+| | First run | After adding SmartRecruiters, Recruitee and add-by-URL |
+| --- | --- | --- |
+| Run | [49213071754](https://github.com/PrnyReddy/job-watch/actions/runs/49213071754) | [49214727002](https://github.com/PrnyReddy/job-watch/actions/runs/49214727002) |
+| Boards checked | 121, 0 failed | 135, 0 failed (66 Greenhouse, 48 Ashby, 12 Lever, 8 SmartRecruiters, 1 Recruitee) |
+| Open jobs seen | 16,469 | 24,658 |
+| Jobs matching the default filters | 149, at 52 companies | 201, at 58 companies |
+| Whole job, checkout to commit | 14 s | about 30 s |
 
-| | |
-| --- | --- |
-| Boards checked | 121 (61 Greenhouse, 12 Lever, 48 Ashby), 0 failed |
-| Open jobs seen | 16,469 |
-| Jobs matching the default filters | 149, at 52 companies |
-| Alerts on that run | 0, by design: the first run seeds and does not alert on the backlog |
-| Whole job, checkout to commit | 14 s |
-
-The [second run](https://github.com/PrnyReddy/job-watch/actions/runs/49213131712) seeded 0 boards and
-found 0 new matches, so it opened no issue.
+Neither run sent an alert, by design: a board's first fetch is recorded without alerting on its
+backlog. Razorpay was added to `companies.yaml` only as `url: https://razorpay.com/jobs/`. The run
+found its Greenhouse board from links on that page and recorded its 20 open jobs.
 
 ## How it works
 
