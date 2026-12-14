@@ -11,6 +11,12 @@
         ],
         "createdAt": "2026-12-14T17:24:10.893Z",
         "reason": "The .list wrapper holds a table whose cells carry their own 10-12px padding."
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-14T17:32:49.357Z",
+        "reason": "Brand commitment in PRODUCT.md: a Linear-like app look, which the user chose; Inter is its workhorse UI face."
       }
     ]
   }
