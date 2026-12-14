@@ -1,21 +1,17 @@
 {
- "generated_at": "2026-12-14T05:40:38+00:00",
+ "generated_at": "2026-12-14T16:53:21+00:00",
  "stats": {
   "boards": 174,
-  "boards_ok": 136,
-  "boards_failed": 38,
-  "boards_seeded": 1,
-  "jobs_seen": 24659,
-  "matches": 206,
-  "new_matches": 0,
-  "jobs_in_locations": 2890
+  "boards_ok": 140,
+  "boards_failed": 34,
+  "boards_seeded": 4,
+  "jobs_seen": 24843,
+  "matches": 215,
+  "new_matches": 3,
+  "jobs_in_locations": 3085
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "HTTPError: 429",
-  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
-  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -51,6 +47,198 @@
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run"
  },
  "matches": [
+  {
+   "id": "workday:adobe.wd5/external_experienced:R173685",
+   "company": "Adobe",
+   "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
+   "location": "Noida; India",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Noida"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:adobe.wd5/external_experienced:R171487-1",
+   "company": "Adobe",
+   "title": "Machine Learning Engineer 3",
+   "location": "2 Locations; India",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Machine-Learning-Engineer-3_R171487-1",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:analogdevices.wd1/External:R268120",
+   "company": "Analog Devices",
+   "title": "Staff AI Data Engineer",
+   "location": "3 Locations; India",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Staff-AI-Data-Engineer_R268120",
+   "posted": "2026-11-20",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:athenahealth.wd1/External:R15746",
+   "company": "athenahealth",
+   "title": "Lead Member of Technical Staff- Full Stack",
+   "location": "Bangalore - Whitefield India",
+   "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Lead-Member-of-Technical-Staff--Full-Stack_R15746",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:athenahealth.wd1/External:R15693-1",
+   "company": "athenahealth",
+   "title": "Senior Member of Technical Staff -Backend",
+   "location": "Bangalore - Whitefield India",
+   "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Senior-Member-of-Technical-Staff--Backend-_R15693-1",
+   "posted": "2026-11-25",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:athenahealth.wd1/External:R15749",
+   "company": "athenahealth",
+   "title": "Senior Member of Technical Staff- Back End",
+   "location": "Bangalore - Whitefield India",
+   "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Senior-Member-of-Technical-Staff--Back-End_R15749",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:blackrock.wd1/BlackRock_Professional:R267161",
+   "company": "BlackRock",
+   "title": "AI/ML Engineer, Aladdin Data, Associate",
+   "location": "2 Locations; India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Mumbai-India/AI-ML-Engineer--Aladdin-Data--Associate_R267161",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:blackrock.wd1/BlackRock_Professional:R264031",
+   "company": "BlackRock",
+   "title": "Associate, AI Data Scientist- Private Markets",
+   "location": "Bengaluru, India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:commvault:5376612008",
+   "company": "Commvault",
+   "title": "Backend - Senior Engineer",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/commvault/jobs/5376612008",
+   "posted": "2026-08-11T01:40:19-04:00",
+   "updated": "2026-12-14T07:07:01-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": true
+  },
+  {
+   "id": "smartrecruiters:NielsenIQ:744000166892229",
+   "company": "NielsenIQ",
+   "title": "Data Scientist (ML models, Python, Statistics)",
+   "location": "Pune, MH, India",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166892229",
+   "posted": "2026-12-14T08:34:24.063Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": true
+  },
+  {
+   "id": "greenhouse:okta:8484344",
+   "company": "Okta",
+   "title": "Staff Software Engineer, Backend",
+   "location": "Bengaluru",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
+   "posted": "2026-12-14T05:16:57-05:00",
+   "updated": "2026-12-14T06:00:33-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T16:53:21+00:00",
+   "new": true
+  },
   {
    "id": "workday:expedia.wd108/search:R-111412",
    "company": "Expedia Group",
@@ -1437,6 +1625,24 @@
    "new": false
   },
   {
+   "id": "greenhouse:databricks:8878948002",
+   "company": "Databricks",
+   "title": "AI Engineer, AI FDE",
+   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+   "posted": "2026-12-11T00:16:32-05:00",
+   "updated": "2026-12-14T07:47:06-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:databricks:8878949002",
    "company": "Databricks",
    "title": "Evergreen - AI Engineer, AI FDE",
@@ -1450,24 +1656,6 @@
    "remote": false,
    "places": [
     "Mumbai"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8878948002",
-   "company": "Databricks",
-   "title": "Evergreen - AI Engineer, AI FDE",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
-   "posted": "2026-12-11T00:16:32-05:00",
-   "updated": "2026-12-13T22:28:53-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -1509,16 +1697,16 @@
    "new": false
   },
   {
-   "id": "greenhouse:databricks:7845320002",
+   "id": "greenhouse:databricks:8585164002",
    "company": "Databricks",
-   "title": "Senior Technical Solutions Engineer (Platform)",
+   "title": "Specialist Solutions Architect - AI/ML",
    "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
-   "posted": "2025-02-05T11:31:17-05:00",
-   "updated": "2026-12-04T04:21:30-05:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "posted": "2026-06-16T01:56:24-04:00",
+   "updated": "2026-12-10T17:06:20-05:00",
    "source": "greenhouse",
    "experience": null,
-   "level": "Senior",
+   "level": "Lead+",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -1540,24 +1728,6 @@
    "remote": false,
    "places": [
     "Mumbai"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8585164002",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-   "posted": "2026-06-16T01:56:24-04:00",
-   "updated": "2026-12-10T17:06:20-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -2312,7 +2482,7 @@
    "location": "Bengaluru, India",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731",
    "posted": "2026-10-30T01:33:42-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
+   "updated": "2026-12-14T11:19:27-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -2593,24 +2763,6 @@
     "Bengaluru",
     "Mumbai",
     "Delhi"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:outreach:88257b0f-9915-4e5f-96bf-d37b183b6cf6",
-   "company": "Outreach",
-   "title": "Staff Software Engineer (Backend Engineer \u2013 Golang | 7+ Years of Experience)",
-   "location": "Hyderabad; India",
-   "url": "https://jobs.lever.co/outreach/88257b0f-9915-4e5f-96bf-d37b183b6cf6",
-   "posted": "2026-10-21T11:34:17+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Hyderabad"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -2914,13 +3066,13 @@
    "new": false
   },
   {
-   "id": "greenhouse:rubrik:8358790",
+   "id": "greenhouse:rubrik:8273808",
    "company": "Rubrik",
    "title": "Senior AI Engineer - Enterprise Agentic Systems",
    "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-   "posted": "2026-11-21T03:44:36-05:00",
-   "updated": "2026-12-09T13:23:52-05:00",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
+   "posted": "2026-10-21T08:26:49-04:00",
+   "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -2938,61 +3090,7 @@
    "location": "Bangalore",
    "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
    "posted": "2026-10-21T08:34:00-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8318044",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-   "posted": "2026-10-28T00:05:46-04:00",
-   "updated": "2026-12-09T13:23:51-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8318071",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
-   "posted": "2026-11-25T01:37:05-05:00",
-   "updated": "2026-12-09T13:23:51-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "posted": "2026-10-21T08:26:49-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
+   "updated": "2026-12-14T11:24:40-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -3010,7 +3108,43 @@
    "location": "Bangalore",
    "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
    "posted": "2026-10-15T01:43:23-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
+   "updated": "2026-12-14T11:24:40-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8318044",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bengaluru, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+   "posted": "2026-10-28T00:05:46-04:00",
+   "updated": "2026-12-14T11:24:41-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8318071",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bengaluru, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
+   "posted": "2026-11-25T01:37:05-05:00",
+   "updated": "2026-12-14T11:24:41-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -3028,7 +3162,25 @@
    "location": "Bangalore",
    "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
    "posted": "2026-10-21T08:35:37-04:00",
-   "updated": "2026-12-09T13:23:50-05:00",
+   "updated": "2026-12-14T11:24:40-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:rubrik:8358790",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore, India",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+   "posted": "2026-11-21T03:44:36-05:00",
+   "updated": "2026-12-14T11:24:42-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Senior",
@@ -3521,7 +3673,7 @@
    "location": "Remote - India",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
    "posted": "2026-10-08T08:35:31-04:00",
-   "updated": "2026-12-11T10:28:04-05:00",
+   "updated": "2026-12-14T10:28:55-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Not stated",
@@ -3537,7 +3689,7 @@
    "location": "Remote - India",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
    "posted": "2026-10-08T09:04:14-04:00",
-   "updated": "2026-12-11T10:28:19-05:00",
+   "updated": "2026-12-14T10:29:18-05:00",
    "source": "greenhouse",
    "experience": null,
    "level": "Staff",
