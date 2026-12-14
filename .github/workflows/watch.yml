@@ -4,9 +4,12 @@ on:
   schedule:
     - cron: "23 * * * *"  # hourly, off the top of the hour when GitHub's scheduler is busiest
   workflow_dispatch:
+  push:  # run right away when you add a company or change a filter
+    branches: [main]
+    paths: [companies.yaml, filters.yaml]
 
 permissions:
-  contents: write  # commit state/seen.json and data/latest.json
+  contents: write  # commit state/ and data/latest.json
   issues: write    # open the alert issue
 
 concurrency:
@@ -39,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/seen.json data/latest.json
+          git add state data/latest.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Update seen jobs and latest matches"
           git pull -q --rebase && git push -q
