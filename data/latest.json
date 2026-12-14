@@ -1,19 +1,20 @@
 {
- "generated_at": "2026-12-14T18:27:16+00:00",
+ "generated_at": "2026-12-14T18:31:06+00:00",
  "stats": {
   "boards": 183,
-  "boards_ok": 147,
-  "boards_failed": 36,
-  "boards_seeded": 9,
-  "jobs_seen": 24894,
+  "boards_ok": 145,
+  "boards_failed": 38,
+  "boards_seeded": 0,
+  "jobs_seen": 24652,
   "matches": 452,
   "new_matches": 0,
-  "jobs_in_locations": 7564
+  "jobs_in_locations": 7558
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
-  "workday:blackrock.wd1/BlackRock_Professional": "HTTPError: 429",
-  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -36,6 +37,7 @@
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "lever:paytm": "TimeoutError: The read operation timed out",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
@@ -58,7 +60,7 @@
    "posted": "2026-12-11T06:57:57.78Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "0\u20131 years",
    "level": "Entry",
    "remote": false,
    "places": [],
@@ -74,8 +76,8 @@
    "posted": "2026-09-04T06:18:01.78Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4+ years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Chennai"
@@ -92,8 +94,8 @@
    "posted": "2026-12-11T15:05:20.46Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "1-2 years",
+   "level": "Entry",
    "remote": false,
    "places": [
     "Chennai"
@@ -110,7 +112,7 @@
    "posted": "2026-12-11T07:02:00.56Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "0\u20131 years",
    "level": "Entry",
    "remote": false,
    "places": [],
@@ -144,7 +146,7 @@
    "posted": "2026-05-08T13:25:20.61Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "6 - 9 years",
    "level": "Lead+",
    "remote": false,
    "places": [
@@ -162,8 +164,8 @@
    "posted": "2026-02-26T10:07:26.843Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "3\u20135 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru",
@@ -181,7 +183,7 @@
    "posted": "2026-05-15T09:20:33.99Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "3\u20136 years",
    "level": "Senior",
    "remote": false,
    "places": [
@@ -199,8 +201,8 @@
    "posted": "2026-06-10T11:13:56.063Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "2 - 4 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -217,7 +219,7 @@
    "posted": "2026-10-01T12:59:53.417Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "4 - 6 years",
    "level": "Mid",
    "remote": false,
    "places": [
@@ -235,8 +237,8 @@
    "posted": "2026-12-01T07:09:32.323Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "1-2 years",
+   "level": "Entry",
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
@@ -269,8 +271,8 @@
    "posted": "2026-07-10T06:27:39.56Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4+ years",
+   "level": "Mid",
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
@@ -285,8 +287,8 @@
    "posted": "2026-09-04T12:25:28.333Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "3-8 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -303,8 +305,8 @@
    "posted": "2026-09-04T12:30:21.17Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4-6 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -321,8 +323,8 @@
    "posted": "2026-09-08T10:41:04.343Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4-8 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Gurugram"
@@ -339,8 +341,8 @@
    "posted": "2026-09-04T12:29:38.613Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "6-8 years",
+   "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -357,7 +359,7 @@
    "posted": "2026-09-08T09:56:40.193Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "10+ years",
    "level": "Lead+",
    "remote": false,
    "places": [
@@ -375,8 +377,8 @@
    "posted": "2026-08-13T12:45:51.823Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4-9 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -393,8 +395,8 @@
    "posted": "2026-09-04T12:18:20.027Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "4-12 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
@@ -429,7 +431,7 @@
    "posted": "2026-12-08T06:21:16.697Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "5+ years",
    "level": "Senior",
    "remote": false,
    "places": [
@@ -447,7 +449,7 @@
    "posted": "2026-09-22T11:10:42.087Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
+   "experience": "6-12 years",
    "level": "Senior",
    "remote": false,
    "places": [
@@ -465,8 +467,8 @@
    "posted": "2026-09-08T09:44:59.497Z",
    "updated": null,
    "source": "keka",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "5+ years",
+   "level": "Senior",
    "remote": false,
    "places": [
     "Gurugram"
@@ -4354,15 +4356,15 @@
    "new": false
   },
   {
-   "company": "BlackRock",
-   "experience": null,
    "id": "workday:blackrock.wd1/BlackRock_Professional:R267161",
-   "location": "2 Locations; India",
-   "posted": "2026-11-17",
-   "source": "workday",
+   "company": "BlackRock",
    "title": "AI/ML Engineer, Aladdin Data, Associate",
-   "updated": null,
+   "location": "2 Locations; India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Mumbai-India/AI-ML-Engineer--Aladdin-Data--Associate_R267161",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Entry",
    "remote": false,
    "places": [],
@@ -4370,15 +4372,15 @@
    "new": false
   },
   {
-   "company": "BlackRock",
-   "experience": null,
    "id": "workday:blackrock.wd1/BlackRock_Professional:R264031",
-   "location": "Bengaluru, India",
-   "posted": "2026-12-10",
-   "source": "workday",
+   "company": "BlackRock",
    "title": "Associate, AI Data Scientist- Private Markets",
-   "updated": null,
+   "location": "Bengaluru, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
    "level": "Entry",
    "remote": false,
    "places": [
