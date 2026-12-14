@@ -1,12 +1,12 @@
 # job-watch
 
-Watches the public job boards of about 130 companies and tells you within about an hour when a
-role that matches your filters appears. Every open match is listed on a
-[portal page](https://prnyreddy.github.io/job-watch/). It runs on a GitHub Actions cron, so it costs nothing to
-run and needs no server, database, paid API or LLM.
+Watches the public job boards of about 170 companies and tells you within about an hour when a
+role that matches your filters appears. The [portal](https://prnyreddy.github.io/job-watch/) lists
+every open job in your locations, with filters, and has an application tracker. It runs on a
+GitHub Actions cron, so it costs nothing to run and needs no server, database, paid API or LLM.
 
-It reads only the official, unauthenticated job-board APIs that these companies publish for their
-own careers pages. It never scrapes LinkedIn, Naukri or any other site.
+It reads the public job-board APIs that these companies' own careers pages use, with no login. It
+never scrapes LinkedIn, Naukri or any other site.
 
 | ATS | Endpoint | Docs |
 | --- | --- | --- |
@@ -15,10 +15,15 @@ own careers pages. It never scrapes LinkedIn, Naukri or any other site.
 | Ashby | `api.ashbyhq.com/posting-api/job-board/{name}` | [Public job posting API](https://developers.ashbyhq.com/docs/public-job-posting-api) |
 | SmartRecruiters | `api.smartrecruiters.com/v1/companies/{id}/postings` | [Posting API](https://developers.smartrecruiters.com/docs/posting-api) |
 | Recruitee | `{company}.recruitee.com/api/offers/` | [Careers site API](https://docs.recruitee.com/reference/offers) |
+| Workday | `POST {tenant}.{wdN}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs` | None; see below |
+
+**Workday** has no public API docs. job-watch calls the same JSON endpoint that the company's own
+myworkdayjobs.com careers site calls, which its robots.txt does not disallow. Workday returns 20
+postings per request, so job-watch asks only for India postings, using the board's own India
+filter, and waits 0.2 s between pages. NVIDIA's board, for example, takes 12 requests instead of
+more than 100. Workday can change this endpoint without notice.
 
 Not supported:
-- **Workday.** Most large employers use it, including many big Indian IT firms. Its JSON endpoint
-  is internal and undocumented.
 - **Workable.** Its only documented jobs API needs an API key.
 - **In-house careers sites,** such as Flipkart's. Reading those means scraping each site.
 
@@ -35,6 +40,32 @@ Not supported:
 Neither run sent an alert, by design: a board's first fetch is recorded without alerting on its
 backlog. Razorpay was added to `companies.yaml` only as `url: https://razorpay.com/jobs/`. The run
 found its Greenhouse board from links on that page and recorded its 20 open jobs.
+
+## The portal
+
+[prnyreddy.github.io/job-watch](https://prnyreddy.github.io/job-watch/) is one static page. It
+reads `data/jobs.json` straight from the branch, so it is current after every run.
+
+- **Jobs.** Choose between your matches and every role in your locations. Filter by:
+  - experience level
+  - city: Bengaluru, Hyderabad, Pune, Remote, APAC, Worldwide and others
+  - job site (Greenhouse, Workday and the rest)
+  - company
+  - how recently the job first appeared
+
+  Search covers company, role and location. Each chip shows how many jobs it would leave. Your
+  filters are remembered.
+- **Experience level is a guess from the title.** Few boards publish experience, and none in the
+  same way. "Senior", "Sr" and "III" read as Senior; "II" and "SDE 2" as Mid; "Associate" and "I"
+  as Entry; "Lead", "Principal" and "Architect" as Lead+. "Software Engineer, AI" says nothing,
+  so it shows as "Not stated".
+- **Tracker.** Press Track on any job, then move it through Saved, Applied, Interviewing, Offer,
+  Rejected or Withdrawn. Each job keeps an applied date and notes. You can add applications from
+  other sites (LinkedIn, Naukri, referrals) by hand. A tracked job that drops off its board is
+  marked "no longer listed".
+- **Your applications stay private.** The tracker is stored only in your browser's local
+  storage. It is never written to this public repo. To back it up or move it to another device,
+  export JSON or CSV, then import the JSON there.
 
 ## How it works
 
@@ -55,8 +86,10 @@ Every hour, at minute 23, [`watch.yml`](.github/workflows/watch.yml) runs `pytho
    it to the repo owner. GitHub then notifies you by email and on mobile. You don't need to set
    anything up.
 6. Writes every open match to [`data/latest.json`](data/latest.json), with `first_seen` and a
-   `new` flag, so other tools can read it.
-7. Commits `state/` and `data/latest.json` back to the repo. The [portal](index.html) is a static
+   `new` flag, so other tools can read it. It also writes [`data/jobs.json`](data/jobs.json): every
+   job in your locations, whatever the title, with a `match` flag, a guessed `level`, a `remote`
+   flag and its cities. The portal reads this file.
+7. Commits `state/` and `data/` back to the repo. The [portal](index.html) is a static
    page on GitHub Pages that reads `data/latest.json` straight from the branch.
 
 The workflow also runs as soon as you push a change to `companies.yaml` or `filters.yaml`, so a
@@ -77,7 +110,7 @@ company you add shows up on the portal within a minute or two.
    `location.include` words. Every entry is a case-insensitive regex matched as a whole word, so
    `india` does not match "Indiana" and `ml` does not match "HTML". A bare "Remote" location is
    usually US-only, so it is off unless you set `allow_bare_remote: true`.
-4. Delete `state/` and `data/latest.json`, so your first run seeds from your own list.
+4. Delete `state/` and `data/`, so your first run seeds from your own list.
 5. Under **Actions**, enable workflows. GitHub disables scheduled workflows on forks until you do.
    Then run **watch** once with **Run workflow**.
 6. Under **Watch** on your fork, choose at least "Participating and @mentions", so the issues
@@ -129,5 +162,5 @@ uv run python -m job_watch
 
 The tests use trimmed, recorded responses from each ATS in [`tests/fixtures`](tests/fixtures).
 They cover normalization, the filter edge cases, dedupe, first-run seeding, a newly added board,
-a failed board, both new sources, SmartRecruiters paging, and resolving a careers URL. CI runs them
+a failed board, every source, SmartRecruiters and Workday paging, level guessing, and resolving a careers URL. CI runs them
 on every push.
