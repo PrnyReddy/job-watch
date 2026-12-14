@@ -5,97 +5,417 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>job-watch</title>
 <style>
-  :root { --fg: #1d1d1f; --muted: #6b6b70; --line: #e4e4e7; --bg: #fafafa; --accent: #0a66c2; --new: #12733b; }
+  :root {
+    --ink: #1b1a17; --ink-2: #5d5a52; --ink-3: #8d897e; --paper: #f7f5f0; --card: #fffdf8; --rule: #e3dfd4;
+    --accent: #1f5f8b; --accent-ink: #fff; --good: #2c6e3f; --warn: #9a5b00; --bad: #a23a2a; --chip: #efebe1;
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --fg: #ececee; --muted: #9a9aa1; --line: #2c2c30; --bg: #141416; --accent: #6cb1ff; --new: #5fd38d; }
+    :root {
+      --ink: #ecebe6; --ink-2: #b4b1a8; --ink-3: #85827a; --paper: #151513; --card: #1c1c19; --rule: #30302b;
+      --accent: #7ab8e6; --accent-ink: #10202c; --good: #7fc98f; --warn: #e2a65a; --bad: #ec8a78; --chip: #26261f;
+    }
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
-  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 64px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  .meta { color: var(--muted); margin: 0 0 20px; }
-  .controls { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
-  input[type=search] { flex: 1 1 280px; padding: 8px 12px; font: inherit; color: inherit; background: transparent;
-    border: 1px solid var(--line); border-radius: 6px; }
-  label { color: var(--muted); user-select: none; }
-  table { width: 100%; border-collapse: collapse; }
-  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { font-weight: 600; color: var(--muted); font-size: 13px; }
-  td.when { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 14.5px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 80px; }
+  header { display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; border-bottom: 2px solid var(--ink);
+    padding-bottom: 12px; margin-bottom: 18px; }
+  h1 { font: 700 22px/1 ui-monospace, "SF Mono", Menlo, monospace; margin: 0; letter-spacing: -0.5px; }
+  .meta { color: var(--ink-2); font-size: 13px; }
+  nav { margin-left: auto; display: flex; gap: 4px; }
+  nav button { font: inherit; border: 1px solid var(--rule); background: var(--card); color: var(--ink);
+    padding: 6px 14px; border-radius: 6px; cursor: pointer; }
+  nav button[aria-selected=true] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .panel[hidden] { display: none; }
+
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 14px;
+    background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
+  .filters .wide { grid-column: 1 / -1; }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .field > span { font-size: 12px; color: var(--ink-3); }
+  input, select, textarea { font: inherit; color: inherit; background: var(--paper); border: 1px solid var(--rule);
+    border-radius: 6px; padding: 7px 9px; min-width: 0; }
+  input:focus, select:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font: inherit; font-size: 13px; border: 1px solid var(--rule); background: var(--chip); color: var(--ink);
+    border-radius: 999px; padding: 3px 11px; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .chip .n { color: var(--ink-3); margin-left: 4px; font-size: 12px; }
+  .chip[aria-pressed=true] .n { color: inherit; opacity: .75; }
+  .bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 10px; color: var(--ink-2); }
+  .bar .spacer { flex: 1; }
+  button.link { font: inherit; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; }
+  .btn { font: inherit; border: 1px solid var(--rule); background: var(--card); color: var(--ink);
+    padding: 5px 12px; border-radius: 6px; cursor: pointer; }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--rule); border-radius: 8px;
+    overflow: hidden; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 12px; font-weight: 600; color: var(--ink-3); background: var(--paper); }
+  tr:last-child td { border-bottom: 0; }
+  td.co { font-weight: 600; white-space: nowrap; }
+  td.when, td.src { color: var(--ink-2); white-space: nowrap; font-size: 13px; font-variant-numeric: tabular-nums; }
+  td.loc { color: var(--ink-2); max-width: 260px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .tag { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid var(--new); color: var(--new);
-    border-radius: 4px; font-size: 12px; }
-  details { margin-top: 28px; color: var(--muted); }
-  #count { color: var(--muted); }
+  .tags { display: inline-flex; gap: 5px; margin-left: 6px; flex-wrap: wrap; vertical-align: 1px; }
+  .tag { font-size: 11.5px; border: 1px solid var(--rule); border-radius: 4px; padding: 0 5px; color: var(--ink-2); }
+  .tag.new { border-color: var(--good); color: var(--good); }
+  .tag.closed { border-color: var(--bad); color: var(--bad); }
+  .track { white-space: nowrap; }
+  .empty { padding: 28px; text-align: center; color: var(--ink-2); }
+  .more { display: block; margin: 14px auto; }
+
+  .pipeline { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .stage { flex: 1 1 96px; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px;
+    cursor: pointer; text-align: left; font: inherit; color: inherit; }
+  .stage b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .stage span { color: var(--ink-2); font-size: 13px; }
+  .stage[aria-pressed=true] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .s-Saved { color: var(--ink-2); } .s-Applied { color: var(--accent); } .s-Interviewing { color: var(--warn); }
+  .s-Offer { color: var(--good); } .s-Rejected, .s-Withdrawn { color: var(--bad); }
+  td textarea { width: 100%; min-height: 34px; resize: vertical; font-size: 13px; }
+  td input[type=date] { font-size: 13px; padding: 4px 6px; }
+  td select { font-size: 13px; padding: 4px 6px; }
+  details.add { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; }
+  details.add summary { cursor: pointer; font-weight: 600; }
+  details.add form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 14px; margin-top: 12px; }
+  .note { color: var(--ink-3); font-size: 13px; }
+  details.failed { margin-top: 24px; color: var(--ink-2); }
+  @media (max-width: 760px) { td.src, th.src, td.when, th.when { display: none; } td.co { white-space: normal; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>job-watch</h1>
-  <p class="meta" id="meta">Loading…</p>
-  <div class="controls">
-    <input type="search" id="q" placeholder="Filter by company, title or location" aria-label="Filter jobs">
-    <label><input type="checkbox" id="newOnly"> New in the last run only</label>
-    <span id="count"></span>
-  </div>
-  <table>
-    <thead><tr><th>Company</th><th>Role</th><th>Location</th><th>First seen</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
-  <details id="failedBox" hidden><summary id="failedSummary"></summary><ul id="failed"></ul></details>
+  <header>
+    <h1>job-watch</h1>
+    <span class="meta" id="meta">Loading…</span>
+    <nav role="tablist">
+      <button role="tab" id="tab-jobs" aria-selected="true" aria-controls="jobs">Jobs</button>
+      <button role="tab" id="tab-tracker" aria-selected="false" aria-controls="tracker">Tracker <span id="trackCount"></span></button>
+    </nav>
+  </header>
+
+  <section class="panel" id="jobs" role="tabpanel" aria-labelledby="tab-jobs">
+    <div class="filters">
+      <label class="field wide"><span>Search company, role or location</span>
+        <input type="search" id="q" placeholder="e.g. agent, Razorpay, Hyderabad"></label>
+      <label class="field"><span>Show</span>
+        <select id="scope">
+          <option value="match">Matches for my filters</option>
+          <option value="all">Every role in my locations</option>
+        </select></label>
+      <label class="field"><span>Job site</span><select id="source"><option value="">All sites</option></select></label>
+      <label class="field"><span>Company</span><select id="company"><option value="">All companies</option></select></label>
+      <label class="field"><span>First seen</span>
+        <select id="age">
+          <option value="">Any time</option><option value="1">Last 24 hours</option>
+          <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+        </select></label>
+      <label class="field"><span>Sort</span>
+        <select id="sort">
+          <option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
+        </select></label>
+      <div class="field wide"><span>Experience level (guessed from the title)</span><div class="chips" id="levels"></div></div>
+      <div class="field wide"><span>Location</span><div class="chips" id="places"></div></div>
+    </div>
+    <div class="bar">
+      <label><input type="checkbox" id="newOnly"> New in the last run</label>
+      <label><input type="checkbox" id="hideTracked"> Hide jobs I'm tracking</label>
+      <span class="spacer"></span>
+      <span id="count"></span>
+      <button class="link" id="reset">Clear filters</button>
+    </div>
+    <table>
+      <thead><tr><th>Company</th><th>Role</th><th>Location</th><th class="src">Site</th><th class="when">First seen</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <button class="btn more" id="more" hidden>Show more</button>
+    <details class="failed" id="failedBox" hidden><summary id="failedSummary"></summary><ul id="failed"></ul></details>
+  </section>
+
+  <section class="panel" id="tracker" role="tabpanel" aria-labelledby="tab-tracker" hidden>
+    <div class="pipeline" id="pipeline"></div>
+    <details class="add">
+      <summary>Add an application from another site</summary>
+      <form id="addForm">
+        <label class="field"><span>Company</span><input name="company" required></label>
+        <label class="field"><span>Role</span><input name="title" required></label>
+        <label class="field"><span>Link</span><input name="url" type="url" placeholder="https://…"></label>
+        <label class="field"><span>Location</span><input name="location"></label>
+        <label class="field"><span>Found on</span>
+          <select name="source">
+            <option>LinkedIn</option><option>Naukri</option><option>Company site</option><option>Referral</option>
+            <option>Wellfound</option><option>Instahyre</option><option>Other</option>
+          </select></label>
+        <label class="field"><span>Status</span><select name="status" id="addStatus"></select></label>
+        <div class="field"><span>&nbsp;</span><button class="btn primary" type="submit">Add</button></div>
+      </form>
+    </details>
+    <div class="bar">
+      <span class="note">Saved only in this browser. Export to back up or move to another device.</span>
+      <span class="spacer"></span>
+      <button class="btn" id="exportJson">Export JSON</button>
+      <button class="btn" id="exportCsv">Export CSV</button>
+      <label class="btn" style="cursor:pointer">Import JSON<input type="file" id="importJson" accept="application/json" hidden></label>
+    </div>
+    <table>
+      <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Applied on</th><th style="width:30%">Notes</th><th></th></tr></thead>
+      <tbody id="trackRows"></tbody>
+    </table>
+  </section>
 </main>
 <script>
-// On GitHub Pages, read the file straight from the branch, so the page is current after every run.
-const gh = location.hostname.endsWith(".github.io");
-const src = gh
-  ? `https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/data/latest.json`
-  : "data/latest.json";
-let data;
+"use strict";
+// On GitHub Pages, read the data straight from the branch, so the page is current after every run.
+const onPages = location.hostname.endsWith(".github.io");
+const SRC = onPages
+  ? `https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/data/jobs.json`
+  : "data/jobs.json";
+const STORE = "job-watch:tracker:v1", PREFS = "job-watch:filters:v1";
+const STATUSES = ["Saved", "Applied", "Interviewing", "Offer", "Rejected", "Withdrawn"];
+const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not stated"];
+const SITE_NAMES = { greenhouse: "Greenhouse", lever: "Lever", lever_eu: "Lever", ashby: "Ashby",
+  smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday" };
+const PAGE = 200;
 
-function el(tag, text, attrs = {}) {
+let data = { jobs: [] }, byId = new Map(), shown = PAGE, stageFilter = "";
+let tracker = load(STORE, {});
+const sel = { levels: new Set(), places: new Set() };
+
+function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
+function save() { localStorage.setItem(STORE, JSON.stringify(tracker)); }
+const $ = id => document.getElementById(id);
+function el(tag, text, props = {}) {
   const e = document.createElement(tag);
   if (text != null) e.textContent = text;
-  Object.assign(e, attrs);
-  return e;
+  return Object.assign(e, props);
 }
+const safeUrl = u => (/^https?:\/\//.test(u || "") ? u : null);
+const today = () => new Date().toISOString().slice(0, 10);
+
+// ---------- jobs ----------
+function chips(container, values, counts, set) {
+  container.replaceChildren(...values.map(v => {
+    const b = el("button", v, { className: "chip", type: "button" });
+    b.setAttribute("aria-pressed", set.has(v));
+    b.append(el("span", counts[v] || 0, { className: "n" }));
+    b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); shown = PAGE; render(); };
+    return b;
+  }));
+}
+
+function place(j) { return j.places.length || j.remote ? [...j.places, ...(j.remote ? ["Remote"] : [])] : ["Other India"]; }
+
+function filtered() {
+  const q = $("q").value.trim().toLowerCase(), scope = $("scope").value, src = $("source").value,
+    co = $("company").value, age = +$("age").value, newOnly = $("newOnly").checked, hide = $("hideTracked").checked;
+  const since = age ? Date.now() - age * 864e5 : 0;
+  const base = data.jobs.filter(j =>
+    (scope === "all" || j.match) && (!src || j.source === src) && (!co || j.company === co) &&
+    (!since || Date.parse(j.first_seen) >= since) && (!newOnly || j.new) && (!hide || !tracker[j.id]) &&
+    (!q || `${j.company} ${j.title} ${j.location}`.toLowerCase().includes(q)));
+  // Chip counts use every other filter, so each count says what clicking that chip would show.
+  const lvlCounts = {}, placeCounts = {};
+  for (const j of base) {
+    if (!sel.places.size || place(j).some(p => sel.places.has(p))) lvlCounts[j.level] = (lvlCounts[j.level] || 0) + 1;
+    if (!sel.levels.size || sel.levels.has(j.level)) for (const p of place(j)) placeCounts[p] = (placeCounts[p] || 0) + 1;
+  }
+  const rows = base.filter(j => (!sel.levels.size || sel.levels.has(j.level)) &&
+    (!sel.places.size || place(j).some(p => sel.places.has(p))));
+  const sort = $("sort").value;
+  if (sort === "company") rows.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
+  else if (sort === "posted") rows.sort((a, b) => (b.posted || "").localeCompare(a.posted || ""));
+  return { rows, lvlCounts, placeCounts };
+}
+
+function trackButton(j) {
+  const t = tracker[j.id];
+  if (t) {
+    const s = el("select", null, { title: "Tracker status" });
+    s.append(...STATUSES.map(x => el("option", x, { value: x, selected: x === t.status })));
+    s.onchange = () => setStatus(j.id, s.value);
+    return s;
+  }
+  const b = el("button", "Track", { className: "btn", type: "button" });
+  b.onclick = () => { tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() }; save(); render(); };
+  return b;
+}
+const pick = j => ({ id: j.id, company: j.company, title: j.title, location: j.location, url: j.url, source: j.source });
 
 function render() {
-  const q = document.getElementById("q").value.trim().toLowerCase();
-  const newOnly = document.getElementById("newOnly").checked;
-  const rows = data.matches.filter(m =>
-    (!newOnly || m.new) && (!q || `${m.company} ${m.title} ${m.location}`.toLowerCase().includes(q)));
-  const body = document.getElementById("rows");
-  body.replaceChildren(...rows.map(m => {
+  const { rows, lvlCounts, placeCounts } = filtered();
+  chips($("levels"), LEVELS, lvlCounts, sel.levels);
+  const placeOrder = ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Chennai", "Gurugram", "Noida", "Delhi", "Kolkata",
+    "Ahmedabad", "Kochi", "Coimbatore", "Remote", "APAC", "Worldwide", "Other India"];
+  chips($("places"), placeOrder.filter(p => placeCounts[p] || sel.places.has(p)), placeCounts, sel.places);
+  $("count").textContent = `${rows.length.toLocaleString()} jobs`;
+  const body = $("rows");
+  if (!rows.length) {
     const tr = el("tr");
-    tr.append(el("td", m.company));
-    const role = el("td");
-    const link = el("a", m.title, { href: /^https:\/\//.test(m.url) ? m.url : "#", target: "_blank", rel: "noopener" });
-    role.append(link);
-    if (m.new) role.append(el("span", "new", { className: "tag" }));
-    tr.append(role, el("td", m.location || "—"), el("td", (m.first_seen || "").slice(0, 10), { className: "when" }));
-    return tr;
-  }));
-  document.getElementById("count").textContent = `${rows.length} of ${data.matches.length}`;
+    tr.append(el("td", "Nothing matches these filters.", { className: "empty", colSpan: 6 }));
+    body.replaceChildren(tr);
+  } else {
+    body.replaceChildren(...rows.slice(0, shown).map(j => {
+      const tr = el("tr");
+      const role = el("td");
+      const url = safeUrl(j.url);
+      role.append(url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" }) : el("span", j.title));
+      const tags = el("span", null, { className: "tags" });
+      if (j.new) tags.append(el("span", "new", { className: "tag new" }));
+      if (j.level !== "Not stated") tags.append(el("span", j.level, { className: "tag" }));
+      if (j.remote) tags.append(el("span", "remote", { className: "tag" }));
+      if (!j.match) tags.append(el("span", "outside filters", { className: "tag" }));
+      role.append(tags);
+      const act = el("td", null, { className: "track" });
+      act.append(trackButton(j));
+      tr.append(el("td", j.company, { className: "co" }), role, el("td", j.location || "—", { className: "loc" }),
+        el("td", SITE_NAMES[j.source] || j.source, { className: "src" }),
+        el("td", (j.first_seen || "").slice(0, 10), { className: "when" }), act);
+      return tr;
+    }));
+  }
+  $("more").hidden = rows.length <= shown;
+  $("more").textContent = `Show more (${(rows.length - shown).toLocaleString()} left)`;
+  localStorage.setItem(PREFS, JSON.stringify({ q: $("q").value, scope: $("scope").value, source: $("source").value,
+    company: $("company").value, age: $("age").value, sort: $("sort").value, newOnly: $("newOnly").checked,
+    hideTracked: $("hideTracked").checked, levels: [...sel.levels], places: [...sel.places] }));
+  renderTracker();
 }
 
-fetch(src, { cache: "no-store" }).then(r => r.json()).then(d => {
+// ---------- tracker ----------
+function setStatus(id, status) {
+  const t = tracker[id];
+  t.status = status;
+  if (status === "Applied" && !t.applied_on) t.applied_on = today();
+  t.updated = today();
+  save(); render();
+}
+
+function renderTracker() {
+  const items = Object.entries(tracker);
+  $("trackCount").textContent = items.length ? `(${items.length})` : "";
+  const counts = Object.fromEntries(STATUSES.map(s => [s, 0]));
+  items.forEach(([, t]) => counts[t.status]++);
+  $("pipeline").replaceChildren(...STATUSES.map(s => {
+    const b = el("button", null, { className: "stage", type: "button" });
+    b.setAttribute("aria-pressed", stageFilter === s);
+    b.append(el("b", counts[s], { className: `s-${s}` }), el("span", s));
+    b.onclick = () => { stageFilter = stageFilter === s ? "" : s; renderTracker(); };
+    return b;
+  }));
+  const rows = items.filter(([, t]) => !stageFilter || t.status === stageFilter)
+    .sort(([, a], [, b]) => (b.updated || "").localeCompare(a.updated || ""));
+  const body = $("trackRows");
+  if (!rows.length) {
+    const tr = el("tr");
+    tr.append(el("td", items.length ? "Nothing at this stage." :
+      "Nothing tracked yet. Press Track on a job, or add one from another site above.", { className: "empty", colSpan: 6 }));
+    body.replaceChildren(tr);
+    return;
+  }
+  body.replaceChildren(...rows.map(([id, t]) => {
+    const j = t.job, tr = el("tr");
+    const role = el("td");
+    const url = safeUrl(j.url);
+    role.append(url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" }) : el("span", j.title));
+    const tags = el("span", null, { className: "tags" });
+    tags.append(el("span", SITE_NAMES[j.source] || j.source || "Other", { className: "tag" }));
+    if (data.generated_at && j.source in SITE_NAMES && !byId.has(id)) tags.append(el("span", "no longer listed", { className: "tag closed" }));
+    role.append(tags, el("div", j.location || "", { className: "note" }));
+    const status = el("select");
+    status.append(...STATUSES.map(x => el("option", x, { value: x, selected: x === t.status })));
+    status.className = `s-${t.status}`;
+    status.onchange = () => setStatus(id, status.value);
+    const date = el("input", null, { type: "date", value: t.applied_on || "" });
+    date.onchange = () => { t.applied_on = date.value; t.updated = today(); save(); };
+    const notes = el("textarea", t.notes || "", { placeholder: "Recruiter, referral, round notes…" });
+    notes.onchange = () => { t.notes = notes.value; t.updated = today(); save(); };
+    const rm = el("button", "Remove", { className: "link", type: "button" });
+    rm.onclick = () => { if (confirm(`Stop tracking ${j.title} at ${j.company}?`)) { delete tracker[id]; save(); render(); } };
+    const cells = [el("td", j.company, { className: "co" }), role, el("td"), el("td"), el("td"), el("td")];
+    cells[2].append(status); cells[3].append(date); cells[4].append(notes); cells[5].append(rm);
+    tr.append(...cells);
+    return tr;
+  }));
+}
+
+function download(name, text, type) {
+  const a = el("a", null, { href: URL.createObjectURL(new Blob([text], { type })), download: name });
+  a.click(); URL.revokeObjectURL(a.href);
+}
+$("exportJson").onclick = () => download(`job-tracker-${today()}.json`, JSON.stringify(tracker, null, 1), "application/json");
+$("exportCsv").onclick = () => {
+  const q = v => `"${String(v ?? "").replaceAll('"', '""')}"`;
+  const lines = [["Company", "Role", "Location", "Site", "Status", "Applied on", "Updated", "Notes", "Link"].map(q).join(",")];
+  for (const t of Object.values(tracker)) lines.push([t.job.company, t.job.title, t.job.location, SITE_NAMES[t.job.source] || t.job.source,
+    t.status, t.applied_on, t.updated, t.notes, t.job.url].map(q).join(","));
+  download(`job-tracker-${today()}.csv`, lines.join("\n"), "text/csv");
+};
+$("importJson").onchange = async e => {
+  try {
+    const incoming = JSON.parse(await e.target.files[0].text());
+    let n = 0;
+    for (const [id, t] of Object.entries(incoming)) {
+      if (t && t.job && typeof t.job.title === "string" && STATUSES.includes(t.status)) { tracker[id] = t; n++; }
+    }
+    save(); render(); alert(`Imported ${n} application(s).`);
+  } catch (err) { alert(`That file could not be read: ${err.message}`); }
+  e.target.value = "";
+};
+$("addStatus").append(...STATUSES.map(x => el("option", x, { value: x, selected: x === "Applied" })));
+$("addForm").onsubmit = e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  const id = `manual:${Date.now()}`;
+  tracker[id] = { job: { id, company: f.company, title: f.title, location: f.location, url: f.url, source: f.source },
+    status: f.status, applied_on: f.status === "Saved" ? "" : today(), notes: "", updated: today() };
+  save(); e.target.reset(); render();
+};
+
+// ---------- tabs, controls, load ----------
+for (const [tab, panel] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
+  $(tab).onclick = () => {
+    for (const [t, p] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
+      $(t).setAttribute("aria-selected", t === tab); $(p).hidden = p !== panel;
+    }
+    location.hash = panel === "tracker" ? "tracker" : "";
+  };
+}
+if (location.hash === "#tracker") $("tab-tracker").click();
+for (const id of ["q", "scope", "source", "company", "age", "sort", "newOnly", "hideTracked"])
+  $(id).addEventListener(id === "q" ? "input" : "change", () => { shown = PAGE; render(); });
+$("more").onclick = () => { shown += PAGE; render(); };
+$("reset").onclick = () => {
+  for (const id of ["q", "source", "company", "age"]) $(id).value = "";
+  $("scope").value = "match"; $("sort").value = "seen"; $("newOnly").checked = $("hideTracked").checked = false;
+  sel.levels.clear(); sel.places.clear(); shown = PAGE; render();
+};
+
+fetch(SRC, { cache: "no-store" }).then(r => r.json()).then(d => {
   data = d;
+  byId = new Map(d.jobs.map(j => [j.id, j]));
   const s = d.stats;
-  document.getElementById("meta").textContent =
-    `${s.boards} boards, ${s.jobs_seen.toLocaleString()} open jobs, ${s.matches} matches. ` +
-    `Updated ${new Date(d.generated_at).toLocaleString()}.`;
+  $("meta").textContent = `${s.boards} companies · ${s.jobs_seen.toLocaleString()} open jobs · ` +
+    `${s.matches} matches · updated ${new Date(d.generated_at).toLocaleString()}`;
+  const sources = [...new Set(d.jobs.map(j => j.source))].sort();
+  $("source").append(...sources.map(x => el("option", SITE_NAMES[x] || x, { value: x })));
+  const companies = [...new Set(d.jobs.map(j => j.company))].sort((a, b) => a.localeCompare(b));
+  $("company").append(...companies.map(x => el("option", x, { value: x })));
+  const p = load(PREFS, {});
+  for (const id of ["q", "scope", "source", "company", "age", "sort"]) if (p[id] != null) $(id).value = p[id];
+  $("newOnly").checked = !!p.newOnly; $("hideTracked").checked = !!p.hideTracked;
+  (p.levels || []).forEach(x => sel.levels.add(x)); (p.places || []).forEach(x => sel.places.add(x));
   const failed = Object.entries(d.failed || {});
   if (failed.length) {
-    document.getElementById("failedBox").hidden = false;
-    document.getElementById("failedSummary").textContent = `${failed.length} board(s) could not be read on the last run`;
-    document.getElementById("failed").replaceChildren(...failed.map(([k, e]) => el("li", `${k}: ${e}`)));
+    $("failedBox").hidden = false;
+    $("failedSummary").textContent = `${failed.length} board(s) could not be read on the last run`;
+    $("failed").replaceChildren(...failed.map(([k, e]) => el("li", `${k}: ${e}`)));
   }
   render();
-}).catch(e => { document.getElementById("meta").textContent = `Could not load ${src}: ${e}`; });
-
-document.getElementById("q").addEventListener("input", render);
-document.getElementById("newOnly").addEventListener("change", render);
+}).catch(e => { $("meta").textContent = `Could not load ${SRC}: ${e}`; renderTracker(); });
 </script>
 </body>
 </html>
