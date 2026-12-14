@@ -451,3 +451,25 @@ def test_zoho_jobs_and_normalize():
     assert sources.find_board("https://acme.zohorecruit.in/jobs/Careers") == ("zoho", "acme.zohorecruit.in")
     with pytest.raises(ValueError):
         sources.zoho_jobs("<html>no jobs</html>")
+
+
+# Keka (fixture trimmed from Kickdrum's public careers job list)
+
+def test_keka_jobs_and_normalize():
+    calls = []
+    page = '<script>fetch(\'/ats/documents/685d8736-d012-4881-b6b1-ae16b4745feb/careerportal/x.html\')</script>'
+    orig = sources.get_json
+    sources.get_json = lambda url: calls.append(url) or json.loads((FIX / "keka.json").read_text())
+    try:
+        raw = sources.keka_jobs("kickdrum", get=lambda url: page)
+    finally:
+        sources.get_json = orig
+    assert calls == ["https://kickdrum.keka.com/careers/api/embedjobs/default/active/685d8736-d012-4881-b6b1-ae16b4745feb"]
+    jobs = normalize({"name": "Kickdrum", "ats": "keka", "token": "kickdrum"}, raw)
+    assert jobs[0]["url"] == "https://kickdrum.keka.com/careers/jobdetails/48089"
+    assert jobs[0]["location"] == "Bengaluru; India" and jobs[0]["experience"] == "8-12 years"
+    assert jobs[2]["location"] == "" and jobs[2]["experience"] is None  # no location; "Fresher" is not a range
+    assert sources.find_board("https://kickdrum.keka.com/careers/jobdetails/13982") == ("keka", "kickdrum")
+    assert sources.find_board("https://cdn.keka.com/careers/v/2026/") is None
+    with pytest.raises(ValueError):
+        sources.keka_jobs("acme", get=lambda url: "<html>nothing</html>")

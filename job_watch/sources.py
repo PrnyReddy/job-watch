@@ -141,6 +141,14 @@ def normalize(company, raw):
             out.append(job(j["id"], title, loc, f"https://{token}/jobs/Careers/{j['id']}", j.get("Date_Opened"), None,
                            exp if (exp := (j.get("Work_Experience") or "").strip()) and re.fullmatch(r"[\d\s+\-–to]+(years?|yrs?)?", exp, re.I) else None))
         return out
+    if ats == "keka":
+        out = []
+        for j in raw:
+            loc = _join(*[x for l in j.get("jobLocations") or [] for x in (l.get("city"), l.get("countryName"))])
+            exp = (j.get("experience") or "").strip()
+            out.append(job(j["id"], j.get("title"), loc, f"https://{token}.keka.com/careers/jobdetails/{j['id']}",
+                           j.get("publishedOn"), None, f"{exp} years" if re.fullmatch(r"\d+\s*-\s*\d+|\d+\+?", exp) else None))
+        return out
     if ats == "workday":
         host, site = _workday(token)
         today = datetime.now(timezone.utc).date()
@@ -232,11 +240,22 @@ def zoho_jobs(page):
     return json.loads(html.unescape(value.group(1)))
 
 
+def keka_jobs(subdomain, get=None):
+    """Keka careers pages load their jobs from a public JSON list keyed by the company id in the page."""
+    page = (get or get_text)(f"https://{subdomain}.keka.com/careers/")
+    m = re.search(r"/ats/documents/([0-9a-f-]{36})/", page)
+    if not m:
+        raise ValueError("no Keka careers portal on this page")
+    return get_json(f"https://{subdomain}.keka.com/careers/api/embedjobs/default/active/{m.group(1)}")
+
+
 def fetch(company):
     if company["ats"] == "workday":
         return fetch_workday(company)
     if company["ats"] == "zoho":
         return normalize(company, zoho_jobs(get_text(f"https://{company['token']}/jobs/Careers")))
+    if company["ats"] == "keka":
+        return normalize(company, keka_jobs(company["token"]))
     url = URLS[company["ats"]]
     if company["ats"] != "smartrecruiters":
         return normalize(company, get_json(url.format(token=company["token"])))
@@ -260,6 +279,7 @@ BOARD_PATTERNS = [
     (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
     (r"//(?!www\.|app\.|api\.)([\w-]+)\.recruitee\.com", "recruitee"),
     (r"([\w-]+\.zohorecruit\.(?:com|in|eu|com\.au|jp))", "zoho"),
+    (r"//(?!www\.|app\.|cdn\.)([\w-]+)\.keka\.com/careers", "keka"),
     (r"([\w-]+\.wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?!wday\b)([\w-]+)", "workday"),
 ]
 
@@ -306,7 +326,7 @@ def resolve(entry, get=get_text, fetcher=None):
             found = None  # bot walls and JS-only pages are common; fall through to the domain guess
     if not found:
         slug = domain_slug(url)
-        for ats in ("greenhouse", "lever", "ashby", "smartrecruiters", "recruitee"):
+        for ats in ("greenhouse", "lever", "ashby", "smartrecruiters", "recruitee", "keka"):
             try:
                 if (fetcher or fetch)({"ats": ats, "token": slug, "name": slug}):
                     found = ats, slug

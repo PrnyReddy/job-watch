@@ -19,6 +19,7 @@ Naukri.
 | [SmartRecruiters](https://developers.smartrecruiters.com/docs/posting-api) | `api.smartrecruiters.com/v1/companies/{token}/postings` |
 | [Recruitee](https://docs.recruitee.com/reference/offers) | `{token}.recruitee.com/api/offers/` |
 | Zoho Recruit | the job list embedded in `{token}/jobs/Careers`, which robots.txt allows |
+| Keka | `{token}.keka.com/careers/api/embedjobs/...`, the job list its careers page loads, which robots.txt allows |
 | Workday | `{tenant}.{wdN}.myworkdayjobs.com/wday/cxs/...` |
 
 Workday has no public docs. This is the endpoint its own careers site calls, and its robots.txt

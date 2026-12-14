@@ -1,0 +1,41 @@
+[
+ {
+  "id": 48089,
+  "title": "C# / .NET Lead Engineer",
+  "jobLocations": [
+   {
+    "id": 9024,
+    "name": "Kickdrum Bengaluru",
+    "city": "Bengaluru",
+    "state": "KA",
+    "countryCode": "IN",
+    "countryName": "India"
+   }
+  ],
+  "experience": "8-12",
+  "publishedOn": "2025-11-24T04:46:43.38Z"
+ },
+ {
+  "id": 45789,
+  "title": "UX/UI Designer",
+  "jobLocations": [
+   {
+    "id": 9024,
+    "name": "Kickdrum Bengaluru",
+    "city": "Bengaluru",
+    "state": "KA",
+    "countryCode": "IN",
+    "countryName": "India"
+   }
+  ],
+  "experience": "3-6",
+  "publishedOn": "2026-07-17T10:34:13.463Z"
+ },
+ {
+  "id": 13982,
+  "title": "Senior Software Engineer",
+  "jobLocations": [],
+  "experience": "Fresher",
+  "publishedOn": "2025-12-09T08:05:49.49Z"
+ }
+]

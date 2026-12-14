@@ -3,9 +3,9 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho or workday. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka or workday. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
-# jobs.smartrecruiters.com/<token>, <token>.recruitee.com. For Workday it is <tenant>.<wdN>/<site>, from
+# jobs.smartrecruiters.com/<token>, <token>.recruitee.com, <token>.keka.com. For Workday it is <tenant>.<wdN>/<site>, from
 # <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
 # For a url entry, job-watch looks for a board in the url, then in the page's links, then tries the
 # domain name on each ATS's API. It caches what it finds in state/resolved.json. Pages that use
