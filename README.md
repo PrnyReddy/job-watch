@@ -18,10 +18,15 @@ Naukri.
 | [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) | `api.ashbyhq.com/posting-api/job-board/{token}` |
 | [SmartRecruiters](https://developers.smartrecruiters.com/docs/posting-api) | `api.smartrecruiters.com/v1/companies/{token}/postings` |
 | [Recruitee](https://docs.recruitee.com/reference/offers) | `{token}.recruitee.com/api/offers/` |
+| Zoho Recruit | the job list embedded in `{token}/jobs/Careers`, which robots.txt allows |
 | Workday | `{tenant}.{wdN}.myworkdayjobs.com/wday/cxs/...` |
 
 Workday has no public docs. This is the endpoint its own careers site calls, and its robots.txt
 allows it. Only India postings are fetched, one board at a time.
+
+**Workday limit:** Workday usually answers GitHub's servers with HTTP 429 (too many requests),
+even for a single request. Each run stops Workday at the first 429, after one request, so
+the other boards are never delayed. Workday boards fill in only on runs that Workday lets through.
 
 Workable (its jobs API needs a key) and in-house careers sites such as Flipkart's are not supported.
 

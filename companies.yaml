@@ -3,7 +3,7 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee or workday. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho or workday. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
 # jobs.smartrecruiters.com/<token>, <token>.recruitee.com. For Workday it is <tenant>.<wdN>/<site>, from
 # <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
@@ -186,3 +186,4 @@ companies:
   - {name: Zeta, ats: lever, token: zeta}
   - {name: Zscaler, ats: greenhouse, token: zscaler}
   - {name: "Postman", ats: workday, token: "postman.wd108/careers"}
+  - {name: "AIVOX", ats: zoho, token: "aivox.zohorecruit.com"}
