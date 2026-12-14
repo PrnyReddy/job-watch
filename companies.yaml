@@ -27,6 +27,7 @@ companies:
   - {name: Aptos, ats: greenhouse, token: aptoslabs}
   - {name: athenahealth, ats: workday, token: athenahealth.wd1/External}
   - {name: Atlan, ats: ashby, token: atlan}
+  - {name: Autodesk, ats: workday, token: "autodesk.wd1/Ext"}
   - {name: Binance, ats: greenhouse, token: binance}
   - {name: BitGo, ats: greenhouse, token: bitgo}
   - {name: Bitwarden, ats: greenhouse, token: bitwarden}
@@ -41,6 +42,7 @@ companies:
   - {name: Cerebras, ats: ashby, token: cerebras}
   - {name: Ceremorphic, ats: keka, token: ceremorphictechnologies}
   - {name: Ciena, ats: workday, token: ciena.wd5/Careers}
+  - {name: Cisco, ats: workday, token: "cisco.wd5/Cisco_Careers"}
   - {name: Citi, ats: workday, token: citi.wd5/2}
   - {name: ClickHouse, ats: ashby, token: clickhouse}
   - {name: Cloudflare, ats: greenhouse, token: cloudflare}
@@ -70,6 +72,7 @@ companies:
   - {name: Elastic, ats: greenhouse, token: elastic}
   - {name: ElevenLabs, ats: ashby, token: elevenlabs}
   - {name: Ema, ats: ashby, token: ema}
+  - {name: Enterpret, ats: greenhouse, token: enterpret}
   - {name: Entropik, ats: keka, token: entropik}
   - {name: Equinix, ats: workday, token: equinix.wd1/External}
   - {name: Expedia Group, ats: workday, token: expedia.wd108/search}
@@ -129,6 +132,7 @@ companies:
   - {name: MongoDB, ats: greenhouse, token: mongodb}
   - {name: Motorola Solutions, ats: workday, token: motorolasolutions.wd5/Careers}
   - {name: n8n, ats: ashby, token: n8n}
+  - {name: Nasdaq, ats: workday, token: "nasdaq.wd1/Global_External_Site"}
   - {name: Nebius, ats: greenhouse, token: nebius}
   - {name: Netskope, ats: greenhouse, token: netskope}
   - {name: New Relic, ats: greenhouse, token: newrelic}
@@ -175,6 +179,7 @@ companies:
   - {name: Skyflow, ats: ashby, token: skyflow}
   - {name: Snowflake, ats: ashby, token: snowflake}
   - {name: Sprinklr, ats: workday, token: sprinklr.wd1/careers}
+  - {name: Spyne, ats: keka, token: spyneai}
   - {name: Starburst, ats: greenhouse, token: starburst}
   - {name: State Street, ats: workday, token: statestreet.wd1/Global}
   - {name: Stripe, ats: greenhouse, token: stripe}
@@ -194,6 +199,7 @@ companies:
   - {name: Turno, ats: keka, token: turno}
   - {name: Twilio, ats: greenhouse, token: twilio}
   - {name: Vercel, ats: greenhouse, token: vercel}
+  - {name: Visa, ats: workday, token: "visa.wd5/Visa_Early_Careers"}
   - {name: Western Digital, ats: smartrecruiters, token: WesternDigital}
   - {name: Wise, ats: smartrecruiters, token: Wise}
   - {name: Workday, ats: workday, token: workday.wd5/Workday}
@@ -212,7 +218,5 @@ companies:
   - {name: "Off Campus Phodenge", ats: telegram, token: offcampus_phodenge}
   - {name: "PLACEMENTLELO", ats: telegram, token: PLACEMENTLELO}
   - {name: "Data Science Jobs", ats: telegram, token: datasciencej}
-  - {name: "jobspython", ats: telegram, token: jobspython}
   - {name: "Coding Master", ats: telegram, token: codingmaster52}
   - {name: "Campus Drive Jobs", ats: telegram, token: campusdrivejobs}
-  - {name: "Found The Job", ats: telegram, token: foundthejob}
