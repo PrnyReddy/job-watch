@@ -196,12 +196,12 @@ def fetch_workday(company, max_pages=100):
     host, site = _workday(company["token"])
     tenant = host.split(".")[0]
     url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    first = get_json(url, retries=3, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
+    first = get_json(url, retries=1, body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": ""})
     facets = _india_facet(first.get("facets"))
     postings, total, offset = [], None, 0
     for _ in range(max_pages):
         time.sleep(0.5)
-        page = get_json(url, retries=3, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
+        page = get_json(url, retries=1, body={"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": ""})
         total = total or page.get("total") or 0  # later pages may report total 0
         postings += page.get("jobPostings") or []
         offset += 20

@@ -395,3 +395,20 @@ def test_add_company_rejects_bad_input_and_unknown_boards(repo):
     added, msg = add_company(repo, "https://www.flipkartcareers.com/", "", nothing)
     assert not added and "Could not find" in msg
     assert (repo / "companies.yaml").read_text() == before
+
+
+def test_workday_stops_after_first_429_and_other_boards_still_run(repo):
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, *wd]}))
+    calls = []
+    ok = fixture_fetcher()
+
+    def fetch(c):
+        calls.append(c["token"])
+        return (None, "HTTPError: 429") if c["ats"] == "workday" else ok(c)
+
+    stats = run(repo, fetch, env={})
+    assert calls.count("w0.wd1/x") == 1 and "w1.wd1/x" not in calls and "w2.wd1/x" not in calls
+    assert stats["boards_failed"] == 3 and stats["boards_ok"] == 1
+    failed = json.loads((repo / "data/latest.json").read_text())["failed"]
+    assert failed["workday:w2.wd1/x"].startswith("skipped")

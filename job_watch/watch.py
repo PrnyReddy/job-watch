@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -22,6 +23,7 @@ import yaml
 from job_watch.sources import fetch, resolve
 
 MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
+WORKDAY_BUDGET_S = 240  # all Workday boards together, per run
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
 
@@ -187,9 +189,21 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     keys = [f"{c['ats']}:{c['token']}" for c in companies]
-    # Workday rate-limits hard (429s from GitHub's runners at 8 in parallel), so its boards go one at a time.
+    # Workday rate-limits hard, so its boards go one at a time, stop at the first 429, and get a time budget.
+    # The other boards never wait on them; a skipped board keeps its state and is tried again next run.
+    deadline, tripped = time.monotonic() + WORKDAY_BUDGET_S, []
+
+    def workday_fetch(c):
+        if tripped or time.monotonic() > deadline:
+            return None, "skipped: Workday rate limit or time budget reached this run"
+        jobs, err = fetcher(c)
+        if err and "429" in err:
+            tripped.append(c["token"])
+        return jobs, err
+
     with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
-        futures = [(workday if c["ats"] == "workday" else pool).submit(fetcher, c) for c in companies]
+        futures = [workday.submit(workday_fetch, c) if c["ats"] == "workday" else pool.submit(fetcher, c)
+                   for c in companies]
         fetched = [f.result() for f in futures]
     # A known board that suddenly returns no jobs is treated as failed, so its backlog does not re-alert later.
     fetched = [(None, "empty response") if jobs == [] and state.get(k) else (jobs, err)
