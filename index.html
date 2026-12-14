@@ -49,8 +49,10 @@
   .side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 18px;
     padding: 14px 10px; background: var(--side); border-right: 1px solid var(--line); }
   .brand { display: flex; align-items: center; gap: 9px; padding: 4px 8px; font-weight: 650; font-size: 14.5px; letter-spacing: -0.01em; }
-  .logo { width: 22px; height: 22px; border-radius: 6px; background: var(--fill); display: grid; place-items: center; color: var(--on-accent); }
-  .logo svg { width: 13px; height: 13px; stroke-width: 2.2; }
+  /* the mark: a new-job dot on a plain tile, the same as assets/favicon.svg */
+  .logo { position: relative; width: 22px; height: 22px; border-radius: 6px; background: var(--text); }
+  .logo::after { content: ""; position: absolute; top: 4.5px; right: 4.5px; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--bg); }
   .nav { display: grid; gap: 1px; }
   .nav h2 { margin: 10px 8px 4px; font-size: 12px; font-weight: 550; color: var(--text-3); }
   .nav button { display: flex; align-items: center; gap: 9px; width: 100%; text-align: left; border: 0; background: none;
@@ -352,7 +354,6 @@
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></symbol>
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
@@ -364,7 +365,7 @@
 <div class="app">
   <aside class="side">
     <div class="side-top">
-      <div class="brand"><span class="logo"><svg class="i"><use href="#i-eye"/></svg></span>job-watch</div>
+      <div class="brand"><span class="logo" aria-hidden="true"></span>job-watch</div>
       <button class="btn mob-track" id="mobTracker" type="button" title="Tracker"><svg class="i"><use href="#i-layers"/></svg>Tracker<span class="n" id="n-tracker-m"></span></button>
       <button class="btn icon mob-add" type="button" data-add hidden title="Add company" aria-label="Add company"><svg class="i"><use href="#i-plus"/></svg></button>
     </div>
