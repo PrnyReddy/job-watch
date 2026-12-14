@@ -36,6 +36,7 @@ title:
     - interns?
     - internship
     - sales
+    - physical design  # chip design "backend", not software
 
 location:
   # The location text must contain one of these. Lever's country code and Ashby's
