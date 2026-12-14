@@ -3,150 +3,288 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>job-watch</title>
 <style>
   :root {
-    --ink: #1b1a17; --ink-2: #5d5a52; --ink-3: #8d897e; --paper: #f7f5f0; --card: #fffdf8; --rule: #e3dfd4;
-    --accent: #1f5f8b; --accent-ink: #fff; --good: #2c6e3f; --warn: #9a5b00; --bad: #a23a2a; --chip: #efebe1;
+    --paper: #f5f2ea; --surface: #fffdf7; --sunk: #efebe0; --rule: #e2ddd0; --rule-2: #d3ccbb;
+    --ink: #1c1a15; --ink-2: #4f4b42; --ink-3: #6e695e;
+    --accent: #1d5a86; --accent-soft: #dde9f2; --accent-ink: #fff;
+    --good: #2a6a3c; --good-soft: #e0eedf; --warn: #8f5400; --warn-soft: #f6e8d2; --bad: #9e3626; --bad-soft: #f6e0db;
+    --shadow: 0 1px 2px rgb(40 32 16 / .06), 0 8px 24px -12px rgb(40 32 16 / .18);
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --r: 10px;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --ink: #ecebe6; --ink-2: #b4b1a8; --ink-3: #85827a; --paper: #151513; --card: #1c1c19; --rule: #30302b;
-      --accent: #7ab8e6; --accent-ink: #10202c; --good: #7fc98f; --warn: #e2a65a; --bad: #ec8a78; --chip: #26261f;
+      --paper: #131311; --surface: #1a1a17; --sunk: #22221e; --rule: #2d2d28; --rule-2: #3a3a33;
+      --ink: #ecebe4; --ink-2: #bdb9ae; --ink-3: #969286;
+      --accent: #7cb7e3; --accent-soft: #1d2f3c; --accent-ink: #0d1b26;
+      --good: #82c992; --good-soft: #1c2b1f; --warn: #e5aa5c; --warn-soft: #2e2416; --bad: #ee8f7d; --bad-soft: #321d19;
+      --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 10px 28px -14px rgb(0 0 0 / .6);
     }
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink);
-    font: 14.5px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 80px; }
-  header { display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; border-bottom: 2px solid var(--ink);
-    padding-bottom: 12px; margin-bottom: 18px; }
-  h1 { font: 700 22px/1 ui-monospace, "SF Mono", Menlo, monospace; margin: 0; letter-spacing: -0.5px; }
-  .meta { color: var(--ink-2); font-size: 13px; }
-  nav { margin-left: auto; display: flex; gap: 4px; }
-  nav button { font: inherit; border: 1px solid var(--rule); background: var(--card); color: var(--ink);
-    padding: 6px 14px; border-radius: 6px; cursor: pointer; }
-  nav button[aria-selected=true] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  [hidden] { display: none !important; }
+  html { scrollbar-color: var(--rule-2) transparent; }
+  body { margin: 0; background: var(--paper); color: var(--ink); caret-color: var(--accent);
+    font: 14.5px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--accent-soft); color: var(--ink); }
+  a { color: var(--accent); text-decoration: none; text-underline-offset: 3px; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  svg.i { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75;
+    stroke-linecap: round; stroke-linejoin: round; }
+  main { max-width: 1160px; margin: 0 auto; padding: 28px 24px 96px; }
+
+  /* ---------- header ---------- */
+  header { display: grid; grid-template-columns: 1fr auto; gap: 6px 24px; align-items: end; margin-bottom: 22px; }
+  .brand { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+  h1 { margin: 0; font-size: 26px; line-height: 1; font-weight: 750; letter-spacing: -0.03em; }
+  .fresh { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-3); font-size: 13px; }
+  .fresh i { width: 7px; height: 7px; border-radius: 50%; background: var(--good); }
+  .fresh.stale i { background: var(--warn); }
+  .summary { grid-column: 1 / -1; margin: 6px 0 0; color: var(--ink-2); font-size: 15px; max-width: 75ch; }
+  .summary b { color: var(--ink); font-weight: 650; }
+  .summary button { font: inherit; font-weight: 650; color: var(--good); background: var(--good-soft); border: 0;
+    border-radius: 999px; padding: 1px 9px; cursor: pointer; transition: filter .15s; }
+  .summary button:hover { filter: brightness(.95); }
+  .actions-top { display: flex; align-items: center; gap: 10px; }
+  .tabs { position: relative; display: inline-flex; padding: 3px; background: var(--sunk); border-radius: 9px; }
+  .tabs button { position: relative; z-index: 1; font: inherit; font-weight: 550; border: 0; background: none;
+    color: var(--ink-2); padding: 6px 14px; border-radius: 7px; cursor: pointer; transition: color .2s; }
+  .tabs button[aria-selected=true] { color: var(--ink); }
+  .tabs .ind { position: absolute; z-index: 0; top: 3px; bottom: 3px; left: 0; border-radius: 7px;
+    background: var(--surface); box-shadow: var(--shadow); transition: transform .32s var(--ease), width .32s var(--ease); }
+  #trackCount { display: inline-block; min-width: 1.6em; margin-left: 4px; padding: 0 6px; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 700; text-align: center; }
+  #trackCount:empty { display: none; }
+
+  .btn { display: inline-flex; align-items: center; gap: 7px; font: inherit; font-weight: 550; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--rule-2); border-radius: 8px; padding: 6px 12px; cursor: pointer;
+    transition: background .15s, border-color .15s, transform .1s; }
+  .btn:hover { background: var(--sunk); }
+  .btn:active { transform: scale(.97); }
+  .btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .btn.primary:hover { background: var(--ink-2); border-color: var(--ink-2); }
+  .btn.ghost { border-color: transparent; background: none; color: var(--accent); padding: 4px 6px; }
+  .btn.ghost:hover { background: var(--accent-soft); }
+
   .panel[hidden] { display: none; }
 
-  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 14px;
-    background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
-  .filters .wide { grid-column: 1 / -1; }
-  .field { display: flex; flex-direction: column; gap: 4px; }
-  .field > span { font-size: 12px; color: var(--ink-3); }
-  input, select, textarea { font: inherit; color: inherit; background: var(--paper); border: 1px solid var(--rule);
-    border-radius: 6px; padding: 7px 9px; min-width: 0; }
-  input:focus, select:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  /* ---------- filters ---------- */
+  .toolbar { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px;
+    display: grid; gap: 14px; margin-bottom: 12px; }
+  .search { position: relative; }
+  .search svg { position: absolute; left: 12px; top: 50%; translate: 0 -50%; color: var(--ink-3); }
+  .search input { width: 100%; padding: 10px 12px 10px 38px; font-size: 15px; }
+  .selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px 12px; }
+  .field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .field > span, .group > span { font-size: 12.5px; font-weight: 550; color: var(--ink-3); }
+  input, select, textarea { font: inherit; color: inherit; background: var(--paper); border: 1px solid var(--rule-2);
+    border-radius: 8px; padding: 7px 10px; min-width: 0; transition: border-color .15s, background .15s; }
+  input:hover, select:hover, textarea:hover { border-color: var(--ink-3); }
+  input::placeholder, textarea::placeholder { color: var(--ink-3); }
+  input[type=checkbox] { accent-color: var(--accent); width: 15px; height: 15px; margin: 0; }
+  .group { display: grid; gap: 7px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { font: inherit; font-size: 13px; border: 1px solid var(--rule); background: var(--chip); color: var(--ink);
-    border-radius: 999px; padding: 3px 11px; cursor: pointer; }
-  .chip[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-  .chip .n { color: var(--ink-3); margin-left: 4px; font-size: 12px; }
-  .chip[aria-pressed=true] .n { color: inherit; opacity: .75; }
-  .bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 6px 0 10px; color: var(--ink-2); }
+  .chip { display: inline-flex; align-items: baseline; gap: 6px; font: inherit; font-size: 13.5px; color: var(--ink);
+    background: var(--sunk); border: 1px solid transparent; border-radius: 999px; padding: 4px 12px; cursor: pointer;
+    transition: background .18s, color .18s, border-color .18s, transform .1s; }
+  .chip:hover { border-color: var(--rule-2); }
+  .chip:active { transform: scale(.96); }
+  .chip .n { color: var(--ink-3); font-size: 12px; transition: color .18s; }
+  .chip[aria-pressed=true] { background: var(--accent); color: var(--accent-ink); }
+  .chip[aria-pressed=true] .n { color: inherit; opacity: .8; }
+  .chip.zero { opacity: .55; }
+  .bar { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: 4px 2px 12px; color: var(--ink-2); }
+  .bar label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
   .bar .spacer { flex: 1; }
-  button.link { font: inherit; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; }
-  .btn { font: inherit; border: 1px solid var(--rule); background: var(--card); color: var(--ink);
-    padding: 5px 12px; border-radius: 6px; cursor: pointer; }
-  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  #count { color: var(--ink); font-weight: 600; }
 
-  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--rule); border-radius: 8px;
-    overflow: hidden; }
-  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
-  th { font-size: 12px; font-weight: 600; color: var(--ink-3); background: var(--paper); }
-  tr:last-child td { border-bottom: 0; }
-  td.co { font-weight: 600; white-space: nowrap; }
-  td.when, td.src { color: var(--ink-2); white-space: nowrap; font-size: 13px; font-variant-numeric: tabular-nums; }
-  td.loc { color: var(--ink-2); max-width: 260px; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .tags { display: inline-flex; gap: 5px; margin-left: 6px; flex-wrap: wrap; vertical-align: 1px; }
-  .tag { font-size: 11.5px; border: 1px solid var(--rule); border-radius: 4px; padding: 0 5px; color: var(--ink-2); }
-  .tag.new { border-color: var(--good); color: var(--good); }
-  .tag.closed { border-color: var(--bad); color: var(--bad); }
-  .track { white-space: nowrap; }
-  .empty { padding: 28px; text-align: center; color: var(--ink-2); }
-  .more { display: block; margin: 14px auto; }
+  /* ---------- tables ---------- */
+  .list { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-size: 12.5px; font-weight: 600; color: var(--ink-3); background: var(--surface); white-space: nowrap; }
+  tbody tr { transition: background .15s; }
+  tbody tr:hover { background: color-mix(in srgb, var(--sunk) 60%, transparent); }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.co { font-weight: 650; white-space: nowrap; }
+  td.role { min-width: 260px; }
+  td.role a { font-weight: 550; }
+  td.loc { color: var(--ink-2); max-width: 240px; }
+  td.src, td.when { color: var(--ink-3); white-space: nowrap; font-size: 13px; }
+  td.act { text-align: right; white-space: nowrap; width: 1%; }
+  .sub { display: none; color: var(--ink-3); font-size: 13px; margin-top: 2px; }
+  .tags { display: inline-flex; flex-wrap: wrap; gap: 5px; margin-left: 6px; vertical-align: 1px; }
+  .tag { font-size: 11.5px; font-weight: 600; line-height: 18px; padding: 0 7px; border-radius: 5px; color: var(--ink-2);
+    background: var(--sunk); }
+  .tag.new { color: var(--good); background: var(--good-soft); }
+  .tag.closed { color: var(--bad); background: var(--bad-soft); }
+  .tag.out { color: var(--ink-3); background: none; border: 1px dashed var(--rule-2); line-height: 16px; }
+  .track { color: var(--ink-2); }
+  .track[aria-pressed=true] { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+  .empty { padding: 44px 20px; text-align: center; color: var(--ink-2); }
+  .empty b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+  .more { display: flex; margin: 16px auto 0; }
+  .skel td { padding: 15px 14px; }
+  .skel span { display: block; height: 11px; border-radius: 6px; background: var(--sunk); overflow: hidden; position: relative; }
+  .skel span::after { content: ""; position: absolute; inset: 0; translate: -100% 0;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 70%, transparent), transparent);
+    animation: sweep 1.3s var(--ease) infinite; }
+  @keyframes sweep { to { translate: 100% 0; } }
 
-  .pipeline { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
-  .stage { flex: 1 1 96px; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px;
-    cursor: pointer; text-align: left; font: inherit; color: inherit; }
-  .stage b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
-  .stage span { color: var(--ink-2); font-size: 13px; }
-  .stage[aria-pressed=true] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
-  .s-Saved { color: var(--ink-2); } .s-Applied { color: var(--accent); } .s-Interviewing { color: var(--warn); }
-  .s-Offer { color: var(--good); } .s-Rejected, .s-Withdrawn { color: var(--bad); }
-  td textarea { width: 100%; min-height: 34px; resize: vertical; font-size: 13px; }
-  td input[type=date] { font-size: 13px; padding: 4px 6px; }
-  td select { font-size: 13px; padding: 4px 6px; }
-  details.add { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; }
-  details.add summary { cursor: pointer; font-weight: 600; }
-  details.add form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 14px; margin-top: 12px; }
+  /* ---------- tracker ---------- */
+  .pipeline { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px; margin-bottom: 12px; }
+  .flow { display: flex; height: 8px; gap: 3px; margin-bottom: 14px; }
+  .flow i { flex: 0 0 0; min-width: 0; border-radius: 4px; transition: flex-grow .5s var(--ease); }
+  .flow:not(.has) { background: var(--sunk); border-radius: 4px; }
+  .stages { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .stage { font: inherit; color: inherit; text-align: left; background: none; border: 1px solid transparent;
+    border-radius: 8px; padding: 8px 10px; cursor: pointer; transition: background .15s, border-color .15s; }
+  .stage:hover { background: var(--sunk); }
+  .stage[aria-pressed=true] { border-color: var(--rule-2); background: var(--sunk); }
+  .stage b { display: block; font-size: 22px; line-height: 1.15; font-weight: 700; }
+  .stage span { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); font-size: 13px; }
+  .stage span::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
+  .s-Saved { --c: var(--ink-3); } .s-Applied { --c: var(--accent); } .s-Interviewing { --c: var(--warn); }
+  .s-Offer { --c: var(--good); } .s-Rejected { --c: var(--bad); } .s-Withdrawn { --c: var(--rule-2); }
+  .flow i { background: var(--c); }
+  select.status { font-size: 13px; font-weight: 600; padding: 4px 8px; color: var(--c); border-color: currentColor; }
+  td input[type=date] { font-size: 13px; padding: 4px 7px; }
+  td textarea { width: 100%; min-height: 36px; resize: vertical; font-size: 13px; }
+  details.add { background: var(--surface); border-radius: var(--r); box-shadow: var(--shadow); margin-bottom: 12px; }
+  details.add summary { display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 12px 16px; font-weight: 600;
+    list-style: none; }
+  details.add summary::-webkit-details-marker { display: none; }
+  details.add summary svg { transition: rotate .25s var(--ease); }
+  details.add[open] summary svg { rotate: 45deg; }
+  details.add form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px 12px;
+    padding: 0 16px 16px; }
+  details.add[open] form { animation: unfold .28s var(--ease); }
+  @keyframes unfold { from { opacity: 0; translate: 0 -6px; } }
   .note { color: var(--ink-3); font-size: 13px; }
-  details.failed { margin-top: 24px; color: var(--ink-2); }
-  dialog { border: 1px solid var(--rule); border-radius: 10px; background: var(--card); color: var(--ink);
-    padding: 20px; width: min(460px, 92vw); }
-  dialog::backdrop { background: rgb(0 0 0 / .45); }
-  dialog h2 { margin: 0 0 6px; font-size: 17px; }
-  dialog form { display: grid; gap: 12px; margin-top: 12px; }
-  dialog .actions { display: flex; gap: 8px; justify-content: flex-end; }
-  @media (max-width: 760px) { td.src, th.src, td.when, th.when { display: none; } td.co { white-space: normal; } }
+  details.failed { margin-top: 26px; color: var(--ink-2); font-size: 13.5px; }
+  details.failed summary { cursor: pointer; }
+
+  /* ---------- dialog ---------- */
+  dialog { border: 0; border-radius: 14px; background: var(--surface); color: var(--ink); padding: 22px;
+    width: min(480px, 92vw); box-shadow: 0 24px 60px -20px rgb(0 0 0 / .45); }
+  dialog::backdrop { background: rgb(20 16 8 / .4); backdrop-filter: blur(2px); }
+  dialog[open] { animation: rise .26s var(--ease); }
+  dialog[open]::backdrop { animation: fade .26s var(--ease); }
+  dialog.closing { animation: sink .14s ease-in forwards; }
+  dialog.closing::backdrop { animation: fade .14s ease-in reverse forwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px) scale(.98); } }
+  @keyframes sink { to { opacity: 0; transform: translateY(4px) scale(.98); } }
+  @keyframes fade { from { opacity: 0; } }
+  dialog h2 { margin: 0 0 6px; font-size: 18px; letter-spacing: -0.01em; }
+  dialog form { display: grid; gap: 12px; margin-top: 14px; }
+  dialog .row { display: flex; gap: 8px; justify-content: flex-end; margin-top: 4px; }
+
+  /* the bookmark that flies from a row to the Tracker tab */
+  .flyer { position: fixed; left: 0; top: 0; z-index: 50; width: 26px; height: 26px; margin: -13px 0 0 -13px;
+    display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
+    pointer-events: none; box-shadow: 0 6px 16px -6px rgb(0 0 0 / .4); }
+
+  @media (max-width: 760px) {
+    main { padding: 20px 14px 80px; }
+    header { grid-template-columns: 1fr; }
+    .selects { grid-template-columns: 1fr 1fr; }
+    .toolbar { padding: 12px; gap: 12px; }
+    th.src, td.src, th.when, td.when, th.loc, td.loc { display: none; }
+    .sub { display: block; }
+    td.co { white-space: normal; }
+    td.role { min-width: 0; }
+    .stages { grid-template-columns: repeat(3, 1fr); }
+    .tracker-table th:nth-child(4), .tracker-table td:nth-child(4) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: .01ms !important; }
+    dialog[open], dialog.closing, details.add[open] form { animation-name: fade; }
+    .skel span::after { animation: none; }
+  }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 15V4m-5 5 5-5 5 5M5 20h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
 <main>
   <header>
-    <h1>job-watch</h1>
-    <span class="meta" id="meta">Loading…</span>
-    <nav role="tablist">
-      <button role="tab" id="tab-jobs" aria-selected="true" aria-controls="jobs">Jobs</button>
-      <button role="tab" id="tab-tracker" aria-selected="false" aria-controls="tracker">Tracker <span id="trackCount"></span></button>
-    </nav>
-    <button type="button" class="btn primary" id="addCompany" hidden>+ Add company</button>
+    <div class="brand">
+      <h1>job-watch</h1>
+      <span class="fresh" id="fresh"><i></i><span>Loading…</span></span>
+    </div>
+    <div class="actions-top">
+      <div class="tabs" role="tablist" aria-label="View">
+        <span class="ind" id="tabInd" aria-hidden="true"></span>
+        <button role="tab" id="tab-jobs" aria-selected="true" aria-controls="jobs">Jobs</button>
+        <button role="tab" id="tab-tracker" aria-selected="false" aria-controls="tracker">Tracker<span id="trackCount"></span></button>
+      </div>
+      <button type="button" class="btn primary" id="addCompany" hidden>
+        <svg class="i"><use href="#i-plus"/></svg>Add company</button>
+    </div>
+    <p class="summary" id="summary"></p>
   </header>
 
   <section class="panel" id="jobs" role="tabpanel" aria-labelledby="tab-jobs">
-    <div class="filters">
-      <label class="field wide"><span>Search company, role or location</span>
-        <input type="search" id="q" placeholder="e.g. agent, Razorpay, Hyderabad"></label>
-      <label class="field"><span>Show</span>
-        <select id="scope">
-          <option value="match">Matches for my filters</option>
-          <option value="all">Every role in my locations</option>
-        </select></label>
-      <label class="field"><span>Job site</span><select id="source"><option value="">All sites</option></select></label>
-      <label class="field"><span>Company</span><select id="company"><option value="">All companies</option></select></label>
-      <label class="field"><span>First seen</span>
-        <select id="age">
-          <option value="">Any time</option><option value="1">Last 24 hours</option>
-          <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
-        </select></label>
-      <label class="field"><span>Sort</span>
-        <select id="sort">
-          <option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
-        </select></label>
-      <div class="field wide"><span>Experience level (guessed from the title)</span><div class="chips" id="levels"></div></div>
-      <div class="field wide"><span>Location</span><div class="chips" id="places"></div></div>
+    <div class="toolbar">
+      <label class="search">
+        <svg class="i"><use href="#i-search"/></svg>
+        <input type="search" id="q" placeholder="Search company, role or location" aria-label="Search company, role or location"></label>
+      <div class="selects">
+        <label class="field"><span>Show</span>
+          <select id="scope">
+            <option value="match">Matches for my filters</option>
+            <option value="all">Every role in my locations</option>
+          </select></label>
+        <label class="field"><span>Job site</span><select id="source"><option value="">All sites</option></select></label>
+        <label class="field"><span>Company</span><select id="company"><option value="">All companies</option></select></label>
+        <label class="field"><span>First seen</span>
+          <select id="age">
+            <option value="">Any time</option><option value="1">Last 24 hours</option>
+            <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+          </select></label>
+        <label class="field"><span>Sort</span>
+          <select id="sort">
+            <option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
+          </select></label>
+      </div>
+      <div class="group"><span>Experience level, from the title or the posting</span><div class="chips" id="levels"></div></div>
+      <div class="group"><span>Location</span><div class="chips" id="places"></div></div>
     </div>
     <div class="bar">
       <label><input type="checkbox" id="newOnly"> New in the last run</label>
       <label><input type="checkbox" id="hideTracked"> Hide jobs I'm tracking</label>
       <span class="spacer"></span>
       <span id="count"></span>
-      <button class="link" id="reset">Clear filters</button>
+      <button class="btn ghost" id="reset" type="button">Clear filters</button>
     </div>
-    <table>
-      <thead><tr><th>Company</th><th>Role</th><th>Location</th><th class="src">Site</th><th class="when">First seen</th><th></th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-    <button class="btn more" id="more" hidden>Show more</button>
+    <div class="list">
+      <table>
+        <thead><tr><th>Company</th><th>Role</th><th class="loc">Location</th><th class="src">Site</th><th class="when">First seen</th><th><span hidden>Track</span></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <button class="btn more" id="more" type="button" hidden>Show more</button>
     <details class="failed" id="failedBox" hidden><summary id="failedSummary"></summary><ul id="failed"></ul></details>
   </section>
 
   <section class="panel" id="tracker" role="tabpanel" aria-labelledby="tab-tracker" hidden>
-    <div class="pipeline" id="pipeline"></div>
+    <div class="pipeline">
+      <div class="flow" id="flow" aria-hidden="true"></div>
+      <div class="stages" id="pipeline"></div>
+    </div>
     <details class="add">
-      <summary>Add an application from another site</summary>
+      <summary><svg class="i"><use href="#i-plus"/></svg>Add an application from another site</summary>
       <form id="addForm">
         <label class="field"><span>Company</span><input name="company" required></label>
         <label class="field"><span>Role</span><input name="title" required></label>
@@ -158,53 +296,59 @@
             <option>Wellfound</option><option>Instahyre</option><option>Other</option>
           </select></label>
         <label class="field"><span>Status</span><select name="status" id="addStatus"></select></label>
-        <div class="field"><span>&nbsp;</span><button class="btn primary" type="submit">Add</button></div>
+        <div class="field"><span>&nbsp;</span><button class="btn primary" type="submit">Add application</button></div>
       </form>
     </details>
     <div class="bar">
       <span class="note">Saved only in this browser. Export to back up or move to another device.</span>
       <span class="spacer"></span>
-      <button class="btn" id="exportJson">Export JSON</button>
-      <button class="btn" id="exportCsv">Export CSV</button>
-      <label class="btn" style="cursor:pointer">Import JSON<input type="file" id="importJson" accept="application/json" hidden></label>
+      <button class="btn" id="exportJson" type="button"><svg class="i"><use href="#i-down"/></svg>JSON</button>
+      <button class="btn" id="exportCsv" type="button"><svg class="i"><use href="#i-down"/></svg>CSV</button>
+      <label class="btn"><svg class="i"><use href="#i-up"/></svg>Import<input type="file" id="importJson" accept="application/json" hidden></label>
     </div>
-    <table>
-      <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Applied on</th><th style="width:30%">Notes</th><th></th></tr></thead>
-      <tbody id="trackRows"></tbody>
-    </table>
+    <div class="list">
+      <table class="tracker-table">
+        <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Applied on</th><th style="width:30%">Notes</th><th><span hidden>Remove</span></th></tr></thead>
+        <tbody id="trackRows"></tbody>
+      </table>
+    </div>
   </section>
 </main>
+
 <dialog id="addDialog" aria-labelledby="addTitle">
   <h2 id="addTitle">Add a company</h2>
-  <p class="note">Paste its careers page. This opens a prefilled issue on GitHub; submit it there. A workflow
-    finds the job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Zoho Recruit or Workday), adds the company,
+  <p class="note">Paste its careers page. This opens a prefilled issue on GitHub; submit it there. A workflow finds
+    the job board (Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Zoho Recruit or Workday), adds the company,
     starts a run and replies on the issue. Its jobs show up here a few minutes later.</p>
   <form id="addCompanyForm" method="dialog">
     <label class="field"><span>Careers page or job board URL</span>
       <input name="url" type="url" required placeholder="https://razorpay.com/jobs/"></label>
     <label class="field"><span>Company name (optional)</span><input name="name" maxlength="80"></label>
-    <div class="actions">
+    <div class="row">
       <button class="btn" type="button" id="addCancel">Cancel</button>
       <button class="btn primary" type="submit">Continue on GitHub</button>
     </div>
   </form>
 </dialog>
+
 <script>
 "use strict";
 // On GitHub Pages, read the data straight from the branch, so the page is current after every run.
 const onPages = location.hostname.endsWith(".github.io");
-const SRC = onPages
-  ? `https://raw.githubusercontent.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}/main/data/jobs.json`
-  : "data/jobs.json";
 const REPO = onPages ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
+const SRC = REPO ? `https://raw.githubusercontent.com/${REPO}/main/data/jobs.json` : "data/jobs.json";
 const STORE = "job-watch:tracker:v1", PREFS = "job-watch:filters:v1";
 const STATUSES = ["Saved", "Applied", "Interviewing", "Offer", "Rejected", "Withdrawn"];
 const LEVELS = ["Intern", "Entry", "Mid", "Senior", "Staff", "Lead+", "Not stated"];
+const PLACES = ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Chennai", "Gurugram", "Noida", "Delhi", "Kolkata",
+  "Ahmedabad", "Kochi", "Coimbatore", "Remote", "APAC", "Worldwide", "Other India"];
 const SITE_NAMES = { greenhouse: "Greenhouse", lever: "Lever", lever_eu: "Lever", ashby: "Ashby",
   smartrecruiters: "SmartRecruiters", recruitee: "Recruitee", workday: "Workday", zoho: "Zoho Recruit" };
 const PAGE = 200;
+const EASE = "cubic-bezier(0.16, 1, 0.3, 1)";
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
-let data = { jobs: [] }, byId = new Map(), shown = PAGE, stageFilter = "";
+let data = { jobs: [] }, byId = new Map(), shown = PAGE, stageFilter = "", lastCounts = null;
 let tracker = load(STORE, {});
 const sel = { levels: new Set(), places: new Set() };
 
@@ -216,16 +360,36 @@ function el(tag, text, props = {}) {
   if (text != null) e.textContent = text;
   return Object.assign(e, props);
 }
+function icon(name) {
+  const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  s.setAttribute("class", "i");
+  const u = document.createElementNS("http://www.w3.org/2000/svg", "use");
+  u.setAttribute("href", `#i-${name}`);
+  s.append(u);
+  return s;
+}
 const safeUrl = u => (/^https?:\/\//.test(u || "") ? u : null);
 const today = () => new Date().toISOString().slice(0, 10);
+function ago(iso) {
+  const t = Date.parse(iso);
+  if (!t) return "";
+  const m = Math.round((Date.now() - t) / 6e4);
+  if (m < 2) return "just now";
+  if (m < 60) return `${m} min ago`;
+  if (m < 48 * 60) return `${Math.round(m / 60)} h ago`;
+  if (m < 14 * 1440) return `${Math.round(m / 1440)} days ago`;
+  return new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+}
+function animate(node, frames, opts) { return calm.matches ? null : node.animate(frames, { easing: EASE, ...opts }); }
 
 // ---------- jobs ----------
 function chips(container, values, counts, set) {
   container.replaceChildren(...values.map(v => {
     const b = el("button", v, { className: "chip", type: "button" });
     b.setAttribute("aria-pressed", set.has(v));
-    b.append(el("span", counts[v] || 0, { className: "n" }));
-    b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); shown = PAGE; render(); };
+    b.classList.toggle("zero", !counts[v] && !set.has(v));
+    b.append(el("span", (counts[v] || 0).toLocaleString(), { className: "n" }));
+    b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v); shown = PAGE; render({ animate: true }); };
     return b;
   }));
 }
@@ -254,36 +418,67 @@ function filtered() {
   return { rows, lvlCounts, placeCounts };
 }
 
-function trackButton(j) {
+function trackControl(j) {
   const t = tracker[j.id];
   if (t) {
-    const s = el("select", null, { title: "Tracker status" });
+    const s = el("select", null, { className: `status s-${t.status}`, title: "Tracker status" });
+    s.setAttribute("aria-label", `Status of ${j.title}`);
     s.append(...STATUSES.map(x => el("option", x, { value: x, selected: x === t.status })));
     s.onchange = () => setStatus(j.id, s.value);
     return s;
   }
-  const b = el("button", "Track", { className: "btn", type: "button" });
-  b.onclick = () => { tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() }; save(); render(); };
+  const b = el("button", null, { className: "btn track", type: "button", title: "Add to your tracker" });
+  b.setAttribute("aria-pressed", "false");
+  b.append(icon("bookmark"), "Track");
+  b.onclick = () => {
+    const from = b.getBoundingClientRect();
+    tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() };
+    save(); render();
+    flyToTracker(from);
+  };
   return b;
 }
 const pick = j => ({ id: j.id, company: j.company, title: j.title, location: j.location, url: j.url, source: j.source });
 
-function render() {
+// The one authored moment: a tracked job travels to the Tracker tab, so you see where it went.
+function flyToTracker(from) {
+  const target = $("tab-tracker").getBoundingClientRect();
+  const bump = () => animate($("trackCount"), [{ transform: "scale(1)" }, { transform: "scale(1.4)" }, { transform: "scale(1)" }],
+    { duration: 320 });
+  if (calm.matches) return;
+  const x0 = from.left + from.width / 2, y0 = from.top + from.height / 2;
+  const x1 = target.right - 14, y1 = target.top + target.height / 2;
+  const fly = el("div", null, { className: "flyer" });
+  fly.append(icon("bookmark"));
+  document.body.append(fly);
+  const lift = Math.min(120, Math.abs(y0 - y1) * 0.35 + 40);
+  fly.animate([
+    { transform: `translate(${x0}px, ${y0}px) scale(.6)`, opacity: 0 },
+    { transform: `translate(${x0}px, ${y0}px) scale(1)`, opacity: 1, offset: 0.12 },
+    { transform: `translate(${(x0 + x1) / 2}px, ${Math.max(16, Math.min(y0, y1) - lift)}px) scale(.9)`, offset: 0.55 },
+    { transform: `translate(${x1}px, ${y1}px) scale(.45)`, opacity: .9 },
+  ], { duration: 640, easing: "cubic-bezier(0.45, 0, 0.2, 1)" }).finished.then(() => { fly.remove(); bump(); });
+}
+
+function emptyRow(colSpan, title, text) {
+  const tr = el("tr"), td = el("td", null, { className: "empty", colSpan });
+  td.append(el("b", title), el("span", text));
+  tr.append(td);
+  return tr;
+}
+
+function render({ animate: enter = false } = {}) {
   const { rows, lvlCounts, placeCounts } = filtered();
   chips($("levels"), LEVELS, lvlCounts, sel.levels);
-  const placeOrder = ["Bengaluru", "Hyderabad", "Pune", "Mumbai", "Chennai", "Gurugram", "Noida", "Delhi", "Kolkata",
-    "Ahmedabad", "Kochi", "Coimbatore", "Remote", "APAC", "Worldwide", "Other India"];
-  chips($("places"), placeOrder.filter(p => placeCounts[p] || sel.places.has(p)), placeCounts, sel.places);
-  $("count").textContent = `${rows.length.toLocaleString()} jobs`;
+  chips($("places"), PLACES.filter(p => placeCounts[p] || sel.places.has(p)), placeCounts, sel.places);
+  $("count").textContent = `${rows.length.toLocaleString()} ${rows.length === 1 ? "job" : "jobs"}`;
   const body = $("rows");
   if (!rows.length) {
-    const tr = el("tr");
-    tr.append(el("td", "Nothing matches these filters.", { className: "empty", colSpan: 6 }));
-    body.replaceChildren(tr);
+    body.replaceChildren(emptyRow(6, "Nothing matches these filters.", "Clear a chip or two, or switch Show to every role in your locations."));
   } else {
     body.replaceChildren(...rows.slice(0, shown).map(j => {
       const tr = el("tr");
-      const role = el("td");
+      const role = el("td", null, { className: "role" });
       const url = safeUrl(j.url);
       role.append(url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" }) : el("span", j.title));
       const tags = el("span", null, { className: "tags" });
@@ -291,18 +486,22 @@ function render() {
       if (j.level !== "Not stated") tags.append(el("span", j.level, { className: "tag" }));
       if (j.experience) tags.append(el("span", j.experience, { className: "tag" }));
       if (j.remote) tags.append(el("span", "remote", { className: "tag" }));
-      if (!j.match) tags.append(el("span", "outside filters", { className: "tag" }));
-      role.append(tags);
-      const act = el("td", null, { className: "track" });
-      act.append(trackButton(j));
+      if (!j.match) tags.append(el("span", "outside filters", { className: "tag out" }));
+      role.append(tags, el("div", `${j.location || "No location"} · ${ago(j.first_seen)}`, { className: "sub" }));
+      const act = el("td", null, { className: "act" });
+      act.append(trackControl(j));
       tr.append(el("td", j.company, { className: "co" }), role, el("td", j.location || "—", { className: "loc" }),
         el("td", SITE_NAMES[j.source] || j.source, { className: "src" }),
-        el("td", (j.first_seen || "").slice(0, 10), { className: "when" }), act);
+        el("td", ago(j.first_seen), { className: "when", title: j.first_seen }), act);
       return tr;
     }));
+    // A filter change brings the list in as a list: a short, capped stagger on the first rows only.
+    if (enter) [...body.children].slice(0, 14).forEach((tr, i) =>
+      animate(tr, [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }],
+        { duration: 240, delay: i * 14, fill: "backwards" }));
   }
   $("more").hidden = rows.length <= shown;
-  $("more").textContent = `Show more (${(rows.length - shown).toLocaleString()} left)`;
+  $("more").textContent = `Show ${Math.min(PAGE, rows.length - shown).toLocaleString()} more of ${(rows.length - shown).toLocaleString()}`;
   localStorage.setItem(PREFS, JSON.stringify({ q: $("q").value, scope: $("scope").value, source: $("source").value,
     company: $("company").value, age: $("age").value, sort: $("sort").value, newOnly: $("newOnly").checked,
     hideTracked: $("hideTracked").checked, levels: [...sel.levels], places: [...sel.places] }));
@@ -320,46 +519,65 @@ function setStatus(id, status) {
 
 function renderTracker() {
   const items = Object.entries(tracker);
-  $("trackCount").textContent = items.length ? `(${items.length})` : "";
+  $("trackCount").textContent = items.length || "";
   const counts = Object.fromEntries(STATUSES.map(s => [s, 0]));
   items.forEach(([, t]) => counts[t.status]++);
+
+  const flow = $("flow");
+  if (!flow.children.length) flow.append(...STATUSES.map(s => el("i", null, { className: `s-${s}`, title: s })));
+  flow.classList.toggle("has", items.length > 0);
+  [...flow.children].forEach((seg, i) => { seg.style.flexGrow = counts[STATUSES[i]]; });
+
   $("pipeline").replaceChildren(...STATUSES.map(s => {
-    const b = el("button", null, { className: "stage", type: "button" });
+    const b = el("button", null, { className: `stage s-${s}`, type: "button" });
     b.setAttribute("aria-pressed", stageFilter === s);
-    b.append(el("b", counts[s], { className: `s-${s}` }), el("span", s));
+    const n = el("b", counts[s]);
+    b.append(n, el("span", s));
     b.onclick = () => { stageFilter = stageFilter === s ? "" : s; renderTracker(); };
+    if (lastCounts && lastCounts[s] !== counts[s])
+      animate(n, [{ transform: "translateY(-5px)", opacity: .3 }, { transform: "none", opacity: 1 }], { duration: 280 });
     return b;
   }));
+  lastCounts = counts;
+
   const rows = items.filter(([, t]) => !stageFilter || t.status === stageFilter)
     .sort(([, a], [, b]) => (b.updated || "").localeCompare(a.updated || ""));
   const body = $("trackRows");
   if (!rows.length) {
-    const tr = el("tr");
-    tr.append(el("td", items.length ? "Nothing at this stage." :
-      "Nothing tracked yet. Press Track on a job, or add one from another site above.", { className: "empty", colSpan: 6 }));
-    body.replaceChildren(tr);
+    body.replaceChildren(items.length
+      ? emptyRow(6, `Nothing at ${stageFilter}.`, "Pick another stage above, or press it again to see everything.")
+      : emptyRow(6, "Nothing tracked yet.", "Press Track on a job, or add one from another site above."));
     return;
   }
   body.replaceChildren(...rows.map(([id, t]) => {
     const j = t.job, tr = el("tr");
-    const role = el("td");
+    const role = el("td", null, { className: "role" });
     const url = safeUrl(j.url);
     role.append(url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" }) : el("span", j.title));
     const tags = el("span", null, { className: "tags" });
     tags.append(el("span", SITE_NAMES[j.source] || j.source || "Other", { className: "tag" }));
     if (data.generated_at && j.source in SITE_NAMES && !byId.has(id)) tags.append(el("span", "no longer listed", { className: "tag closed" }));
     role.append(tags, el("div", j.location || "", { className: "note" }));
-    const status = el("select");
+    const status = el("select", null, { className: `status s-${t.status}` });
+    status.setAttribute("aria-label", `Status of ${j.title}`);
     status.append(...STATUSES.map(x => el("option", x, { value: x, selected: x === t.status })));
-    status.className = `s-${t.status}`;
     status.onchange = () => setStatus(id, status.value);
     const date = el("input", null, { type: "date", value: t.applied_on || "" });
+    date.setAttribute("aria-label", "Applied on");
     date.onchange = () => { t.applied_on = date.value; t.updated = today(); save(); };
     const notes = el("textarea", t.notes || "", { placeholder: "Recruiter, referral, round notes…" });
+    notes.setAttribute("aria-label", "Notes");
     notes.onchange = () => { t.notes = notes.value; t.updated = today(); save(); };
-    const rm = el("button", "Remove", { className: "link", type: "button" });
-    rm.onclick = () => { if (confirm(`Stop tracking ${j.title} at ${j.company}?`)) { delete tracker[id]; save(); render(); } };
-    const cells = [el("td", j.company, { className: "co" }), role, el("td"), el("td"), el("td"), el("td")];
+    const rm = el("button", null, { className: "btn ghost", type: "button", title: "Stop tracking" });
+    rm.append(icon("x"));
+    rm.setAttribute("aria-label", `Stop tracking ${j.title}`);
+    rm.onclick = () => {
+      if (!confirm(`Stop tracking ${j.title} at ${j.company}?`)) return;
+      const out = animate(tr, [{ opacity: 1 }, { opacity: 0, transform: "translateX(12px)" }], { duration: 180, easing: "ease-in" });
+      const done = () => { delete tracker[id]; save(); render(); };
+      out ? out.finished.then(done) : done();
+    };
+    const cells = [el("td", j.company, { className: "co" }), role, el("td"), el("td"), el("td"), el("td", null, { className: "act" })];
     cells[2].append(status); cells[3].append(date); cells[4].append(notes); cells[5].append(rm);
     tr.append(...cells);
     return tr;
@@ -397,13 +615,20 @@ $("addForm").onsubmit = e => {
   tracker[id] = { job: { id, company: f.company, title: f.title, location: f.location, url: f.url, source: f.source },
     status: f.status, applied_on: f.status === "Saved" ? "" : today(), notes: "", updated: today() };
   save(); e.target.reset(); render();
+  const first = $("trackRows").firstElementChild;
+  if (first) animate(first, [{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 300 });
 };
 
 // ---------- add a company: a prefilled issue that .github/workflows/add-company.yml acts on ----------
+function closeDialog(d) {
+  if (calm.matches) return d.close();
+  d.classList.add("closing");
+  d.addEventListener("animationend", () => { d.classList.remove("closing"); d.close(); }, { once: true });
+}
 if (REPO) {
   $("addCompany").hidden = false;
   $("addCompany").onclick = () => $("addDialog").showModal();
-  $("addCancel").onclick = () => $("addDialog").close();
+  $("addCancel").onclick = () => closeDialog($("addDialog"));
   $("addCompanyForm").onsubmit = e => {
     const f = new FormData(e.target);
     const params = new URLSearchParams({ template: "add-company.yml", title: `Add company: ${f.get("name") || f.get("url")}`,
@@ -413,31 +638,70 @@ if (REPO) {
   };
 }
 
-// ---------- tabs, controls, load ----------
-for (const [tab, panel] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
-  $(tab).onclick = () => {
-    for (const [t, p] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
-      $(t).setAttribute("aria-selected", t === tab); $(p).hidden = p !== panel;
-    }
-    location.hash = panel === "tracker" ? "tracker" : "";
-  };
+// ---------- tabs ----------
+function moveIndicator(tab, instant) {
+  const ind = $("tabInd");
+  if (instant) ind.style.transition = "none";
+  ind.style.width = `${tab.offsetWidth}px`;
+  ind.style.transform = `translateX(${tab.offsetLeft}px)`;
+  if (instant) { ind.offsetWidth; ind.style.transition = ""; }
 }
-if (location.hash === "#tracker") $("tab-tracker").click();
-for (const id of ["q", "scope", "source", "company", "age", "sort", "newOnly", "hideTracked"])
-  $(id).addEventListener(id === "q" ? "input" : "change", () => { shown = PAGE; render(); });
-$("more").onclick = () => { shown += PAGE; render(); };
+function showTab(tabId, instant) {
+  for (const [t, p] of [["tab-jobs", "jobs"], ["tab-tracker", "tracker"]]) {
+    const on = t === tabId;
+    $(t).setAttribute("aria-selected", on);
+    $(p).hidden = !on;
+    if (on && !instant) animate($(p), [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 260 });
+  }
+  moveIndicator($(tabId), instant);
+  history.replaceState(null, "", tabId === "tab-tracker" ? "#tracker" : location.pathname + location.search);
+}
+$("tab-jobs").onclick = () => showTab("tab-jobs");
+$("tab-tracker").onclick = () => showTab("tab-tracker");
+addEventListener("resize", () => moveIndicator(document.querySelector('[role=tab][aria-selected=true]'), true));
+showTab(location.hash === "#tracker" ? "tab-tracker" : "tab-jobs", true);
+
+// ---------- controls, load ----------
+let typing;
+$("q").addEventListener("input", () => { clearTimeout(typing); typing = setTimeout(() => { shown = PAGE; render({ animate: true }); }, 120); });
+for (const id of ["scope", "source", "company", "age", "sort", "newOnly", "hideTracked"])
+  $(id).addEventListener("change", () => { shown = PAGE; render({ animate: true }); });
+$("more").onclick = () => {
+  const before = $("rows").children.length;
+  shown += PAGE; render();
+  [...$("rows").children].slice(before, before + 14).forEach((tr, i) =>
+    animate(tr, [{ opacity: 0 }, { opacity: 1 }], { duration: 220, delay: i * 14, fill: "backwards" }));
+};
 $("reset").onclick = () => {
   for (const id of ["q", "source", "company", "age"]) $(id).value = "";
   $("scope").value = "match"; $("sort").value = "seen"; $("newOnly").checked = $("hideTracked").checked = false;
-  sel.levels.clear(); sel.places.clear(); shown = PAGE; render();
+  sel.levels.clear(); sel.places.clear(); shown = PAGE; render({ animate: true });
 };
 
-fetch(SRC, { cache: "no-store" }).then(r => r.json()).then(d => {
+// Skeleton rows while the data loads.
+$("rows").replaceChildren(...Array.from({ length: 7 }, () => {
+  const tr = el("tr", null, { className: "skel" });
+  for (const w of [70, 240, 120, 70, 60, 60]) { const td = el("td"); td.append(el("span", null, { style: `width:${w}px;max-width:100%` })); tr.append(td); }
+  return tr;
+}));
+renderTracker();
+
+fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then(d => {
   data = d;
   byId = new Map(d.jobs.map(j => [j.id, j]));
-  const s = d.stats;
-  $("meta").textContent = `${s.boards} companies · ${s.jobs_seen.toLocaleString()} open jobs · ` +
-    `${s.matches} matches · updated ${new Date(d.generated_at).toLocaleString()}`;
+  const s = d.stats, matchCompanies = new Set(d.jobs.filter(j => j.match).map(j => j.company)).size;
+  const fresh = $("fresh"), hours = (Date.now() - Date.parse(d.generated_at)) / 36e5;
+  fresh.classList.toggle("stale", hours > 3);
+  fresh.lastElementChild.textContent = `Updated ${ago(d.generated_at)}`;
+  fresh.title = new Date(d.generated_at).toLocaleString();
+  const sum = $("summary");
+  sum.replaceChildren(el("b", s.matches.toLocaleString()), ` jobs match your filters, at ${matchCompanies} companies. `,
+    `Watching ${s.jobs_seen.toLocaleString()} open jobs at ${s.boards} companies. `);
+  if (s.new_matches) {
+    const b = el("button", `${s.new_matches} new`, { type: "button", title: "Show only jobs that are new in the last run" });
+    b.onclick = () => { $("newOnly").checked = true; $("scope").value = "match"; showTab("tab-jobs"); shown = PAGE; render({ animate: true }); };
+    sum.append(b, " since the last run.");
+  }
   const sources = [...new Set(d.jobs.map(j => j.source))].sort();
   $("source").append(...sources.map(x => el("option", SITE_NAMES[x] || x, { value: x })));
   const companies = [...new Set(d.jobs.map(j => j.company))].sort((a, b) => a.localeCompare(b));
@@ -452,8 +716,11 @@ fetch(SRC, { cache: "no-store" }).then(r => r.json()).then(d => {
     $("failedSummary").textContent = `${failed.length} board(s) could not be read on the last run`;
     $("failed").replaceChildren(...failed.map(([k, e]) => el("li", `${k}: ${e}`)));
   }
-  render();
-}).catch(e => { $("meta").textContent = `Could not load ${SRC}: ${e}`; renderTracker(); });
+  render({ animate: true });
+}).catch(e => {
+  $("fresh").lastElementChild.textContent = "Could not load jobs";
+  $("rows").replaceChildren(emptyRow(6, "The job list did not load.", `${e.message}. Reload the page to try again.`));
+});
 </script>
 </body>
 </html>
