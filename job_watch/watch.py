@@ -128,6 +128,9 @@ def run(root, fetcher=_fetch_one, env=os.environ):
     keys = [f"{c['ats']}:{c['token']}" for c in companies]
     with ThreadPoolExecutor(max_workers=8) as pool:
         fetched = list(pool.map(fetcher, companies))
+    # A known board that suddenly returns no jobs is treated as failed, so its backlog does not re-alert later.
+    fetched = [(None, "empty response") if jobs == [] and state.get(k) else (jobs, err)
+               for k, (jobs, err) in zip(keys, fetched)]
     results = {k: jobs for k, (jobs, _) in zip(keys, fetched)}
     failed = {k: err for k, (jobs, err) in zip(keys, fetched) if jobs is None}
 

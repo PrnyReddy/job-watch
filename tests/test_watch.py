@@ -85,7 +85,7 @@ def test_staff_is_kept(filters):
 
 @pytest.mark.parametrize("loc,ok", [
     ("Bangalore, India", True), ("Gurugram", True), ("Remote - India", True), ("Remote, APAC", True),
-    ("Home based - Worldwide", True), ("Indianapolis, IN", False), ("Indiana", False),
+    ("Home based - Worldwide", True), ("Remote - Anywhere", True), ("Remote - Anywhere in the US", False), ("Indianapolis, IN", False), ("Indiana", False),
     ("Remote - US", False), ("Remote, AMER", False), ("Remote", False), ("", False),
 ])
 def test_locations(filters, loc, ok):
@@ -174,3 +174,16 @@ def test_failed_board_keeps_its_matches_and_does_not_realert(repo):
     assert len(json.loads((repo / "data/latest.json").read_text())["matches"]) == 1
     stats = run(repo, ok, env={})
     assert stats["new_matches"] == 0
+
+
+def test_board_that_returns_empty_keeps_state_and_does_not_realert(repo):
+    run(repo, fixture_fetcher(), env={})
+    ok = fixture_fetcher()
+
+    def empty(c):
+        return ([], None) if c["ats"] == "ashby" else ok(c)
+
+    stats = run(repo, empty, env={})
+    assert stats["boards_failed"] == 1
+    assert json.loads((repo / "state/seen.json").read_text())["ashby:sarvam"]
+    assert run(repo, ok, env={})["new_matches"] == 0
