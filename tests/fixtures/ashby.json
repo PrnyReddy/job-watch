@@ -1,0 +1,61 @@
+{
+ "jobs": [
+  {
+   "id": "a0b46de3-5617-41cc-8623-2be9b6fd6b49",
+   "title": "Head of Ecosystem",
+   "location": "Remote, AMER",
+   "secondaryLocations": [],
+   "address": {
+    "postalAddress": {}
+   },
+   "isRemote": true,
+   "isListed": true,
+   "workplaceType": "Remote",
+   "publishedAt": "2026-11-10T16:33:17.148+00:00",
+   "jobUrl": "https://jobs.ashbyhq.com/supabase/a0b46de3-5617-41cc-8623-2be9b6fd6b49"
+  },
+  {
+   "id": "a6fc3980-3f96-4df9-a1b4-d7ed0e1ff7c4",
+   "title": "Senior Accountant ",
+   "location": "Remote, AMER",
+   "secondaryLocations": [],
+   "address": {
+    "postalAddress": {}
+   },
+   "isRemote": true,
+   "isListed": true,
+   "workplaceType": "Remote",
+   "publishedAt": "2026-11-12T02:00:51.509+00:00",
+   "jobUrl": "https://jobs.ashbyhq.com/supabase/a6fc3980-3f96-4df9-a1b4-d7ed0e1ff7c4"
+  },
+  {
+   "id": "fcb15601-6440-41f7-aa79-b9992057a4b2",
+   "title": "Platform Engineer, AI Infrastructure",
+   "location": "Bengaluru",
+   "secondaryLocations": [
+    {
+     "location": "Chennai",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Tamil Nadu",
+       "addressCountry": "India",
+       "addressLocality": "Chennai"
+      }
+     }
+    }
+   ],
+   "address": {
+    "postalAddress": {
+     "addressRegion": "Karnataka",
+     "addressCountry": "India",
+     "addressLocality": "Bengaluru"
+    }
+   },
+   "isRemote": false,
+   "isListed": true,
+   "workplaceType": "OnSite",
+   "publishedAt": "2026-06-29T08:51:22.501+00:00",
+   "jobUrl": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2"
+  }
+ ]
+}
