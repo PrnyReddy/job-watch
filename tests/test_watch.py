@@ -354,3 +354,44 @@ def test_jobs_json_lists_every_job_in_locations_with_match_flag(repo):
     assert jobs["ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2"]["match"] is True
     assert "lever:levelai:5f299aa0-d358-43ae-a2a4-58b9ac1d426d" not in jobs  # Bay Area: outside locations
     assert len(text.splitlines()) == len(jobs) + 2  # one job per line
+
+
+# adding a company from the portal's issue form
+
+from job_watch.add import add_company, parse_form  # noqa: E402
+
+FORM = """### Careers page or job board URL
+
+https://razorpay.com/jobs/
+
+### Company name (optional)
+
+_No response_
+"""
+
+
+def test_parse_issue_form():
+    assert parse_form(FORM) == {"Careers page or job board URL": "https://razorpay.com/jobs/", "Company name (optional)": ""}
+
+
+def test_add_company_appends_resolved_board(repo):
+    resolver = lambda c: {**c, "ats": "greenhouse", "token": "razorpaysoftwareprivatelimited", "name": c["name"]}  # noqa: E731
+    added, msg = add_company(repo, "https://razorpay.com/jobs/", "Razorpay: India", resolver)
+    assert added and "Razorpay" in msg
+    companies = yaml.safe_load((repo / "companies.yaml").read_text())["companies"]
+    assert companies[-1] == {"name": "Razorpay: India", "ats": "greenhouse", "token": "razorpaysoftwareprivatelimited"}
+    added, msg = add_company(repo, "https://razorpay.com/careers", "", resolver)
+    assert not added and "Already watching" in msg
+
+
+def test_add_company_rejects_bad_input_and_unknown_boards(repo):
+    before = (repo / "companies.yaml").read_text()
+    assert not add_company(repo, "javascript:alert(1)")[0]
+    assert not add_company(repo, "https://x.com/a b")[0]
+
+    def nothing(c):
+        raise ValueError("no supported job board")
+
+    added, msg = add_company(repo, "https://www.flipkartcareers.com/", "", nothing)
+    assert not added and "Could not find" in msg
+    assert (repo / "companies.yaml").read_text() == before
