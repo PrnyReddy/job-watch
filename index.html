@@ -64,6 +64,8 @@
   .status i { flex: none; width: 7px; height: 7px; margin-top: 5px; border-radius: 50%; background: var(--green);
     box-shadow: 0 0 0 3px rgb(76 183 130 / .15); }
   .status.stale i { background: var(--orange); box-shadow: 0 0 0 3px rgb(240 136 74 / .15); }
+  .status.loading i { background: var(--grey); box-shadow: none; }
+  .status.error i { background: var(--red); box-shadow: 0 0 0 3px rgb(235 87 87 / .15); }
   .status b { display: block; color: var(--text-2); font-weight: 550; }
   .status button { border: 0; background: none; padding: 0; color: var(--red); cursor: pointer; font-size: 12px; }
   .status button:hover { text-decoration: underline; }
@@ -109,7 +111,8 @@
   .pill .v { color: var(--accent-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pill svg { width: 13px; height: 13px; }
   .pill .n { color: var(--text-3); }
-  select.pill { appearance: none; padding-right: 12px; field-sizing: content; max-width: 200px; }
+  select.pill { appearance: none; padding-right: 26px; field-sizing: content; max-width: 220px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a7c86' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 9px center / 13px; }
   select.pill:focus { box-shadow: none; }
   .pop { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; min-width: 220px; max-height: 340px; overflow: auto;
     background: var(--raised); border-radius: 10px; box-shadow: var(--shadow); padding: 5px; transform-origin: top left; }
@@ -138,7 +141,7 @@
     transition: background .12s; }
   .row:hover { background: var(--hover); }
   .ava { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-size: 11px; font-weight: 650;
-    color: #fff; background: hsl(var(--h) 42% 40%); }
+    color: #fff; background: hsl(var(--h) 42% 34%); }
   .co { font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .title { min-width: 0; display: flex; align-items: center; gap: 8px; }
   .title a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text); }
@@ -176,6 +179,7 @@
   .trow.gone .co, .trow.gone .title a { color: var(--text-3); }
   .statussel { position: relative; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 6px; cursor: pointer; }
   .statussel:hover { background: var(--raised); }
+  .statussel:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
   .statussel select { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
   .trow input[type=date] { font-size: 12.5px; padding: 3px 6px; color: var(--text-2); }
   .trow input.note { border-color: transparent; background: none; font-size: 12.5px; color: var(--text-2); width: 100%; }
@@ -213,7 +217,7 @@
     .row .site { display: none; }
   }
   @media (max-width: 860px) {
-    .app { grid-template-columns: minmax(0, 1fr); }
+    .app { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
     .side { min-width: 0; }
     .side { position: sticky; top: 0; z-index: 10; height: auto; gap: 8px; padding: 10px 12px 8px; border-right: 0;
       border-bottom: 1px solid var(--line); }
@@ -223,7 +227,10 @@
     .nav button { width: auto; flex: none; white-space: nowrap; border: 1px solid var(--line-2); border-radius: 999px; padding: 4px 11px; }
     .nav button[aria-current=true] { border-color: transparent; background: var(--accent-bg); }
     .nav button .n { margin-left: 4px; }
-    .mob-add { margin-left: auto; }
+    .mob-track { margin-left: auto; }
+    .mob-track .n { color: var(--text-3); font-weight: 500; }
+    .mob-track[aria-current=true] { border-color: transparent; background: var(--accent-bg); }
+    .nav #nav-tracker { display: none; }
     .head { position: static; backdrop-filter: none; }
     .head-row { padding: 12px 14px; flex-wrap: wrap; }
     .search { width: 100%; order: 3; }
@@ -246,7 +253,7 @@
     details.failed { margin: 26px 14px 0; }
     details.failed ul { columns: 1; }
   }
-  @media (min-width: 861px) { .side-top .mob-add, .trow .tsub { display: none !important; } }
+  @media (min-width: 861px) { .side-top .mob-add, .side-top .mob-track, .trow .tsub { display: none !important; } }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition-duration: .01ms !important; }
     dialog[open], dialog.closing { animation-name: fade; }
@@ -274,6 +281,7 @@
   <aside class="side">
     <div class="side-top">
       <div class="brand"><span class="logo"><svg class="i"><use href="#i-eye"/></svg></span>job-watch</div>
+      <button class="btn mob-track" id="mobTracker" type="button" title="Tracker"><svg class="i"><use href="#i-layers"/></svg>Tracker<span class="n" id="n-tracker-m"></span></button>
       <button class="btn icon mob-add" type="button" data-add hidden title="Add company" aria-label="Add company"><svg class="i"><use href="#i-plus"/></svg></button>
     </div>
     <nav class="nav" aria-label="Views">
@@ -285,7 +293,7 @@
       <div id="stageNav"></div>
     </nav>
     <button class="btn add" type="button" data-add hidden><svg class="i"><use href="#i-plus"/></svg>Add company</button>
-    <div class="status" id="status"><i></i><div><b id="statusMain">Loading…</b><span id="statusSub"></span></div></div>
+    <div class="status loading" id="status"><i></i><div><b id="statusMain">Loading…</b><span id="statusSub"></span></div></div>
   </aside>
 
   <main class="main">
@@ -325,13 +333,14 @@
           <span class="spacer"></span>
           <button class="btn quiet" id="exportJson" type="button" title="Download as JSON"><svg class="i"><use href="#i-down"/></svg>JSON</button>
           <button class="btn quiet" id="exportCsv" type="button" title="Download as CSV"><svg class="i"><use href="#i-down"/></svg>CSV</button>
-          <label class="btn quiet" title="Import a JSON export"><svg class="i"><use href="#i-up"/></svg>Import<input type="file" id="importJson" accept="application/json" hidden></label>
+          <button class="btn quiet" id="importBtn" type="button" title="Import a JSON export"><svg class="i"><use href="#i-up"/></svg>Import</button>
+          <input type="file" id="importJson" accept="application/json" hidden>
           <button class="btn primary" id="newApp" type="button"><svg class="i"><use href="#i-plus"/></svg>Add application</button>
         </div>
         <div class="stagebar" id="stageBar"></div>
       </div>
       <div id="trackList"></div>
-      <p class="footnote">Saved only in this browser. Export to back up or move to another device.</p>
+      <p class="footnote"><span id="importMsg" role="status"></span> Saved only in this browser. Export to back up or move to another device.</p>
     </section>
   </main>
 </div>
@@ -433,7 +442,8 @@ const safeUrl = u => (/^https?:\/\//.test(u || "") ? u : null);
 const today = () => new Date().toISOString().slice(0, 10);
 const site = s => SITE_NAMES[s] || s || "Other";
 const clock = iso => new Date(iso).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", hour12: false });
-const hue = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
+// Hash a name to a hue, skipping the yellow-olive band (40-80°): the palette has no yellow.
+const hue = s => { const h = [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 320, 7); return h < 40 ? h : h + 40; };
 function ago(iso, short) {
   const t = Date.parse(iso);
   if (!t) return "";
@@ -484,11 +494,15 @@ function renderMenus(counts) {
     pop.replaceChildren(...vals.map(v => {
       const b = el("button", null, { type: "button", className: counts[key][v] || set.has(v) ? "" : "zero" });
       b.setAttribute("role", "menuitemcheckbox");
+      b.dataset.v = v;
       b.setAttribute("aria-checked", set.has(v));
       const box = el("span", null, { className: "box" });
       box.append(icon("check"));
       b.append(box, el("span", name(v)), el("span", (counts[key][v] || 0).toLocaleString(), { className: "n" }));
-      b.onclick = e => { e.stopPropagation(); set.has(v) ? set.delete(v) : set.add(v); shown = PAGE; render({ enter: true }); };
+      b.onclick = e => {
+        e.stopPropagation(); set.has(v) ? set.delete(v) : set.add(v); shown = PAGE; render({ enter: true });
+        m.querySelector(`.pop [data-v="${CSS.escape(v)}"]`)?.focus({ preventScroll: true });
+      };
       return b;
     }));
   });
@@ -504,11 +518,13 @@ function toggleMenu(m) {
   animate(pop, [{ opacity: 0, transform: "scale(.97) translateY(-4px)" }, { opacity: 1, transform: "none" }], { duration: 160 });
   pop.querySelector("button")?.focus({ preventScroll: true });
 }
-function closeMenu() {
+function closeMenu(refocus) {
   if (!openMenu) return;
+  const pill = openMenu.querySelector(".pill");
   openMenu.querySelector(".pop").hidden = true;
-  openMenu.querySelector(".pill").setAttribute("aria-expanded", "false");
+  pill.setAttribute("aria-expanded", "false");
   openMenu = null;
+  if (refocus) pill.focus();
 }
 addEventListener("click", e => { if (openMenu && !openMenu.contains(e.target)) closeMenu(); });
 
@@ -553,6 +569,7 @@ function groupOf(j) {
 function trackButton(j) {
   const t = tracker[j.id];
   const b = el("button", null, { className: `track${t ? " on" : ""}`, type: "button" });
+  b.dataset.id = j.id;
   b.append(icon("bookmark"));
   b.title = t ? `In your tracker as ${t.status}` : "Track this job";
   b.setAttribute("aria-label", t ? `${j.title}: tracked as ${t.status}, open tracker` : `Track ${j.title}`);
@@ -561,6 +578,8 @@ function trackButton(j) {
     const from = b.getBoundingClientRect();
     tracker[j.id] = { job: pick(j), status: "Saved", applied_on: "", notes: "", updated: today() };
     save(); render();
+    // Re-rendering replaced the button; keep keyboard focus where it was.
+    document.querySelector(`#list .track[data-id="${CSS.escape(j.id)}"]`)?.focus({ preventScroll: true });
     flyToTracker(from);
   };
   return b;
@@ -569,8 +588,10 @@ const pick = j => ({ id: j.id, company: j.company, title: j.title, location: j.l
 
 // A tracked job travels to the Tracker in the sidebar, so you see where it went.
 function flyToTracker(from) {
-  const target = $("nav-tracker").getBoundingClientRect();
-  const bump = () => animate($("n-tracker"), [{ transform: "scale(1)" }, { transform: "scale(1.5)", color: "var(--accent)" }, { transform: "scale(1)" }],
+  // Aim at whichever Tracker control is on screen: the sidebar item, or the phone top-bar button.
+  const phone = $("mobTracker").offsetParent !== null;
+  const target = (phone ? $("mobTracker") : $("nav-tracker")).getBoundingClientRect();
+  const bump = () => animate($(phone ? "n-tracker-m" : "n-tracker"), [{ transform: "scale(1)" }, { transform: "scale(1.5)", color: "var(--accent)" }, { transform: "scale(1)" }],
     { duration: 380 });
   if (calm.matches) return;
   const x0 = from.left + from.width / 2, y0 = from.top + from.height / 2;
@@ -678,7 +699,7 @@ function renderTracker({ move = false } = {}) {
   const items = Object.entries(tracker);
   const counts = Object.fromEntries(STATUSES.map(s => [s, 0]));
   items.forEach(([, t]) => counts[t.status]++);
-  $("n-tracker").textContent = items.length || "";
+  $("n-tracker").textContent = $("n-tracker-m").textContent = items.length || "";
   $("trackTotal").textContent = items.length || "";
 
   const stageBtn = (s, cls) => {
@@ -729,7 +750,10 @@ function trackRow(id, t) {
   const select = el("select");
   select.setAttribute("aria-label", `Status of ${j.title}`);
   select.append(...STATUSES.map(x => el("option", x, { value: x, selected: x === t.status })));
-  select.onchange = () => setStatus(id, select.value);
+  select.onchange = () => {
+    setStatus(id, select.value);
+    document.querySelector(`.trow[data-id="${CSS.escape(id)}"] select`)?.focus({ preventScroll: true });
+  };
   ss.append(stageIcon(t.status), select);
   const title = el("div", null, { className: "title" });
   title.append(link(j), el("span", site(j.source), { className: "tag" }));
@@ -770,6 +794,7 @@ $("exportCsv").onclick = () => {
     t.status, t.applied_on, t.updated, t.notes, t.job.url].map(q).join(","));
   download(`job-tracker-${today()}.csv`, lines.join("\n"), "text/csv");
 };
+$("importBtn").onclick = () => $("importJson").click();
 $("importJson").onchange = async e => {
   try {
     const incoming = JSON.parse(await e.target.files[0].text());
@@ -777,8 +802,8 @@ $("importJson").onchange = async e => {
     for (const [id, t] of Object.entries(incoming)) {
       if (t && t.job && typeof t.job.title === "string" && STATUSES.includes(t.status)) { tracker[id] = t; n++; }
     }
-    save(); render(); alert(`Imported ${n} application(s).`);
-  } catch (err) { alert(`That file could not be read: ${err.message}`); }
+    save(); render(); $("importMsg").textContent = `Imported ${n} application${n === 1 ? "" : "s"}.`;
+  } catch (err) { $("importMsg").textContent = `That file could not be read: ${err.message}.`; }
   e.target.value = "";
 };
 
@@ -821,14 +846,17 @@ function showView(v, instant) {
   $("trackerView").hidden = !toTracker;
   document.querySelectorAll(".nav [data-view]").forEach(b =>
     b.setAttribute("aria-current", b.dataset.view === v && !(toTracker && stageFilter)));
+  $("mobTracker").setAttribute("aria-current", toTracker);
   const panel = toTracker ? $("trackerView") : $("jobsView");
-  if (!instant) animate(panel, [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 240 });
+  if (!instant) panel.animate(calm.matches ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }],
+    { duration: 240, easing: EASE });
   history.replaceState(null, "", toTracker ? "#tracker" : v === "match" ? location.pathname + location.search : `#${v}`);
   if (toTracker) renderTracker(); else { shown = PAGE; render({ enter: !instant && wasJobs }); }
   if (!instant) scrollTo({ top: 0 });
 }
 document.querySelectorAll(".nav [data-view]").forEach(b =>
   b.onclick = () => { if (b.dataset.view === "tracker") stageFilter = ""; showView(b.dataset.view); });
+$("mobTracker").onclick = () => { stageFilter = ""; showView("tracker"); };
 
 // ---------- controls, load ----------
 let typing;
@@ -836,7 +864,7 @@ $("q").addEventListener("input", () => { clearTimeout(typing); typing = setTimeo
 for (const id of ["company", "age", "sort", "hideTracked"])
   $(id).addEventListener("change", () => { shown = PAGE; render({ enter: true }); });
 addEventListener("keydown", e => {
-  if (e.key === "Escape") closeMenu();
+  if (e.key === "Escape") closeMenu(true);
   if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
     e.preventDefault();
     if ($("jobsView").hidden) showView(view);
@@ -877,7 +905,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   $("n-match").textContent = matches.length.toLocaleString();
   $("n-all").textContent = d.jobs.length.toLocaleString();
   const hours = (Date.now() - Date.parse(d.generated_at)) / 36e5;
-  $("status").classList.toggle("stale", hours > 3);
+  $("status").className = `status${hours > 3 ? " stale" : ""}`;
   $("status").title = new Date(d.generated_at).toLocaleString();
   $("statusMain").textContent = `Updated ${ago(d.generated_at)}`;
   const sub = $("statusSub");
@@ -897,6 +925,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   (p.levels || []).forEach(x => sel.levels.add(x)); (p.places || []).forEach(x => sel.places.add(x)); (p.sites || []).forEach(x => sel.sites.add(x));
   render({ enter: true });
 }).catch(e => {
+  $("status").className = "status error";
   $("statusMain").textContent = "Could not load jobs";
   $("list").replaceChildren(emptyState("The job list did not load.", `${e.message}. Reload the page to try again.`));
 });
