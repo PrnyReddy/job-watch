@@ -685,3 +685,17 @@ def test_run_sends_only_alert_worthy_matches(repo, monkeypatch):
     sent.clear()
     run(repo, fixture_fetcher({"anthropic": [fresh, stale]}), env={**env, "ALERT_TEST": "true"})
     assert len(sent) == 1 and sent[0][1].startswith("job-watch alerts work")
+
+
+# Workable (shape of its public careers widget API)
+
+def test_workable_normalize_and_board_link():
+    raw = {"jobs": [{"shortcode": "AB12", "title": "Backend Engineer", "url": "https://apply.workable.com/j/AB12",
+                     "published_on": "2026-12-04", "telecommuting": "False",
+                     "locations": [{"city": "Bengaluru", "region": "Karnataka", "country": "India"}],
+                     "description": "<p>𝟯+ 𝘆𝗲𝗮𝗿𝘀 of experience with Python</p>"}]}
+    j = normalize({"name": "W", "ats": "workable", "token": "w-1"}, raw)[0]
+    assert j["id"] == "workable:w-1:AB12" and j["location"] == "Bengaluru; Karnataka; India"
+    assert j["experience"] == "3+ years" and j["posted"].startswith("2026-12-04")
+    assert sources.find_board("https://apply.workable.com/weekday-1/") == ("workable", "weekday-1")
+    assert sources.find_board("https://apply.workable.com/j/AB12") is None

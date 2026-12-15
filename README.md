@@ -22,6 +22,7 @@ Naukri.
 | [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) | `api.ashbyhq.com/posting-api/job-board/{token}` |
 | [SmartRecruiters](https://developers.smartrecruiters.com/docs/posting-api) | `api.smartrecruiters.com/v1/companies/{token}/postings` |
 | [Recruitee](https://docs.recruitee.com/reference/offers) | `{token}.recruitee.com/api/offers/` |
+| [Workable](https://workable.readme.io/docs/careers-widget) | `apply.workable.com/api/v1/widget/accounts/{token}`, the public careers widget. Add known accounts only: Workable throttles lookups of accounts that do not exist. |
 | Zoho Recruit | the job list embedded in `{token}/jobs/Careers`, which robots.txt allows |
 | Keka | `{token}.keka.com/careers/api/embedjobs/...`, the job list its careers page loads, which robots.txt allows |
 | Workday | `{tenant}.{wdN}.myworkdayjobs.com/wday/cxs/...` |

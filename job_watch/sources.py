@@ -10,6 +10,8 @@ Only official, unauthenticated job-board endpoints are used:
   Workday     no public docs: the same JSON endpoint that the company's own myworkdayjobs.com careers
               site calls, which its robots.txt does not disallow. Fetched politely, India only.
   Keka        the public job list each company's {company}.keka.com/careers page loads.
+  Workable    https://apply.workable.com/api/v1/widget/accounts/<account> (the public careers widget).
+              Workable throttles callers that ask for many accounts that do not exist: add known accounts only.
   Himalayas   its free public search API, https://himalayas.app/api (no key), for remote jobs open to India.
               Its terms: apply links unchanged, and a visible link to the job on Himalayas.
   Telegram    a public channel's web preview, t.me/s/{channel}, which anyone can open without logging in.
@@ -36,6 +38,7 @@ URLS = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{token}?includeCompensation=false",
     "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={offset}",
     "recruitee": "https://{token}.recruitee.com/api/offers/",
+    "workable": "https://apply.workable.com/api/v1/widget/accounts/{token}?details=true",
 }
 
 
@@ -171,6 +174,15 @@ def normalize(company, raw):
             out.append({**job(p["id"], f["role"], f["location"], url, p["date"], None, f["experience"]),
                         "company": f["company"] or name, "channel": token, "text": p["text"][:1500],
                         "post": f"https://t.me/{token}/{p['id']}", "board": f["board"]})
+        return out
+    if ats == "workable":
+        out = []
+        for j in raw["jobs"]:
+            places = [_join(l.get("city"), l.get("region"), l.get("country")) for l in j.get("locations") or []]
+            loc = _join(*(places or [_join(j.get("city"), j.get("state"), j.get("country"))]),
+                        "Remote" if str(j.get("telecommuting")).lower() == "true" else "")
+            out.append(job(j["shortcode"], j.get("title"), loc, j.get("url") or j.get("shortlink"),
+                           j.get("published_on") or j.get("created_at"), None, None, j.get("description")))
         return out
     if ats == "himalayas":
         out = []
@@ -353,7 +365,8 @@ def _plain(text):
     """HTML or plain text -> one line of plain text."""
     if not text:
         return ""
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+    text = unicodedata.normalize("NFKC", html.unescape(re.sub(r"<[^>]+>", " ", text)))  # "𝟯+ 𝘆𝗲𝗮𝗿𝘀" -> "3+ years"
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def years_in(text):
@@ -460,6 +473,7 @@ BOARD_PATTERNS = [
     (r"//(?!www\.|app\.|api\.)([\w-]+)\.recruitee\.com", "recruitee"),
     (r"([\w-]+\.zohorecruit\.(?:com|in|eu|com\.au|jp))", "zoho"),
     (r"//(?!www\.|app\.|cdn\.)([\w-]+)\.keka\.com/careers", "keka"),
+    (r"apply\.workable\.com/(?!j/|api/)([\w-]+)", "workable"),
     (r"([\w-]+\.wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?(?!wday\b)([\w-]+)", "workday"),
 ]
 

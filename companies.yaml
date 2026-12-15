@@ -3,7 +3,7 @@
 #   - {url: https://careers.example.com/}               just the careers page; job-watch finds the board
 #   - {name: Example, ats: greenhouse, token: example}  or name the board yourself
 #
-# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka, workday, telegram or himalayas. token is the board name in
+# ats is greenhouse, lever, lever_eu, ashby, smartrecruiters, recruitee, zoho, keka, workday, workable, telegram or himalayas. token is the board name in
 # the job-board URL: boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>,
 # jobs.smartrecruiters.com/<token>, <token>.recruitee.com, <token>.keka.com. For Workday it is <tenant>.<wdN>/<site>, from
 # <tenant>.<wdN>.myworkdayjobs.com/<site>; only its India postings are fetched.
@@ -248,6 +248,12 @@ companies:
   - {name: "Bentley Systems", ats: workday, token: "bentleysystems.wd5/bentley"}
   - {name: "Allegion", ats: workday, token: "allegion.wd5/careers"}
   - {name: "Bank of America (India)", ats: workday, token: "ghr.wd1/lateral-ba_continuum"}
+  # Workable accounts (known names only: Workable throttles lookups of accounts that do not exist).
+  # Weekday is a hiring platform that posts Indian startups' roles without naming the client.
+  - {name: "Weekday (client roles)", ats: workable, token: weekday-1}
+  - {name: "Proximity Works", ats: workable, token: prox-works}
+  - {name: "Mercari India", ats: workable, token: mercari-india}
+  - {name: "SHIELD", ats: workable, token: shield-1}
   # Indian startups with public boards and India openings (added Dec 15)
   - {name: Unacademy, ats: smartrecruiters, token: unacademy}
   - {name: Zluri, ats: keka, token: zluri}
