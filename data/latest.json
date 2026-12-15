@@ -1,20 +1,18 @@
 {
- "generated_at": "2026-12-15T21:42:07+00:00",
+ "generated_at": "2026-12-15T21:43:14+00:00",
  "stats": {
-  "boards": 254,
-  "boards_ok": 209,
-  "boards_failed": 45,
-  "boards_seeded": 0,
-  "jobs_seen": 29228,
-  "matches": 1123,
+  "boards": 258,
+  "boards_ok": 218,
+  "boards_failed": 40,
+  "boards_seeded": 4,
+  "jobs_seen": 30727,
+  "matches": 1169,
   "new_matches": 0,
-  "jobs_in_locations": 9362
+  "jobs_in_locations": 10246
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
-  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "HTTPError: 429",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
@@ -23,23 +21,20 @@
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:philips.wd3/jobs-and-careers": "HTTPError: 429",
   "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
-  "workday:thomsonreuters.wd5/External_Career_Site": "HTTPError: 429",
-  "workday:visa.wd5/Visa": "HTTPError: 429",
-  "workday:workday.wd5/Workday": "HTTPError: 429",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "HTTPError: 429",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lplfinancial.wd1/India_Ext": "HTTPError: 429",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
@@ -58,6 +53,1055 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workable:prox-works:D11D36AC18",
+   "company": "Proximity Works",
+   "title": "Bright Script/Roku Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/D11D36AC18",
+   "posted": "2026-08-11",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:prox-works:0B72D09A1B",
+   "company": "Proximity Works",
+   "title": "Senior Backend Engineer (6-month Contract)",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/0B72D09A1B",
+   "posted": "2026-11-06",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "kafka",
+    "redis",
+    "docker",
+    "kubernetes",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:prox-works:0BB5551910",
+   "company": "Proximity Works",
+   "title": "Senior Fullstack Engineer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/0BB5551910",
+   "posted": "2026-11-06",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 11,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "react",
+    "redis",
+    "docker",
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:prox-works:2ED1002B68",
+   "company": "Proximity Works",
+   "title": "Senior Software Development Engineer (6-month contract)",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/2ED1002B68",
+   "posted": "2026-11-06",
+   "updated": null,
+   "source": "workable",
+   "experience": "4-6 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "kafka",
+    "docker",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:prox-works:409676C944",
+   "company": "Proximity Works",
+   "title": "Senior Software Development Engineer - AI Capability Building",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/409676C944",
+   "posted": "2026-12-03",
+   "updated": null,
+   "source": "workable",
+   "experience": "4-7 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "langchain",
+    "rag",
+    "openai"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:3BE8DCC97A",
+   "company": "Weekday (client roles)",
+   "title": "AEP Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/3BE8DCC97A",
+   "posted": "2026-08-26",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:3BE8DCC97A",
+   "company": "Weekday (client roles)",
+   "title": "AEP Developer",
+   "location": "Gurugram; Haryana; India",
+   "url": "https://apply.workable.com/j/3BE8DCC97A",
+   "posted": "2026-08-26",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:3BE8DCC97A",
+   "company": "Weekday (client roles)",
+   "title": "AEP Developer",
+   "location": "Pune; Maharashtra; India",
+   "url": "https://apply.workable.com/j/3BE8DCC97A",
+   "posted": "2026-08-26",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:E61347EE04",
+   "company": "Weekday (client roles)",
+   "title": "AEP/CJA Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/E61347EE04",
+   "posted": "2026-08-25",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:E61347EE04",
+   "company": "Weekday (client roles)",
+   "title": "AEP/CJA Developer",
+   "location": "Gurugram; Haryana; India",
+   "url": "https://apply.workable.com/j/E61347EE04",
+   "posted": "2026-08-25",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:E61347EE04",
+   "company": "Weekday (client roles)",
+   "title": "AEP/CJA Developer",
+   "location": "Pune; Maharashtra; India",
+   "url": "https://apply.workable.com/j/E61347EE04",
+   "posted": "2026-08-25",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:D3CE2CC887",
+   "company": "Weekday (client roles)",
+   "title": "AI Trainer (ML Engineering)",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/D3CE2CC887",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 7,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:14361B28BC",
+   "company": "Weekday (client roles)",
+   "title": "AWS Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/14361B28BC",
+   "posted": "2026-09-17",
+   "updated": null,
+   "source": "workable",
+   "experience": "2+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "node.js",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:FE908C5929",
+   "company": "Weekday (client roles)",
+   "title": "AWS Python Developer",
+   "location": "Chennai; Tamil Nadu; India",
+   "url": "https://apply.workable.com/j/FE908C5929",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:A59FB0344B",
+   "company": "Weekday (client roles)",
+   "title": "Backend Software Engineer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/A59FB0344B",
+   "posted": "2026-12-04",
+   "updated": null,
+   "source": "workable",
+   "experience": "3-5 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "fastapi",
+    "postgresql",
+    "docker",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:9AB37328DD",
+   "company": "Weekday (client roles)",
+   "title": "Competitive Data Scientist (Kaggle) - AI Training & Evaluation",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/9AB37328DD",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 4,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:CD2E7FAED4",
+   "company": "Weekday (client roles)",
+   "title": "Engineering Subject Matter Expert (AI Training)",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/CD2E7FAED4",
+   "posted": "2026-07-03",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:77BE43D96D",
+   "company": "Weekday (client roles)",
+   "title": "Founding AI Engineer",
+   "location": "Gurugram; Haryana; India",
+   "url": "https://apply.workable.com/j/77BE43D96D",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workable",
+   "experience": "2+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "fastapi",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:CFBEFD9265",
+   "company": "Weekday (client roles)",
+   "title": "Founding Engineer AI Full Stack",
+   "location": "Mumbai; Maharashtra; India",
+   "url": "https://apply.workable.com/j/CFBEFD9265",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 13,
+   "skills": [
+    "python",
+    "typescript",
+    "react",
+    "next.js",
+    "postgresql"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:CFBEFD9265",
+   "company": "Weekday (client roles)",
+   "title": "Founding Engineer AI Full Stack",
+   "location": "Jaipur; Rajasthan; India",
+   "url": "https://apply.workable.com/j/CFBEFD9265",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [],
+   "fit": 13,
+   "skills": [
+    "python",
+    "typescript",
+    "react",
+    "next.js",
+    "postgresql"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:67FC4B8CEF",
+   "company": "Weekday (client roles)",
+   "title": "Frontend SDE 2/3",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/67FC4B8CEF",
+   "posted": "2026-09-14",
+   "updated": null,
+   "source": "workable",
+   "experience": "2+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "typescript",
+    "javascript",
+    "react"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:E156A6FD6E",
+   "company": "Weekday (client roles)",
+   "title": "Frontend Software Engineer",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/E156A6FD6E",
+   "posted": "2026-07-10",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": true,
+   "places": [],
+   "fit": 3,
+   "skills": [
+    "typescript"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:C16741BC35",
+   "company": "Weekday (client roles)",
+   "title": "Full Stack Developer",
+   "location": "Mumbai; Maharashtra; India",
+   "url": "https://apply.workable.com/j/C16741BC35",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 7,
+   "skills": [
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:74C5BA375B",
+   "company": "Weekday (client roles)",
+   "title": "Full Stack Python Engineer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/74C5BA375B",
+   "posted": "2026-09-29",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 14,
+   "skills": [
+    "python",
+    "typescript",
+    "node.js",
+    "fastapi",
+    "react",
+    "next.js",
+    "rag",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:393231E88B",
+   "company": "Weekday (client roles)",
+   "title": "Fullstack Engineer - Contract - Highly Competitive Comp - Immediate Start",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/393231E88B",
+   "posted": "2026-09-03",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": true,
+   "places": [],
+   "fit": 8,
+   "skills": [
+    "typescript",
+    "react",
+    "postgresql"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:62BDC9AEB2",
+   "company": "Weekday (client roles)",
+   "title": "GPU Programming Software Engineer",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/62BDC9AEB2",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:380712825F",
+   "company": "Weekday (client roles)",
+   "title": "Hardware Engineering Expert - AI Training & Evaluation",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/380712825F",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 4,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:6BB5CCCA21",
+   "company": "Weekday (client roles)",
+   "title": "Junior Software Engineer",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/6BB5CCCA21",
+   "posted": "2026-10-19",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Entry",
+   "remote": true,
+   "places": [],
+   "fit": 3,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:8C6DBA4A87",
+   "company": "Weekday (client roles)",
+   "title": "Lean 4 Developer",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/8C6DBA4A87",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:E65A94E0D7",
+   "company": "Weekday (client roles)",
+   "title": "ML Engineer - II",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/E65A94E0D7",
+   "posted": "2026-09-19",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:3F740F78E1",
+   "company": "Weekday (client roles)",
+   "title": "Machine Learning Engineer - 2",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/3F740F78E1",
+   "posted": "2026-09-17",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:2A431B1123",
+   "company": "Weekday (client roles)",
+   "title": "Member of Technical Staff, Model Training (infra & platform)",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/2A431B1123",
+   "posted": "2026-12-04",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 2,
+   "skills": [
+    "python",
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:12EE8CB705",
+   "company": "Weekday (client roles)",
+   "title": "Platform Backend Engineers",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/12EE8CB705",
+   "posted": "2026-10-29",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:12EE8CB705",
+   "company": "Weekday (client roles)",
+   "title": "Platform Backend Engineers",
+   "location": "Chennai; Tamil Nadu; India",
+   "url": "https://apply.workable.com/j/12EE8CB705",
+   "posted": "2026-10-29",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 6,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:13681F2DA4",
+   "company": "Weekday (client roles)",
+   "title": "Platform Engineer, Full Stack (UI-heavy)",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/13681F2DA4",
+   "posted": "2026-10-12",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 9,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:13681F2DA4",
+   "company": "Weekday (client roles)",
+   "title": "Platform Engineer, Full Stack (UI-heavy)",
+   "location": "Chennai; Tamil Nadu; India",
+   "url": "https://apply.workable.com/j/13681F2DA4",
+   "posted": "2026-10-12",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 9,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:6700483CA5",
+   "company": "Weekday (client roles)",
+   "title": "Power BI Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/6700483CA5",
+   "posted": "2026-08-24",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [
+    "azure"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:6700483CA5",
+   "company": "Weekday (client roles)",
+   "title": "Power BI Developer",
+   "location": "Pune; Maharashtra; India",
+   "url": "https://apply.workable.com/j/6700483CA5",
+   "posted": "2026-08-24",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 3,
+   "skills": [
+    "azure"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:6700483CA5",
+   "company": "Weekday (client roles)",
+   "title": "Power BI Developer",
+   "location": "Gurugram; Haryana; India",
+   "url": "https://apply.workable.com/j/6700483CA5",
+   "posted": "2026-08-24",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 3,
+   "skills": [
+    "azure"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:276C3A9188",
+   "company": "Weekday (client roles)",
+   "title": "Senior Full Stack Engineer",
+   "location": "Hyderabad; Telangana; India",
+   "url": "https://apply.workable.com/j/276C3A9188",
+   "posted": "2026-09-05",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 8,
+   "skills": [
+    "react",
+    "next.js",
+    "postgresql"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:C996687CEA",
+   "company": "Weekday (client roles)",
+   "title": "Senior Software Engineer - Risk",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/C996687CEA",
+   "posted": "2026-08-13",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "python",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:D16BD825EE",
+   "company": "Weekday (client roles)",
+   "title": "Senior Web Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/D16BD825EE",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "express",
+    "react",
+    "next.js"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:F2E04604DD",
+   "company": "Weekday (client roles)",
+   "title": "Software Engineer (Open Source Contributor)",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/F2E04604DD",
+   "posted": "2026-10-19",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 2,
+   "skills": [
+    "python",
+    "typescript"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:65C5D1E7BF",
+   "company": "Weekday (client roles)",
+   "title": "Software Engineering Expert (AI Training)",
+   "location": "India; Remote",
+   "url": "https://apply.workable.com/j/65C5D1E7BF",
+   "posted": "2026-07-09",
+   "updated": null,
+   "source": "workable",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:53D3466BC0",
+   "company": "Weekday (client roles)",
+   "title": "Sr Software Engineer - Risk",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/53D3466BC0",
+   "posted": "2026-08-17",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "python",
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
+  {
+   "id": "workable:weekday-1:03CABF3DD5",
+   "company": "Weekday (client roles)",
+   "title": "Voice AI Engineer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/03CABF3DD5",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [],
+   "first_seen": "2026-12-15T21:43:14+00:00",
+   "new": false
+  },
   {
    "id": "workday:bristolmyerssquibb.wd5/BMS:R1601169",
    "company": "Bristol Myers Squibb",
