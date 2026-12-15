@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T02:05:30+00:00",
+ "generated_at": "2026-12-15T02:11:52+00:00",
  "stats": {
   "boards": 214,
   "boards_ok": 171,
   "boards_failed": 43,
   "boards_seeded": 0,
   "jobs_seen": 25507,
-  "matches": 615,
-  "new_matches": 1,
+  "matches": 494,
+  "new_matches": 0,
   "jobs_in_locations": 8604
  },
  "failed": {
@@ -57,24 +57,6 @@
  },
  "matches": [
   {
-   "id": "greenhouse:agoda:8063904",
-   "company": "Agoda",
-   "title": "Backend Lead Software Engineer (Level 5) | Gurugram based",
-   "location": "Gurugram",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/8063904",
-   "posted": "2026-07-14T01:23:02-04:00",
-   "updated": "2026-12-14T19:30:00-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-15T02:05:30+00:00",
-   "new": true
-  },
-  {
    "id": "keka:linearloop:124727",
    "company": "Linear Loop",
    "title": "AI/ML Developer - LL",
@@ -89,6 +71,8 @@
    "places": [
     "Ahmedabad"
    ],
+   "fit": 8,
+   "skills": [],
    "first_seen": "2026-12-14T23:12:23+00:00",
    "new": false
   },
@@ -107,24 +91,8 @@
    "places": [
     "Ahmedabad"
    ],
-   "first_seen": "2026-12-14T23:12:23+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:linearloop:172530",
-   "company": "Linear Loop",
-   "title": "Senior Full-Stack Developer \u2013 Architecture & AI",
-   "location": "Ahmedabad; India",
-   "url": "https://linearloop.keka.com/careers/jobdetails/172530",
-   "posted": "2026-12-02T11:50:49.143Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5 to 8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Ahmedabad"
-   ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T23:12:23+00:00",
    "new": false
   },
@@ -137,11 +105,20 @@
    "posted": "2026-11-28T00:10:53+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4+ years",
    "via": "https://himalayas.app/companies/99brightminds/jobs/full-stack-engineer-node-js-react-next-js",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 11,
+   "skills": [
+    "typescript",
+    "node.js",
+    "express",
+    "react",
+    "next.js",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -154,11 +131,18 @@
    "posted": "2026-12-05T19:27:17+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3+ years",
    "via": "https://himalayas.app/companies/aarvexa/jobs/backend-developer",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "typescript",
+    "node.js",
+    "next.js",
+    "postgresql"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -176,6 +160,12 @@
    "level": "Intern",
    "remote": true,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "langchain",
+    "rag",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -198,6 +188,8 @@
    "places": [
     "Chennai"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -218,6 +210,8 @@
    "level": "Mid",
    "remote": false,
    "places": [],
+   "fit": 8,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -238,6 +232,8 @@
    "level": "Not stated",
    "remote": false,
    "places": [],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -260,23 +256,8 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:blink-charging-inc/jobs/senior-software-engineer-ai",
-   "company": "Blink Charging Inc.",
-   "title": "Senior Software Engineer (AI)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai?utm_source=api",
-   "posted": "2026-12-11T02:27:15+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/blink-charging-inc/jobs/senior-software-engineer-ai",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -299,6 +280,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -316,6 +299,8 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -333,6 +318,18 @@
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 7,
+   "skills": [
+    "python",
+    "langgraph",
+    "autogen",
+    "rag",
+    "openai",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -353,6 +350,10 @@
    "level": "Intern",
    "remote": false,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "python"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -375,6 +376,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -387,28 +390,15 @@
    "posted": "2026-11-25T14:34:51+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4 years",
    "via": "https://himalayas.app/companies/colablosangeles/jobs/full-stack-developer-shopify-php-wordpress",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:cspring/jobs/ai-architect",
-   "company": "CSpring",
-   "title": "AI Architect",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/cspring/jobs/ai-architect?utm_source=api",
-   "posted": "2026-12-06T01:55:46+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/cspring/jobs/ai-architect",
-   "level": "Lead+",
-   "remote": true,
-   "places": [],
+   "fit": 6,
+   "skills": [
+    "javascript"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -426,6 +416,12 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "typescript",
+    "react",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -443,23 +439,12 @@
    "level": "Senior",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:ensemble-health-partners/jobs/senior-ai-engineer",
-   "company": "Ensemble Health Partners",
-   "title": "Senior AI Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer?utm_source=api",
-   "posted": "2026-12-12T01:40:02+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/ensemble-health-partners/jobs/senior-ai-engineer",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 4,
+   "skills": [
+    "react",
+    "docker",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -472,11 +457,20 @@
    "posted": "2026-12-03T23:27:57+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4+ years",
    "via": "https://himalayas.app/companies/eplus-inc/jobs/agentic-ai-developer-req-1512",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 14,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag",
+    "docker",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -494,6 +488,22 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "typescript",
+    "fastapi",
+    "react",
+    "langchain",
+    "langgraph",
+    "autogen",
+    "rag",
+    "bedrock",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -513,6 +523,8 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -525,11 +537,21 @@
    "posted": "2026-12-13T08:11:22+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "2+ years",
    "via": "https://himalayas.app/companies/evs-inc/jobs/ai-solutions-engineer",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 11,
+   "skills": [
+    "python",
+    "fastapi",
+    "rag",
+    "bedrock",
+    "postgresql",
+    "docker",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -551,6 +573,10 @@
    "remote": false,
    "places": [
     "Mumbai"
+   ],
+   "fit": 6,
+   "skills": [
+    "openai"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -574,6 +600,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -586,28 +614,17 @@
    "posted": "2026-12-03T03:52:50+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-4 years",
    "via": "https://himalayas.app/companies/gusti-leder-gmbh/jobs/integration-automation-developer-ai-remote-india",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:jeeves/jobs/senior-backend-engineer-5457876368",
-   "company": "Jeeves",
-   "title": "Senior Backend Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/jeeves/jobs/senior-backend-engineer-5457876368?utm_source=api",
-   "posted": "2026-12-11T15:22:36+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/jeeves/jobs/senior-backend-engineer-5457876368",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 8,
+   "skills": [
+    "python",
+    "fastapi",
+    "openai"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -629,6 +646,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -652,6 +673,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -675,6 +698,8 @@
     "Pune",
     "Chennai"
    ],
+   "fit": -1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -697,6 +722,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -714,6 +741,17 @@
    "level": "Staff",
    "remote": true,
    "places": [],
+   "fit": 7,
+   "skills": [
+    "python",
+    "typescript",
+    "kafka",
+    "postgresql",
+    "redis",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -726,12 +764,19 @@
    "posted": "2026-12-10T07:17:46+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4+ years",
    "via": "https://himalayas.app/companies/keepgo/jobs/php-backend-developer-laravel",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 9,
+   "skills": [
+    "redis",
+    "docker",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -745,11 +790,17 @@
    "posted": "2026-12-03T12:34:11+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-5 years",
    "via": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/106-backend-software-engineer-java-kotlin-aws-graphql-540743127",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 4,
+   "skills": [
+    "kafka",
+    "mongodb",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -772,23 +823,8 @@
    "places": [
     "Ahmedabad"
    ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:lingaro/jobs/bi-full-stack-developer",
-   "company": "Lingaro",
-   "title": "BI Full Stack Developer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer?utm_source=api",
-   "posted": "2026-11-26T08:06:47+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/lingaro/jobs/bi-full-stack-developer",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -811,6 +847,8 @@
    "places": [
     "Pune"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -833,6 +871,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -853,6 +893,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -870,6 +912,14 @@
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "python",
+    "fastapi",
+    "kafka",
+    "docker",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -882,11 +932,17 @@
    "posted": "2026-12-10T07:47:44+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-5 years",
    "via": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 8,
+   "skills": [
+    "python",
+    "fastapi",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -899,11 +955,20 @@
    "posted": "2026-12-09T23:49:49+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-5 years",
    "via": "https://himalayas.app/companies/marrina-decisions/jobs/remote-india-backend-engineer-saas-platform-2747446828",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 11,
+   "skills": [
+    "typescript",
+    "node.js",
+    "express",
+    "mongodb",
+    "redis",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -921,23 +986,13 @@
    "level": "Senior",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:matrix-global/jobs/java-backend-developer",
-   "company": "Matrix Global",
-   "title": "Java Backend Developer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/matrix-global/jobs/java-backend-developer?utm_source=api",
-   "posted": "2026-12-03T10:13:30+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/matrix-global/jobs/java-backend-developer",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
+   "fit": 5,
+   "skills": [
+    "javascript",
+    "node.js",
+    "react",
+    "mongodb"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -955,6 +1010,14 @@
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "react",
+    "next.js"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -974,6 +1037,8 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -986,12 +1051,16 @@
    "posted": "2026-12-10T23:18:12+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-5 years",
    "via": "https://himalayas.app/companies/mdoc/jobs/ml-engineer-edge-on-device-slm",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 6,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1012,6 +1081,10 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 7,
+   "skills": [
+    "python"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1024,113 +1097,17 @@
    "posted": "2026-12-02T21:37:17+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3+ years",
    "via": "https://himalayas.app/companies/microcom/jobs/generative-ai-engineer-llm-rag-python",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/full-stack-developer-desktop-engineering",
-   "company": "Miratech",
-   "title": "Full Stack Developer (Desktop Engineering)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-developer-desktop-engineering?utm_source=api",
-   "posted": "2026-11-25T23:10:35+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/miratech/jobs/full-stack-developer-desktop-engineering",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/full-stack-developer-react-python-aws",
-   "company": "Miratech",
-   "title": "Full Stack Developer(React, Python & AWS)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-developer-react-python-aws?utm_source=api",
-   "posted": "2026-12-01T12:52:32+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/miratech/jobs/full-stack-developer-react-python-aws",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/full-stack-engineer-react-and-python",
-   "company": "Miratech",
-   "title": "Full-Stack Engineer (React and Python)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python?utm_source=api",
-   "posted": "2026-12-01T20:13:07+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/miratech/jobs/full-stack-engineer-react-and-python",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/ai-ml-architect-1705299674",
-   "company": "NewRocket",
-   "title": "AI/ML Architect",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674?utm_source=api",
-   "posted": "2026-12-04T20:39:10+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/newrocket/jobs/ai-ml-architect-1705299674",
-   "level": "Lead+",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377",
-   "company": "NewRocket",
-   "title": "ServiceNow Solution Architect - Agentic AI",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377?utm_source=api",
-   "posted": "2026-12-12T16:36:13+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377",
-   "level": "Lead+",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform",
-   "company": "NextGen Healthcare",
-   "title": "Sr Engineer II, Enterprise AI Platform",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform?utm_source=api",
-   "posted": "2026-12-12T04:19:45+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 14,
+   "skills": [
+    "python",
+    "rag",
+    "postgresql"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1148,6 +1125,13 @@
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 1,
+   "skills": [
+    "javascript",
+    "docker",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1165,6 +1149,11 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 5,
+   "skills": [
+    "typescript",
+    "react"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1177,28 +1166,18 @@
    "posted": "2026-11-27T17:19:35+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4-6+ years",
    "via": "https://himalayas.app/companies/pavago/jobs/full-stack-engineer-9544380624",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:pavago/jobs/senior-full-stack-software-engineer-2441308353",
-   "company": "Pavago",
-   "title": "Senior Full Stack Software Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/pavago/jobs/senior-full-stack-software-engineer-2441308353?utm_source=api",
-   "posted": "2026-12-05T08:46:37+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/pavago/jobs/senior-full-stack-software-engineer-2441308353",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "react",
+    "next.js",
+    "openai"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1221,6 +1200,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1238,6 +1219,16 @@
    "level": "Lead+",
    "remote": true,
    "places": [],
+   "fit": 10,
+   "skills": [
+    "python",
+    "typescript",
+    "node.js",
+    "react",
+    "next.js",
+    "docker",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1255,6 +1246,15 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "docker",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1272,6 +1272,12 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "react"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1289,6 +1295,14 @@
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "fastapi",
+    "kafka",
+    "redis",
+    "elasticsearch"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1306,6 +1320,12 @@
    "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 2,
+   "skills": [
+    "react",
+    "mongodb",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1326,23 +1346,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:smart-working/jobs/senior-ml-engineer-remote-full-time-hr231",
-   "company": "Smart Working",
-   "title": "Senior ML Engineer (Remote, Full-Time) [HR231]",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/smart-working/jobs/senior-ml-engineer-remote-full-time-hr231?utm_source=api",
-   "posted": "2026-12-11T06:40:26+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/smart-working/jobs/senior-ml-engineer-remote-full-time-hr231",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1361,6 +1366,14 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "postgresql",
+    "redis",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1381,6 +1394,14 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "react",
+    "redis",
+    "docker",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1393,12 +1414,18 @@
    "posted": "2026-12-03T01:26:15+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "1+ years",
    "via": "https://himalayas.app/companies/spotter-labs/jobs/remote-machine-learning-engineer-2944706149",
-   "level": "Not stated",
+   "level": "Entry",
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1412,28 +1439,25 @@
    "posted": "2026-12-13T11:44:14+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4+ years",
    "via": "https://himalayas.app/companies/srijan-technologies/jobs/ai-engineer",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:srijan-technologies/jobs/lead-ai-engineer",
-   "company": "Srijan Technologies",
-   "title": "Lead AI Engineer..",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer?utm_source=api",
-   "posted": "2026-12-04T00:07:07+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/srijan-technologies/jobs/lead-ai-engineer",
-   "level": "Lead+",
-   "remote": true,
-   "places": [],
+   "fit": 11,
+   "skills": [
+    "python",
+    "fastapi",
+    "langchain",
+    "langgraph",
+    "autogen",
+    "rag",
+    "openai",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1454,6 +1478,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 8,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1473,6 +1499,8 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1490,23 +1518,14 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthesized/jobs/senior-sap-engineer-ai-integrations",
-   "company": "Synthesized",
-   "title": "Senior SAP Engineer (AI & Integrations)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/synthesized/jobs/senior-sap-engineer-ai-integrations?utm_source=api",
-   "posted": "2026-12-12T14:45:40+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/synthesized/jobs/senior-sap-engineer-ai-integrations",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 8,
+   "skills": [
+    "python",
+    "rag",
+    "openai",
+    "kafka",
+    "aws"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1519,11 +1538,21 @@
    "posted": "2026-12-14T20:21:19+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "3-5 years",
    "via": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/ai-engineer",
-   "level": "Not stated",
+   "level": "Mid",
    "remote": true,
    "places": [],
+   "fit": 11,
+   "skills": [
+    "python",
+    "typescript",
+    "langgraph",
+    "autogen",
+    "openai",
+    "bedrock",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1541,6 +1570,16 @@
    "level": "Lead+",
    "remote": true,
    "places": [],
+   "fit": 10,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "autogen",
+    "rag",
+    "docker",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1559,6 +1598,11 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 5,
+   "skills": [
+    "typescript",
+    "openai"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1580,6 +1624,8 @@
    "level": "Mid",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1592,11 +1638,16 @@
    "posted": "2026-12-10T03:44:26+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4-8 years",
    "via": "https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack-6187122900",
    "level": "Senior",
    "remote": true,
    "places": [],
+   "fit": 3,
+   "skills": [
+    "react",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1609,62 +1660,16 @@
    "posted": "2026-11-30T00:56:01+00:00",
    "updated": null,
    "source": "himalayas",
-   "experience": null,
+   "experience": "4-8 years",
    "via": "https://himalayas.app/companies/tjx/jobs/senior-engineer-net-full-stack",
    "level": "Senior",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/senior-machine-learning-engineer",
-   "company": "Veralto",
-   "title": "Senior Machine Learning Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/veralto/jobs/senior-machine-learning-engineer?utm_source=api",
-   "posted": "2026-12-09T07:42:00+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/veralto/jobs/senior-machine-learning-engineer",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack",
-   "company": "Vivantify Technology Solutions India Pvt. Ltd.",
-   "title": "Senior Specialist \u2013 Software Engineering (.NET Azure ReactJS Full Stack)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack?utm_source=api",
-   "posted": "2026-12-03T23:43:08+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:vrinda-international/jobs/databricks-technical-platform-architect",
-   "company": "Vrinda International",
-   "title": "Databricks Technical Platform Architect",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/vrinda-international/jobs/databricks-technical-platform-architect?utm_source=api",
-   "posted": "2026-11-30T02:56:56+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/vrinda-international/jobs/databricks-technical-platform-architect",
-   "level": "Lead+",
-   "remote": true,
-   "places": [],
+   "fit": 3,
+   "skills": [
+    "react",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1684,6 +1689,8 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1703,6 +1710,8 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1721,6 +1730,11 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1741,6 +1755,14 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1759,6 +1781,14 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1779,6 +1809,14 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1797,6 +1835,14 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -1818,6 +1864,8 @@
    "level": "Intern",
    "remote": false,
    "places": [],
+   "fit": -1,
+   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -1837,7 +1885,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2027319-1",
@@ -1855,7 +1905,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029201",
@@ -1873,7 +1925,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029291",
@@ -1891,7 +1945,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030936",
@@ -1909,7 +1967,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2027055-1",
@@ -1927,7 +1987,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030292",
@@ -1945,7 +2007,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": [
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2032618",
@@ -1963,7 +2029,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030293",
@@ -1981,7 +2049,14 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": [
+    "python",
+    "kafka",
+    "postgresql",
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2023724",
@@ -1999,7 +2074,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 5,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2031328",
@@ -2017,7 +2096,13 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 9,
+   "skills": [
+    "python",
+    "docker",
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2031321",
@@ -2035,7 +2120,13 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 7,
+   "skills": [
+    "python",
+    "docker",
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2031494",
@@ -2053,7 +2144,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2015216",
@@ -2071,7 +2164,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 11,
+   "skills": [
+    "python",
+    "rag"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030402-1",
@@ -2089,7 +2187,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 14,
+   "skills": [
+    "python",
+    "rag"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2032086",
@@ -2107,7 +2210,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029280-1",
@@ -2125,7 +2230,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 13,
+   "skills": [
+    "python",
+    "rag"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029278-1",
@@ -2143,7 +2253,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2025668",
@@ -2161,7 +2275,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": [
+    "python",
+    "react"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029281-1",
@@ -2179,7 +2298,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2017487",
@@ -2197,7 +2320,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2024098",
@@ -2215,7 +2340,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 8,
+   "skills": [
+    "python",
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2031322",
@@ -2233,7 +2363,13 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 9,
+   "skills": [
+    "python",
+    "docker",
+    "kubernetes"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2022018",
@@ -2251,7 +2387,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029673-1",
@@ -2269,7 +2407,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2025670-1",
@@ -2287,7 +2427,12 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 8,
+   "skills": [
+    "python",
+    "react"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2027393",
@@ -2305,7 +2450,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2020546-1",
@@ -2323,7 +2472,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:nasdaq.wd1/Global_External_Site:R0027389",
@@ -2341,7 +2492,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T22:45:55+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "telegram:AiIndiaJobs:5032",
@@ -2363,6 +2516,19 @@
     "Hyderabad",
     "Ahmedabad"
    ],
+   "fit": 20,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag",
+    "openai",
+    "bedrock",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T22:44:02+00:00",
    "new": false
   },
@@ -2380,6 +2546,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T22:44:02+00:00",
    "new": false
@@ -2399,23 +2569,9 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T22:44:02+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:enterpret:7915246003",
-   "company": "Enterpret",
-   "title": "Staff Software Engineer, Platform",
-   "location": "Bengaluru, Onsite",
-   "url": "https://job-boards.greenhouse.io/enterpret/jobs/7915246003",
-   "posted": "2026-08-20T08:20:07-04:00",
-   "updated": "2026-08-20T08:25:10-04:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 1,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T22:44:02+00:00",
    "new": false
@@ -2437,6 +2593,12 @@
    "level": "Not stated",
    "remote": false,
    "places": [],
+   "fit": 6,
+   "skills": [
+    "python",
+    "javascript",
+    "langchain"
+   ],
    "first_seen": "2026-12-14T22:37:41+00:00",
    "new": false
   },
@@ -2459,6 +2621,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:37:41+00:00",
    "new": false
   },
@@ -2481,6 +2645,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T22:37:41+00:00",
    "new": false
   },
@@ -2501,6 +2667,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T22:37:41+00:00",
    "new": false
   },
@@ -2523,6 +2691,12 @@
    "places": [
     "Mumbai"
    ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "langchain",
+    "rag"
+   ],
    "first_seen": "2026-12-14T22:37:41+00:00",
    "new": false
   },
@@ -2541,6 +2715,8 @@
    "places": [
     "Delhi"
    ],
+   "fit": -1,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2559,6 +2735,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2577,96 +2755,8 @@
    "places": [
     "Hyderabad"
    ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:coditude:169126",
-   "company": "Coditude",
-   "title": "AI / AI Engineering Lead",
-   "location": "Pune; India",
-   "url": "https://coditude.keka.com/careers/jobdetails/169126",
-   "posted": "2026-11-04T10:28:36.353Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:coditude:172989",
-   "company": "Coditude",
-   "title": "Cloud Platform and Integration Engineer (Azure, DevOps, Java, SQL)",
-   "location": "Pune; India",
-   "url": "https://coditude.keka.com/careers/jobdetails/172989",
-   "posted": "2026-12-07T06:02:41.527Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:coditude:167363",
-   "company": "Coditude",
-   "title": "Senior AI Engineer, Knowledge Graph & GenAI",
-   "location": "Pune; India",
-   "url": "https://coditude.keka.com/careers/jobdetails/167363",
-   "posted": "2026-10-21T12:01:37.22Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "6-10 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:fairdealmarket:172813",
-   "company": "Fairdeal.Market",
-   "title": "Senior Full stack Developer  (React + Node.js)",
-   "location": "Gurgaon; India",
-   "url": "https://fairdealmarket.keka.com/careers/jobdetails/172813",
-   "posted": "2026-12-04T10:17:35.647Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5-8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:fairdealmarket:172811",
-   "company": "Fairdeal.Market",
-   "title": "Senior Full stack Developer (MERN Stack \u2014 AI-First)",
-   "location": "Gurgaon; India",
-   "url": "https://fairdealmarket.keka.com/careers/jobdetails/172811",
-   "posted": "2026-12-04T10:17:23.683Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5-8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2685,6 +2775,8 @@
    "places": [
     "Mumbai"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2703,6 +2795,8 @@
    "places": [
     "Mumbai"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2721,6 +2815,8 @@
    "places": [
     "Mumbai"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2737,24 +2833,9 @@
    "level": "Mid",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:gdtc:118833",
-   "company": "GDTC",
-   "title": "Lead GenAI Engineer",
-   "location": "Mumbai; India; Pune",
-   "url": "https://gdtc.keka.com/careers/jobdetails/118833",
-   "posted": "2026-02-09T12:52:39.293Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5-8 years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Pune",
-    "Mumbai"
+   "fit": 6,
+   "skills": [
+    "javascript"
    ],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
@@ -2774,24 +2855,8 @@
    "places": [
     "Mumbai"
    ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:gdtc:143619",
-   "company": "GDTC",
-   "title": "System Architect \u2013 Platform, Development & Security",
-   "location": "Navi Mumbai; India; Mumbai",
-   "url": "https://gdtc.keka.com/careers/jobdetails/143619",
-   "posted": "2026-10-06T06:59:21.39Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "12-18 years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2810,42 +2875,8 @@
    "places": [
     "Gurugram"
    ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:gokwik:167631",
-   "company": "GoKwik",
-   "title": "Software Development Engineer III (Backend)",
-   "location": "Bangalore; India",
-   "url": "https://gokwik.keka.com/careers/jobdetails/167631",
-   "posted": "2026-12-10T07:43:35.83Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "8 - 11 years",
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:impactanalytics:43287",
-   "company": "Impact Analytics",
-   "title": "Lead Software Engineer (Backend - Python)",
-   "location": "Bengaluru; India",
-   "url": "https://impactanalytics.keka.com/careers/jobdetails/43287",
-   "posted": "2026-10-07T04:27:38.857Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "6+ years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2863,6 +2894,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 9,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
@@ -2882,6 +2917,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2899,6 +2936,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "react"
    ],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
@@ -2918,6 +2959,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 11,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -2936,78 +2979,8 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:metaplore:68576",
-   "company": "Metaplore",
-   "title": "Sr. Developer (Full Stack , React & Node.js/NestJS)",
-   "location": "Bengaluru; India",
-   "url": "https://metaplore.keka.com/careers/jobdetails/68576",
-   "posted": "2026-04-29T09:37:15.193Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5-8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:techdome:172868",
-   "company": "Techdome",
-   "title": "AEM Full Stack Developer",
-   "location": ".; India",
-   "url": "https://techdome.keka.com/careers/jobdetails/172868",
-   "posted": "2026-12-04T13:07:47.153Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:techdome:168363",
-   "company": "Techdome",
-   "title": "AI/ML Engineer",
-   "location": "Hyderabad; India; Indore; Mumbai; .",
-   "url": "https://techdome.keka.com/careers/jobdetails/168363",
-   "posted": "2026-10-29T09:03:35.58Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Hyderabad",
-    "Mumbai"
-   ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:techdome:168372",
-   "company": "Techdome",
-   "title": "Full Stack Developer",
-   "location": "Hyderabad; India; Indore; Mumbai; .",
-   "url": "https://techdome.keka.com/careers/jobdetails/168372",
-   "posted": "2026-10-29T09:34:57.487Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Hyderabad",
-    "Mumbai"
-   ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -3026,6 +2999,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -3044,6 +3019,8 @@
    "places": [
     "Delhi"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -3060,6 +3037,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3078,6 +3057,8 @@
    "places": [
     "Chennai"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3096,6 +3077,8 @@
    "places": [
     "Chennai"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3112,6 +3095,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3130,24 +3115,8 @@
    "places": [
     "Pune"
    ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:comprinno:138854",
-   "company": "Comprinno",
-   "title": "Lead Data & AI Engineer",
-   "location": "Pune; India",
-   "url": "https://comprinno.keka.com/careers/jobdetails/138854",
-   "posted": "2026-05-08T13:25:20.61Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "6 - 9 years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3167,6 +3136,8 @@
     "Bengaluru",
     "Pune"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3185,6 +3156,8 @@
    "places": [
     "Pune"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3203,6 +3176,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3221,6 +3196,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3237,6 +3214,8 @@
    "level": "Entry",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3255,6 +3234,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3271,6 +3252,8 @@
    "level": "Mid",
    "remote": false,
    "places": [],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3289,6 +3272,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3306,6 +3291,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "azure"
    ],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
@@ -3325,42 +3314,8 @@
    "places": [
     "Gurugram"
    ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:saarthee:83664",
-   "company": "Saarthee",
-   "title": "Cloud AI Engineer",
-   "location": "Bengaluru; India",
-   "url": "https://saarthee.keka.com/careers/jobdetails/83664",
-   "posted": "2026-09-04T12:29:38.613Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "6-8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:saarthee:37210",
-   "company": "Saarthee",
-   "title": "Enterprise Lead / Enterprise Architect (AI & Analytics Platform)",
-   "location": "gurgaon; India",
-   "url": "https://saarthee.keka.com/careers/jobdetails/37210",
-   "posted": "2026-09-08T09:56:40.193Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "10+ years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3379,6 +3334,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3397,6 +3354,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3415,60 +3374,8 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:saarthee:62480",
-   "company": "Saarthee",
-   "title": "Senior Platform Engineer (Python)",
-   "location": "Bengaluru; India",
-   "url": "https://saarthee.keka.com/careers/jobdetails/62480",
-   "posted": "2026-12-08T06:21:16.697Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:saarthee:67792",
-   "company": "Saarthee",
-   "title": "Senior Software Engineer- Full Stack (Java + ReactJs)",
-   "location": "Bengaluru; India",
-   "url": "https://saarthee.keka.com/careers/jobdetails/67792",
-   "posted": "2026-09-22T11:10:42.087Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "6-12 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T18:27:16+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:saarthee:56875",
-   "company": "Saarthee",
-   "title": "Software Engineer - AI integratiion",
-   "location": "Gurugram; India",
-   "url": "https://saarthee.keka.com/careers/jobdetails/56875",
-   "posted": "2026-09-08T09:44:59.497Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "5+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T18:27:16+00:00",
    "new": false
   },
@@ -3488,7 +3395,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:cadence.wd1/External_Careers:R52298-1",
@@ -3506,7 +3415,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:ciena.wd5/Careers:R031817",
@@ -3522,7 +3433,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261009609",
@@ -3540,7 +3453,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261008533-1",
@@ -3556,7 +3471,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26996731",
@@ -3572,7 +3489,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000674",
@@ -3590,7 +3509,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261007584",
@@ -3608,7 +3529,11 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:26994988",
@@ -3624,7 +3549,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261004674",
@@ -3642,7 +3569,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26996009",
@@ -3660,7 +3589,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261005640",
@@ -3676,7 +3607,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261001423",
@@ -3694,7 +3627,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261010499-1",
@@ -3712,7 +3647,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26997368",
@@ -3728,7 +3665,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261007005",
@@ -3744,7 +3683,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:25825184",
@@ -3762,7 +3703,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261014063",
@@ -3778,7 +3721,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261006831",
@@ -3796,7 +3741,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261007375",
@@ -3814,7 +3761,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261004646",
@@ -3830,7 +3779,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000311",
@@ -3846,7 +3797,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000697",
@@ -3862,7 +3815,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:25839500",
@@ -3880,7 +3835,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26988278-1",
@@ -3896,7 +3853,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26999005",
@@ -3914,7 +3873,11 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261008093",
@@ -3930,7 +3893,11 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261007600-1",
@@ -3946,7 +3913,11 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261008540",
@@ -3964,7 +3935,11 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261004188",
@@ -3982,7 +3957,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261007008",
@@ -4000,7 +3977,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261011654",
@@ -4018,7 +3997,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26995347",
@@ -4034,7 +4015,11 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 7,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:26980918",
@@ -4052,7 +4037,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261008493",
@@ -4070,7 +4057,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26992810",
@@ -4088,7 +4077,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000475",
@@ -4104,7 +4095,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000618",
@@ -4120,7 +4113,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26986557",
@@ -4138,7 +4133,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261004026",
@@ -4156,7 +4153,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261005970",
@@ -4174,7 +4173,11 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": [
+    "react"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261012948",
@@ -4190,7 +4193,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261005887",
@@ -4206,7 +4211,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261000627",
@@ -4224,7 +4231,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261013763",
@@ -4240,7 +4249,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261001476",
@@ -4258,7 +4269,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:26996796",
@@ -4274,7 +4287,11 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 8,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:261008764",
@@ -4292,7 +4309,11 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 5,
+   "skills": [
+    "python"
+   ]
   },
   {
    "id": "workday:citi.wd5/2:25883413",
@@ -4310,7 +4331,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "id": "workday:citi.wd5/2:261005889",
@@ -4326,7 +4349,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:crowdstrike.wd5/crowdstrikecareers:R28246",
@@ -4344,7 +4369,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "workday:crowdstrike.wd5/crowdstrikecareers:R30167",
@@ -4362,7 +4389,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4380,7 +4409,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4398,7 +4429,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4416,7 +4449,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4434,7 +4469,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4452,7 +4489,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4470,7 +4509,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4488,7 +4529,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4506,7 +4549,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Deutsche Bank",
@@ -4524,7 +4569,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Equinix",
@@ -4542,7 +4589,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Equinix",
@@ -4560,7 +4609,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Equinix",
@@ -4578,7 +4629,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Equinix",
@@ -4596,7 +4649,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": [
+    "kubernetes"
+   ]
   },
   {
    "company": "Equinix",
@@ -4614,7 +4671,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "F5",
@@ -4630,7 +4689,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "F5",
@@ -4648,7 +4709,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4666,7 +4729,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4684,7 +4749,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4702,7 +4769,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4720,7 +4789,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4738,7 +4809,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4756,7 +4829,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4774,7 +4849,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4792,7 +4869,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4810,7 +4889,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4828,7 +4909,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4846,7 +4929,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4862,7 +4947,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HP",
@@ -4878,7 +4965,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4896,7 +4985,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4914,7 +5005,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4930,7 +5023,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4948,7 +5043,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4966,7 +5063,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -4984,7 +5083,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5002,7 +5103,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5020,7 +5123,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5036,7 +5141,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5054,7 +5161,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5072,7 +5181,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5090,7 +5201,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5108,7 +5221,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5126,7 +5241,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5144,7 +5261,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5162,7 +5281,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5180,7 +5301,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5198,7 +5321,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5216,7 +5341,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5234,7 +5361,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5252,7 +5381,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5270,7 +5401,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5288,7 +5421,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5306,7 +5441,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5324,7 +5461,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5342,7 +5481,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5360,7 +5501,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5378,7 +5521,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5396,7 +5541,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5414,7 +5561,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "HPE",
@@ -5432,7 +5581,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5450,7 +5601,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5468,7 +5621,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5486,7 +5641,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5504,7 +5661,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5522,7 +5681,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5540,7 +5701,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5558,7 +5721,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5576,7 +5741,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5594,7 +5761,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 9,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5612,7 +5781,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Intel",
@@ -5630,7 +5801,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "KLA",
@@ -5648,7 +5821,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "KLA",
@@ -5666,7 +5841,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "KLA",
@@ -5684,7 +5861,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "KLA",
@@ -5702,7 +5881,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "KLA",
@@ -5720,7 +5901,9 @@
     "Chennai"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Marvell",
@@ -5738,7 +5921,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "Marvell",
@@ -5754,7 +5939,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5772,7 +5959,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5790,7 +5979,12 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 12,
+   "skills": [
+    "python",
+    "langchain"
+   ]
   },
   {
    "company": "Mastercard",
@@ -5808,7 +6002,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5826,7 +6022,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5844,7 +6042,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5862,7 +6062,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5880,7 +6082,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5898,7 +6102,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "Mastercard",
@@ -5916,7 +6122,11 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": [
+    "react"
+   ]
   },
   {
    "company": "Mastercard",
@@ -5934,7 +6144,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -5952,7 +6164,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -5970,7 +6184,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -5988,7 +6204,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6004,7 +6222,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6022,7 +6242,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6040,7 +6262,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6058,7 +6282,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 7,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6076,7 +6302,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6094,7 +6322,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Micron",
@@ -6112,7 +6342,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6130,7 +6362,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6148,7 +6382,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6166,7 +6402,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6184,7 +6422,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -5,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6202,7 +6442,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6220,7 +6462,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6238,7 +6482,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Motorola Solutions",
@@ -6256,7 +6502,11 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 2,
+   "skills": [
+    "python"
+   ]
   },
   {
    "company": "Motorola Solutions",
@@ -6274,7 +6524,14 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 10,
+   "skills": [
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ]
   },
   {
    "company": "Motorola Solutions",
@@ -6292,7 +6549,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Nike",
@@ -6308,7 +6567,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Nike",
@@ -6324,7 +6585,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 0,
+   "skills": []
   },
   {
    "company": "Nike",
@@ -6340,7 +6603,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 7,
+   "skills": []
   },
   {
    "company": "Nike",
@@ -6356,7 +6621,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Nike",
@@ -6372,7 +6639,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6388,7 +6657,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6406,7 +6677,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6424,7 +6697,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6442,7 +6717,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6460,7 +6737,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6476,7 +6755,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6494,7 +6775,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6512,7 +6795,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6530,7 +6815,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6548,7 +6835,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6566,7 +6855,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6582,7 +6873,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6600,7 +6893,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6618,7 +6913,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "NVIDIA",
@@ -6636,7 +6933,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Palo Alto Networks",
@@ -6654,7 +6953,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "company": "Palo Alto Networks",
@@ -6672,7 +6973,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Palo Alto Networks",
@@ -6690,7 +6993,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6706,7 +7011,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6724,7 +7031,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6740,7 +7049,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6756,7 +7067,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6772,7 +7085,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6788,7 +7103,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6804,7 +7121,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6822,7 +7141,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "PayPal",
@@ -6838,7 +7159,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Philips",
@@ -6856,7 +7179,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Postman",
@@ -6874,7 +7199,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Postman",
@@ -6892,7 +7219,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "Postman",
@@ -6910,7 +7239,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -2,
+   "skills": []
   },
   {
    "company": "PwC",
@@ -6928,7 +7259,11 @@
     "Kolkata"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": [
+    "react"
+   ]
   },
   {
    "company": "PwC",
@@ -6946,7 +7281,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -1,
+   "skills": []
   },
   {
    "company": "PwC",
@@ -6965,7 +7302,9 @@
     "Kolkata"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Salesforce",
@@ -6983,7 +7322,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Sprinklr",
@@ -7001,7 +7342,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "State Street",
@@ -7019,7 +7362,11 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": [
+    "azure"
+   ]
   },
   {
    "company": "State Street",
@@ -7037,7 +7384,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "State Street",
@@ -7055,7 +7404,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": -3,
+   "skills": []
   },
   {
    "company": "State Street",
@@ -7073,7 +7424,9 @@
     "Hyderabad"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Target",
@@ -7091,7 +7444,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "company": "Target",
@@ -7109,7 +7464,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Target",
@@ -7127,7 +7484,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Target",
@@ -7145,7 +7504,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Thomson Reuters",
@@ -7161,7 +7522,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Thomson Reuters",
@@ -7177,7 +7540,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Thomson Reuters",
@@ -7193,7 +7558,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Thomson Reuters",
@@ -7209,7 +7576,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Workday",
@@ -7227,7 +7596,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Workday",
@@ -7245,7 +7616,9 @@
     "Pune"
    ],
    "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
+   "new": false,
+   "fit": 4,
+   "skills": []
   },
   {
    "id": "workday:adobe.wd5/external_experienced:R173685",
@@ -7263,7 +7636,9 @@
     "Noida"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:adobe.wd5/external_experienced:R171487-1",
@@ -7279,7 +7654,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:analogdevices.wd1/External:R268120",
@@ -7295,7 +7672,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:athenahealth.wd1/External:R15746",
@@ -7313,7 +7692,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:athenahealth.wd1/External:R15693-1",
@@ -7331,7 +7712,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:athenahealth.wd1/External:R15749",
@@ -7349,7 +7732,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "id": "workday:blackrock.wd1/BlackRock_Professional:R267161",
@@ -7365,7 +7750,9 @@
    "remote": false,
    "places": [],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 6,
+   "skills": []
   },
   {
    "id": "workday:blackrock.wd1/BlackRock_Professional:R264031",
@@ -7383,7 +7770,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "greenhouse:commvault:5376612008",
@@ -7394,11 +7783,15 @@
    "posted": "2026-08-11T01:40:19-04:00",
    "updated": "2026-12-14T07:07:01-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "4+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
    "new": false
@@ -7418,23 +7811,9 @@
    "places": [
     "Pune"
    ],
-   "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8484344",
-   "company": "Okta",
-   "title": "Staff Software Engineer, Backend",
-   "location": "Bengaluru",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
-   "posted": "2026-12-14T05:16:57-05:00",
-   "updated": "2026-12-14T17:18:04-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 7,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T16:53:21+00:00",
    "new": false
@@ -7455,7 +7834,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T05:23:36+00:00",
-   "new": false
+   "new": false,
+   "fit": 1,
+   "skills": []
   },
   {
    "company": "Expedia Group",
@@ -7473,7 +7854,9 @@
     "Gurugram"
    ],
    "first_seen": "2026-12-14T05:23:36+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Zebra Technologies",
@@ -7491,7 +7874,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T05:23:36+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "company": "Zebra Technologies",
@@ -7509,7 +7894,9 @@
     "Bengaluru"
    ],
    "first_seen": "2026-12-14T05:23:36+00:00",
-   "new": false
+   "new": false,
+   "fit": 3,
+   "skills": []
   },
   {
    "id": "smartrecruiters:BoschGroup:744000162220979",
@@ -7525,6 +7912,11 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 14,
+   "skills": [
+    "python",
+    "fastapi"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
@@ -7544,6 +7936,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7562,6 +7956,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7580,6 +7976,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7598,6 +7996,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7616,6 +8016,8 @@
    "places": [
     "Coimbatore"
    ],
+   "fit": 0,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7634,6 +8036,8 @@
    "places": [
     "Coimbatore"
    ],
+   "fit": 0,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7651,6 +8055,13 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 10,
+   "skills": [
+    "python",
+    "fastapi",
+    "mongodb",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
@@ -7670,6 +8081,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7688,6 +8101,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7706,6 +8121,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7724,6 +8141,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7742,6 +8161,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7760,6 +8181,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7778,6 +8201,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7796,6 +8221,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7813,6 +8240,10 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "azure"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
@@ -7832,6 +8263,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7850,6 +8283,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 0,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7868,6 +8303,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7886,6 +8323,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7904,6 +8343,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7922,6 +8363,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7940,6 +8383,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7958,6 +8403,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7976,6 +8423,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -7994,6 +8443,8 @@
    "places": [
     "Coimbatore"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8012,6 +8463,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8030,6 +8483,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8048,6 +8503,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8066,6 +8523,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8084,6 +8543,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8102,6 +8563,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8119,6 +8582,10 @@
    "remote": false,
    "places": [
     "Coimbatore"
+   ],
+   "fit": 2,
+   "skills": [
+    "react"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
@@ -8138,6 +8605,10 @@
    "places": [
     "Coimbatore"
    ],
+   "fit": -2,
+   "skills": [
+    "javascript"
+   ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8156,6 +8627,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 4,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8174,6 +8647,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8192,6 +8667,8 @@
    "places": [
     "Coimbatore"
    ],
+   "fit": -3,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8210,6 +8687,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8228,6 +8707,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8246,6 +8727,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8263,6 +8746,10 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [
+    "azure"
    ],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
@@ -8282,6 +8769,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8300,6 +8789,8 @@
    "places": [
     "Chennai"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8318,6 +8809,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8336,6 +8829,8 @@
    "places": [
     "Chennai"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8354,6 +8849,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8372,6 +8869,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8390,6 +8889,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8408,6 +8909,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 0,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8426,6 +8929,8 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -8444,79 +8949,9 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:agoda:8036127",
-   "company": "Agoda",
-   "title": "Lead Software Engineer (Level 5) | BackEnd (Gurugram based)",
-   "location": "Gurugram",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/8036127",
-   "posted": "2026-06-29T13:35:34-04:00",
-   "updated": "2026-12-10T19:30:00-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:agoda:6822823",
-   "company": "Agoda",
-   "title": "Staff Software Engineer - BackEnd (Level 4) | Gurugram, IND",
-   "location": "Gurugram",
-   "url": "https://job-boards.greenhouse.io/agoda/jobs/6822823",
-   "posted": "2025-04-23T01:58:39-04:00",
-   "updated": "2026-12-10T19:30:00-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:anthropic:5424310008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect",
-   "location": "Mumbai, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
-   "posted": "2026-09-21T03:22:45-04:00",
-   "updated": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:anthropic:5461252008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect ( Global Customers)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461252008",
-   "posted": "2026-11-03T08:49:17-05:00",
-   "updated": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
   {
@@ -8534,42 +8969,8 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:anthropic:5507935008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Cybersecurity",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
-   "posted": "2026-12-11T09:26:03-05:00",
-   "updated": "2026-12-11T09:26:03-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:anthropic:5447368008",
-   "company": "Anthropic",
-   "title": "Applied AI Architect, Partnerships",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
-   "posted": "2026-10-08T14:10:17-04:00",
-   "updated": "2026-12-10T15:06:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8582,11 +8983,19 @@
    "posted": "2026-07-31T12:36:19.542+00:00",
    "updated": null,
    "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "3+ years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "openai",
+    "kubernetes",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -8604,22 +9013,8 @@
    "level": "Lead+",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:bitgo:8869949002",
-   "company": "BitGo",
-   "title": "Backend Engineer E3 - India",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/bitgo/jobs/8869949002",
-   "posted": "2026-10-09T04:41:13-04:00",
-   "updated": "2026-11-02T11:11:23-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8638,6 +9033,8 @@
    "places": [
     "Noida"
    ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8655,6 +9052,11 @@
    "remote": true,
    "places": [
     "Worldwide"
+   ],
+   "fit": 0,
+   "skills": [
+    "python",
+    "docker"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -8674,6 +9076,14 @@
    "places": [
     "Worldwide"
    ],
+   "fit": 14,
+   "skills": [
+    "python",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8692,6 +9102,10 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 7,
+   "skills": [
+    "python"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8704,26 +9118,17 @@
    "posted": "2026-10-06T19:40:21.969+00:00",
    "updated": null,
    "source": "ashby",
-   "experience": null,
+   "experience": "1-4 years",
    "level": "Senior",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:coinbase:8325213",
-   "company": "Coinbase",
-   "title": "Senior Software Engineer - Data Platform",
-   "location": "Remote - India",
-   "url": "https://www.coinbase.com/careers/positions/8325213?gh_jid=8325213",
-   "posted": "2026-10-27T13:24:09-04:00",
-   "updated": "2026-10-30T11:23:25-04:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": true,
-   "places": [],
+   "fit": 9,
+   "skills": [
+    "typescript",
+    "node.js",
+    "react",
+    "postgresql"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8736,26 +9141,12 @@
    "posted": "2026-08-28T19:26:26-04:00",
    "updated": "2026-12-01T12:17:00-05:00",
    "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "3+ years",
+   "level": "Mid",
    "remote": true,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:coinbase:8167571",
-   "company": "Coinbase",
-   "title": "Staff Software Engineer, Security Platform",
-   "location": "Remote - India",
-   "url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571",
-   "posted": "2026-08-31T13:27:12-04:00",
-   "updated": "2026-12-08T13:47:29-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": true,
-   "places": [],
+   "fit": 2,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8768,11 +9159,17 @@
    "posted": "2026-09-07T16:17:36.658+00:00",
    "updated": null,
    "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "2-4 years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "typescript",
+    "postgresql"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -8792,6 +9189,10 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [
+    "typescript"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -8809,6 +9210,13 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 7,
+   "skills": [
+    "langchain",
+    "rag",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -8828,149 +9236,12 @@
    "places": [
     "Mumbai"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:7845325002",
-   "company": "Databricks",
-   "title": "Senior ML & AI Technical Solutions Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002",
-   "posted": "2025-02-05T11:40:51-05:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8041698002",
-   "company": "Databricks",
-   "title": "Senior Technical Solutions Engineer (Platform)",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
-   "posted": "2026-01-07T03:41:18-05:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8593505002",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Mumbai, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
-   "posted": "2026-06-16T01:58:24-04:00",
-   "updated": "2026-12-10T17:06:20-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8585164002",
-   "company": "Databricks",
-   "title": "Specialist Solutions Architect - AI/ML",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-   "posted": "2026-06-16T01:56:24-04:00",
-   "updated": "2026-12-10T17:06:20-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8679982002",
-   "company": "Databricks",
-   "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
-   "posted": "2026-08-20T22:36:37-04:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8926498002",
-   "company": "Databricks",
-   "title": "Staff Software Engineer- Databricks AI",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
-   "posted": "2026-11-02T00:02:35-05:00",
-   "updated": "2026-12-11T05:35:33-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:7845334002",
-   "company": "Databricks",
-   "title": "Staff Technical Solutions Engineer (Platform)",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845334002",
-   "posted": "2025-03-08T00:19:50-05:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:databricks:8788176002",
-   "company": "Databricks",
-   "title": "Team Lead - Platform Monitoring Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002",
-   "posted": "2026-10-28T12:00:07-04:00",
-   "updated": "2026-12-04T04:21:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 7,
+   "skills": [
+    "langchain",
+    "rag",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -8988,23 +9259,10 @@
    "level": "Lead+",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:ema:748c829c-cb1d-48cf-90da-780593e89bea",
-   "company": "Ema",
-   "title": "Platform Engineer",
-   "location": "India - Bengaluru; India",
-   "url": "https://jobs.ashbyhq.com/ema/748c829c-cb1d-48cf-90da-780593e89bea",
-   "posted": "2026-06-19T07:33:23.771+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 0,
+   "skills": [
+    "node.js",
+    "elasticsearch"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9024,41 +9282,12 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:ema:eb62df31-0370-447f-8cc6-707e79cbc9fa",
-   "company": "Ema",
-   "title": "Software Engineer, Backend - India",
-   "location": "Bengaluru office; India",
-   "url": "https://jobs.ashbyhq.com/ema/eb62df31-0370-447f-8cc6-707e79cbc9fa",
-   "posted": "2026-06-24T04:50:36.589+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:ema:88d004d9-50a9-41ee-a618-03855001a9be",
-   "company": "Ema",
-   "title": "Software Engineer, Machine Learning",
-   "location": "Bengaluru office; India",
-   "url": "https://jobs.ashbyhq.com/ema/88d004d9-50a9-41ee-a618-03855001a9be",
-   "posted": "2025-09-18T09:44:32.396+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag",
+    "kubernetes",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9079,6 +9308,14 @@
     "Bengaluru",
     "APAC"
    ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "react",
+    "postgresql",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9097,6 +9334,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9115,60 +9354,8 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:gleanwork:4739975005",
-   "company": "Glean",
-   "title": "Senior Data Engineer, Internal Data Platform & Analytics",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739975005",
-   "posted": "2026-10-06T23:53:59-04:00",
-   "updated": "2026-12-12T00:00:33-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:gleanwork:4006731005",
-   "company": "Glean",
-   "title": "Software Engineer, Backend",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006731005",
-   "posted": "2022-04-08T15:17:54-04:00",
-   "updated": "2026-12-12T00:00:15-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:gleanwork:4012745005",
-   "company": "Glean",
-   "title": "Software Engineer, Machine Learning",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4012745005",
-   "posted": "2022-06-29T06:14:05-04:00",
-   "updated": "2026-10-20T12:21:38-04:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9181,29 +9368,24 @@
    "posted": "2026-03-20T05:33:35-04:00",
    "updated": "2026-08-24T06:10:21-04:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "3-6 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:harvey:bd54cfd8-933d-46a8-9796-e249b82cef7f",
-   "company": "Harvey",
-   "title": "Staff Software Engineer, Backend",
-   "location": "Bengaluru; India",
-   "url": "https://jobs.ashbyhq.com/harvey/bd54cfd8-933d-46a8-9796-e249b82cef7f",
-   "posted": "2026-05-25T16:55:41.391+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 11,
+   "skills": [
+    "python",
+    "node.js",
+    "rag",
+    "kafka",
+    "postgresql",
+    "redis",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9223,6 +9405,12 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [
+    "python",
+    "kubernetes",
+    "aws"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9241,6 +9429,15 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "javascript",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9253,29 +9450,16 @@
    "posted": "2025-08-12T01:52:13-04:00",
    "updated": "2026-12-01T01:29:27-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "2-5 years",
    "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:inmobi:8019835",
-   "company": "InMobi",
-   "title": "Staff Engineer 1 \u2013 Salesforce AI",
-   "location": "Bangalore",
-   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
-   "posted": "2026-08-17T05:31:49-04:00",
-   "updated": "2026-12-01T01:29:27-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 10,
+   "skills": [
+    "python",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9293,25 +9477,8 @@
    "level": "Not stated",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:levelai:30eaa8f7-fb66-4ed4-9ac8-e2f343a84ad3",
-   "company": "Level AI",
-   "title": "Lead Software Engineer - AI Agents",
-   "location": "Noida; Bangalore; India",
-   "url": "https://jobs.lever.co/levelai/30eaa8f7-fb66-4ed4-9ac8-e2f343a84ad3",
-   "posted": "2024-08-10T05:34:12+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "Noida"
-   ],
+   "fit": 3,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9324,12 +9491,21 @@
    "posted": "2025-08-20T11:14:25+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "3+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "kafka",
+    "postgresql",
+    "redis",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9343,12 +9519,20 @@
    "posted": "2026-03-02T12:17:18+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "3-6 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
+   ],
+   "fit": 10,
+   "skills": [
+    "python",
+    "postgresql",
+    "redis",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9362,31 +9546,20 @@
    "posted": "2024-09-12T20:29:54+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "2-5 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:levelai:98f0df69-79f8-4072-b676-19d9eec4df74",
-   "company": "Level AI",
-   "title": "Senior Backend Engineer- AI Agents",
-   "location": "Noida; Bangalore; India",
-   "url": "https://jobs.lever.co/levelai/98f0df69-79f8-4072-b676-19d9eec4df74",
-   "posted": "2024-11-10T14:32:07+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "Noida"
+   "fit": 10,
+   "skills": [
+    "python",
+    "postgresql",
+    "redis",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9400,12 +9573,25 @@
    "posted": "2026-06-08T11:31:30+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "3-5 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react",
+    "postgresql",
+    "mongodb",
+    "redis",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9419,12 +9605,19 @@
    "posted": "2025-11-03T08:46:51+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "3+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
+   ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "rag",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9438,12 +9631,24 @@
    "posted": "2025-04-30T04:37:17+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "3+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag",
+    "kafka",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9457,49 +9662,16 @@
    "posted": "2023-11-21T03:54:59+00:00",
    "updated": null,
    "source": "lever",
-   "experience": null,
+   "experience": "2+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru",
     "Noida"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:meesho:f2de8c5f-1636-428d-aaea-af1400142975",
-   "company": "Meesho",
-   "title": "Security Architect - AI-Powered Security Engineering",
-   "location": "Bangalore, Karnataka; India",
-   "url": "https://jobs.lever.co/meesho/f2de8c5f-1636-428d-aaea-af1400142975",
-   "posted": "2026-06-18T05:45:40+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:mindtickle:864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
-   "company": "Mindtickle",
-   "title": "AI Product Engineer",
-   "location": "Pune, Maharashtra; Bengaluru, Karnataka; India",
-   "url": "https://jobs.lever.co/mindtickle/864ac315-d7c5-4cd5-ab44-0e33d08f48f1",
-   "posted": "2026-09-09T08:59:48+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "Pune"
+   "fit": 9,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9519,6 +9691,14 @@
    "places": [
     "APAC"
    ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9537,111 +9717,12 @@
    "places": [
     "Gurugram"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8106099",
-   "company": "MongoDB",
-   "title": "Senior Software Engineer, AI Builder Experience (ABX)",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8106099",
-   "posted": "2026-08-11T07:13:48-04:00",
-   "updated": "2026-12-08T14:28:38-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8107301",
-   "company": "MongoDB",
-   "title": "Senior Software Engineer, AI Framework Integrations",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8107301",
-   "posted": "2026-08-06T10:33:48-04:00",
-   "updated": "2026-12-08T14:28:38-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8304154",
-   "company": "MongoDB",
-   "title": "Staff Forward Deployed AI Engineer",
-   "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
-   "posted": "2026-11-26T08:10:49-05:00",
-   "updated": "2026-12-08T14:28:38-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:netskope:8176537",
-   "company": "Netskope",
-   "title": "Staff Engineer, Full-Stack UI",
-   "location": "India",
-   "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8176537",
-   "posted": "2026-09-03T06:43:21-04:00",
-   "updated": "2026-09-24T13:27:08-04:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8185311",
-   "company": "Okta",
-   "title": "Senior Fullstack Engineer (Java + React.js)",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8185311",
-   "posted": "2026-09-10T06:04:47-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8239244",
-   "company": "Okta",
-   "title": "Senior Fullstack Engineer (Java Heavy + Front End)",
-   "location": "Bengaluru",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8239244",
-   "posted": "2026-10-13T11:30:22-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 2,
+   "skills": [
+    "mongodb",
+    "kubernetes",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9655,47 +9736,23 @@
    "posted": "2026-10-30T01:33:42-04:00",
    "updated": "2026-12-14T11:19:27-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "4-6 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8358353",
-   "company": "Okta",
-   "title": "Senior Software Engineer - Full Stack Developer",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358353",
-   "posted": "2026-11-11T02:15:00-05:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8203481",
-   "company": "Okta",
-   "title": "Senior Software Engineer - Fullstack",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481",
-   "posted": "2026-09-15T08:41:46-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 11,
+   "skills": [
+    "typescript",
+    "javascript",
+    "node.js",
+    "express",
+    "react",
+    "postgresql",
+    "redis",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9709,11 +9766,19 @@
    "posted": "2026-03-30T08:29:40-04:00",
    "updated": "2026-12-11T12:37:26-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "4+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "mongodb",
+    "docker",
+    "kubernetes",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9727,83 +9792,16 @@
    "posted": "2026-06-09T23:00:06-04:00",
    "updated": "2026-12-11T12:37:26-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "4+ years",
    "level": "Lead+",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:7233212",
-   "company": "Okta",
-   "title": "Software Backend Architect",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233212",
-   "posted": "2026-09-30T11:07:28-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8472498",
-   "company": "Okta",
-   "title": "Staff Data Platform Engineer",
-   "location": "Bengaluru",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472498",
-   "posted": "2026-12-11T03:38:52-05:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:7593555",
-   "company": "Okta",
-   "title": "Staff Engineer - Fullstack",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7593555",
-   "posted": "2026-02-20T04:04:05-05:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:7471202",
-   "company": "Okta",
-   "title": "Staff Full-Stack Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7471202",
-   "posted": "2025-12-15T06:24:36-05:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 3,
+   "skills": [
+    "postgresql",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9823,59 +9821,19 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8358096",
-   "company": "Okta",
-   "title": "Staff Software Engineer - Backend, Identity Threat Protection",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358096",
-   "posted": "2026-11-12T01:07:09-05:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:8236508",
-   "company": "Okta",
-   "title": "Staff Software Engineer - Full Stack",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236508",
-   "posted": "2026-10-07T22:57:59-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:okta:7831189",
-   "company": "Okta",
-   "title": "Staff Software Engineer, Identity Administration (Full Stack)",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7831189",
-   "posted": "2026-08-24T01:19:17-04:00",
-   "updated": "2026-12-11T12:37:26-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 7,
+   "skills": [
+    "python",
+    "typescript",
+    "node.js",
+    "react",
+    "next.js",
+    "langchain",
+    "langgraph",
+    "rag",
+    "openai",
+    "bedrock",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9894,6 +9852,11 @@
    "remote": false,
    "places": [
     "APAC"
+   ],
+   "fit": 3,
+   "skills": [
+    "python",
+    "kafka"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9915,6 +9878,12 @@
     "Mumbai",
     "Delhi"
    ],
+   "fit": 4,
+   "skills": [
+    "python",
+    "javascript",
+    "openai"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9935,23 +9904,12 @@
     "Mumbai",
     "Delhi"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "lever:outreach:75b437e3-8c71-4df7-905b-fddf7c68fd19",
-   "company": "Outreach",
-   "title": "Staff Software Engineer (Backend)",
-   "location": "Hyderabad; India",
-   "url": "https://jobs.lever.co/outreach/75b437e3-8c71-4df7-905b-fddf7c68fd19",
-   "posted": "2026-10-19T10:26:32+00:00",
-   "updated": null,
-   "source": "lever",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Hyderabad"
+   "fit": 7,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "openai"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -9969,6 +9927,13 @@
    "level": "Not stated",
    "remote": true,
    "places": [],
+   "fit": 4,
+   "skills": [
+    "kafka",
+    "postgresql",
+    "kubernetes",
+    "aws"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -9985,6 +9950,17 @@
    "level": "Not stated",
    "remote": false,
    "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "typescript",
+    "node.js",
+    "express",
+    "postgresql",
+    "redis",
+    "kubernetes",
+    "aws"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10001,57 +9977,16 @@
    "level": "Not stated",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:plane:d992de0a-dc1f-4db1-8aa0-959edbd21288",
-   "company": "Plane",
-   "title": "Staff Software Engineer, Backend (Python)",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/plane/d992de0a-dc1f-4db1-8aa0-959edbd21288",
-   "posted": "2026-12-09T13:20:48.935+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:purestorage:8143681",
-   "company": "Pure Storage",
-   "title": "Member Of Technical Staff, Portworx - Backend Engineering Lead (Go, Kubernetes)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8143681",
-   "posted": "2026-10-28T02:07:14-04:00",
-   "updated": "2026-11-25T04:39:28-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:purestorage:8276105",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff - Platform Engineering",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8276105",
-   "posted": "2026-10-19T00:53:19-04:00",
-   "updated": "2026-11-01T03:54:00-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 12,
+   "skills": [
+    "python",
+    "node.js",
+    "fastapi",
+    "kafka",
+    "postgresql",
+    "redis",
+    "kubernetes",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10071,59 +10006,9 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:purestorage:8300135",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Backend Engineering (Go, Kubernetes) - Portworx Enterprise",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8300135",
-   "posted": "2026-10-19T03:12:22-04:00",
-   "updated": "2026-11-01T03:54:00-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:purestorage:8418667",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Flash Blade (AI Infrastructure/Systems)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8418667",
-   "posted": "2026-11-30T23:50:15-05:00",
-   "updated": "2026-11-30T23:50:15-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:purestorage:8280658",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Platform Architect",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8280658",
-   "posted": "2026-11-12T05:13:23-05:00",
-   "updated": "2026-11-12T05:13:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 4,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10137,11 +10022,15 @@
    "posted": "2026-10-30T01:33:35-04:00",
    "updated": "2026-11-01T03:54:00-05:00",
    "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
+   "experience": "3+ years",
+   "level": "Mid",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10161,6 +10050,10 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 4,
+   "skills": [
+    "python"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10178,6 +10071,16 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 10,
+   "skills": [
+    "python",
+    "typescript",
+    "next.js",
+    "langgraph",
+    "rag",
+    "bedrock",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10197,6 +10100,16 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 10,
+   "skills": [
+    "python",
+    "typescript",
+    "fastapi",
+    "langgraph",
+    "bedrock",
+    "docker",
+    "aws"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10214,6 +10127,10 @@
    "remote": false,
    "places": [
     "Worldwide"
+   ],
+   "fit": 2,
+   "skills": [
+    "typescript"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10233,166 +10150,8 @@
    "places": [
     "Worldwide"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8318044",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-   "posted": "2026-10-28T00:05:46-04:00",
-   "updated": "2026-12-14T11:24:41-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8318071",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bengaluru, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
-   "posted": "2026-11-25T01:37:05-05:00",
-   "updated": "2026-12-14T11:24:41-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273724",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-   "posted": "2026-10-21T08:35:37-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273717",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
-   "posted": "2026-10-21T08:34:00-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "posted": "2026-10-21T08:26:49-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8273834",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
-   "posted": "2026-10-15T01:43:23-04:00",
-   "updated": "2026-12-14T11:24:40-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:rubrik:8358790",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-   "posted": "2026-11-21T03:44:36-05:00",
-   "updated": "2026-12-14T11:24:42-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:samsara:7266287",
-   "company": "Samsara",
-   "title": "Staff Software Engineer - Platform and Infrastructure",
-   "location": "Bengaluru - BLR1",
-   "url": "https://www.samsara.com/company/careers/roles/7266287?gh_jid=7266287",
-   "posted": "2025-10-28T12:44:53-04:00",
-   "updated": "2026-12-02T10:47:46-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:sardine:2524d206-42cb-4202-8d85-59e47c72d704",
-   "company": "Sardine",
-   "title": "Software Engineer - Backend",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704",
-   "posted": "2026-11-24T12:41:55.573+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
+   "fit": -2,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10410,6 +10169,13 @@
    "remote": false,
    "places": [
     "Delhi"
+   ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "bedrock",
+    "docker",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10430,6 +10196,13 @@
     "Bengaluru",
     "Chennai"
    ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "node.js",
+    "bedrock",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10447,6 +10220,15 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "fastapi",
+    "openai",
+    "postgresql",
+    "redis",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10466,6 +10248,15 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "fastapi",
+    "bedrock",
+    "postgresql",
+    "redis",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10478,11 +10269,17 @@
    "posted": "2026-12-02T05:44:19.775+00:00",
    "updated": null,
    "source": "ashby",
-   "experience": null,
+   "experience": "3-6 years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "typescript",
+    "rag"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10502,6 +10299,15 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 4,
+   "skills": [
+    "python",
+    "fastapi",
+    "bedrock",
+    "postgresql",
+    "redis",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10514,76 +10320,28 @@
    "posted": "2026-12-03T05:07:42-05:00",
    "updated": "2026-12-03T05:07:42-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "3-5 years",
    "level": "Lead+",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:singlestore:7573638",
-   "company": "SingleStore",
-   "title": "Staff Platform Engineer",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/7573638",
-   "posted": "2026-01-29T03:38:44-05:00",
-   "updated": "2026-12-04T14:37:02-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:skyflow:2a996c6c-f3c0-44a9-8aac-14cc77b33fc4",
-   "company": "Skyflow",
-   "title": "Senior Machine Learning Engineer",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/skyflow/2a996c6c-f3c0-44a9-8aac-14cc77b33fc4",
-   "posted": "2026-09-01T13:26:13.338+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:skyflow:41cc8f30-7f14-49bb-9e9a-2ab432e8ba69",
-   "company": "Skyflow",
-   "title": "Senior Site Reliability Engineer/Cloud Platform Engineer",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/skyflow/41cc8f30-7f14-49bb-9e9a-2ab432e8ba69",
-   "posted": "2026-08-25T15:16:54.566+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:starburst:5416975008",
-   "company": "Starburst",
-   "title": "AI Platform Engineer",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/starburst/jobs/5416975008",
-   "posted": "2026-09-17T12:53:26-04:00",
-   "updated": "2026-11-17T16:30:01-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
+   "fit": 11,
+   "skills": [
+    "python",
+    "typescript",
+    "fastapi",
+    "react",
+    "next.js",
+    "langgraph",
+    "rag",
+    "openai",
+    "postgresql",
+    "redis",
+    "docker",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10602,41 +10360,10 @@
    "places": [
     "Worldwide"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:5d09daeb-2d7e-42de-9151-81a1341195c4",
-   "company": "Supabase",
-   "title": "Cloud Platform Engineer",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/5d09daeb-2d7e-42de-9151-81a1341195c4",
-   "posted": "2026-10-09T08:36:35.363+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:6b314e83-6617-49fc-8c73-021ebae9a757",
-   "company": "Supabase",
-   "title": "Platform Engineer - Compute",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/6b314e83-6617-49fc-8c73-021ebae9a757",
-   "posted": "2026-10-13T16:12:05.591+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
+   "fit": 5,
+   "skills": [
+    "python",
+    "postgresql"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10656,113 +10383,12 @@
    "places": [
     "Worldwide"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:6c9de03c-e289-4612-9045-492985d0274b",
-   "company": "Supabase",
-   "title": "Platform Engineer, Edge & Networking",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/6c9de03c-e289-4612-9045-492985d0274b",
-   "posted": "2026-09-14T13:27:23.742+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:0055f731-cffa-4c74-9c00-8abfa579873d",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d",
-   "posted": "2026-11-10T17:43:44.365+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "company": "Supabase",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
-   "posted": "2026-10-31T08:47:34.051+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "company": "Supabase",
-   "title": "Storage Platform Engineer",
-   "location": "Remote, Global",
-   "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "posted": "2026-11-19T12:56:25.990+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:toast:8317320",
-   "company": "Toast",
-   "title": "Senior Software Engineer, Full Stack",
-   "location": "Chennai",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8317320",
-   "posted": "2026-10-26T03:05:59-04:00",
-   "updated": "2026-11-11T03:14:27-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:toast:8345739",
-   "company": "Toast",
-   "title": "Staff Software Engineer, Applied AI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8345739",
-   "posted": "2026-11-06T01:45:30-05:00",
-   "updated": "2026-11-06T01:45:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 4,
+   "skills": [
+    "python",
+    "typescript",
+    "postgresql",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10782,22 +10408,11 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:togetherai:5309323007",
-   "company": "Together AI",
-   "title": "Senior Software Engineer - AI Compute, Together Cloud",
-   "location": "India",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5309323007",
-   "posted": "2026-12-01T12:19:59-05:00",
-   "updated": "2026-12-01T12:19:59-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [],
+   "fit": 5,
+   "skills": [
+    "python",
+    "kubernetes"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10815,6 +10430,11 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10834,38 +10454,11 @@
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:twilio:8258587",
-   "company": "Twilio",
-   "title": "Machine Learning Engineer (L3)",
-   "location": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-   "posted": "2026-10-08T08:35:31-04:00",
-   "updated": "2026-12-14T10:28:55-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:twilio:8258593",
-   "company": "Twilio",
-   "title": "Staff Machine Learning Engineer (L4)",
-   "location": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-   "posted": "2026-10-08T09:04:14-04:00",
-   "updated": "2026-12-14T10:29:18-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": true,
-   "places": [],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10882,59 +10475,12 @@
    "level": "Senior",
    "remote": false,
    "places": [],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:zenoti:7825552003",
-   "company": "Zenoti",
-   "title": "Lead Engineer - Full Stack (AI)",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
-   "posted": "2026-08-07T02:14:55-04:00",
-   "updated": "2026-11-27T05:09:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:zenoti:8004591003",
-   "company": "Zenoti",
-   "title": "Lead Site Reliability Engineer  -   Platform Engineering / SRE",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004591003",
-   "posted": "2026-10-09T07:34:12-04:00",
-   "updated": "2026-11-27T05:09:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:zenoti:8004504003",
-   "company": "Zenoti",
-   "title": "Senior Software Engineer - .NET + AI",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
-   "posted": "2026-09-29T01:40:22-04:00",
-   "updated": "2026-11-27T05:09:30-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Hyderabad"
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript",
+    "node.js",
+    "kubernetes"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10954,6 +10500,14 @@
    "places": [
     "Hyderabad"
    ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "kafka",
+    "docker",
+    "aws",
+    "azure"
+   ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -10966,11 +10520,20 @@
    "posted": "2026-11-11T00:46:18-05:00",
    "updated": "2026-12-14T16:21:56-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "4+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Pune"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "langchain",
+    "langgraph",
+    "rag",
+    "kubernetes",
+    "aws"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -10984,12 +10547,14 @@
    "posted": "2026-11-11T23:21:02-05:00",
    "updated": "2026-12-14T16:21:56-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "3+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
+   "fit": 5,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   },
@@ -11002,29 +10567,18 @@
    "posted": "2026-11-03T22:42:58-05:00",
    "updated": "2026-12-14T16:21:56-05:00",
    "source": "greenhouse",
-   "experience": null,
+   "experience": "3+ years",
    "level": "Senior",
    "remote": false,
    "places": [
     "Bengaluru"
    ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:zscaler:5287171007",
-   "company": "Zscaler",
-   "title": "Staff Software Development Engineer (Backend Dev - C/Linux)",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
-   "posted": "2026-11-18T00:45:25-05:00",
-   "updated": "2026-12-14T16:21:56-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Bengaluru"
+   "fit": 8,
+   "skills": [
+    "langgraph",
+    "redis",
+    "aws",
+    "azure"
    ],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
@@ -11044,6 +10598,8 @@
    "places": [
     "Bengaluru"
    ],
+   "fit": 1,
+   "skills": [],
    "first_seen": "2026-12-14T04:33:05+00:00",
    "new": false
   }
