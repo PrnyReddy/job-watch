@@ -267,6 +267,7 @@
   .pane h2 { margin: 0; font-size: 16.5px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
   .pane h2:focus { outline: 0; }
   .pane .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -6px; }
+  .tag.fresh { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .pane .tag.new { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
   .pane-actions { display: flex; gap: 8px; }
   .pane-actions .btn { padding: 6px 12px; }
@@ -571,6 +572,14 @@ function ago(iso, short) {
   if (m < 14 * 1440) return short ? `${Math.round(m / 1440)}d` : `${Math.round(m / 1440)} days ago`;
   return new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" });
 }
+// "Posted 3 h ago" for jobs under a day old: the first hours after posting matter most.
+// Boards that give only a date (Workday) say "Posted today" instead of a misleading hour count.
+function postedBadge(j) {
+  if (!j.posted) return null;
+  const dateOnly = j.posted.length <= 10, h = (Date.now() - Date.parse(j.posted)) / 36e5;
+  if (dateOnly) return j.posted === new Date().toISOString().slice(0, 10) ? "Posted today" : null;
+  return h < 24 ? `Posted ${ago(j.posted)}` : null;
+}
 function animate(node, frames, opts) { return calm.matches ? null : node.animate(frames, { easing: EASE, ...opts }); }
 function avatar(name) {
   const a = el("span", (name.match(/[A-Za-z0-9]/) || ["?"])[0].toUpperCase(), { className: "ava" });
@@ -764,6 +773,8 @@ function jobRow(j) {
   };
   li.onclick = e => { if (!e.target.closest("a, button")) openPane(j.id); };
   title.append(name);
+  const fresh = postedBadge(j);
+  if (fresh) title.append(el("span", fresh, { className: "tag fresh", title: new Date(j.posted).toLocaleString() }));
   if (j.level !== "Not stated") title.append(el("span", j.level, { className: "tag" }));
   if (j.experience) title.append(el("span", j.experience, { className: "tag" }));
   if (j.remote) title.append(el("span", "Remote", { className: "tag" }));
@@ -1361,7 +1372,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   $("n-all").textContent = d.jobs.length.toLocaleString();
   $("n-channels").textContent = d.jobs.filter(j => j.source === "telegram").length.toLocaleString() || "";
   const hours = (Date.now() - Date.parse(d.generated_at)) / 36e5;
-  $("status").className = `status${hours > 4 ? " stale" : ""}`;  // runs come every 3 hours
+  $("status").className = `status${hours > 2 ? " stale" : ""}`;  // runs come every hour
   $("status").title = new Date(d.generated_at).toLocaleString();
   $("statusMain").textContent = `Updated ${ago(d.generated_at)}`;
   const sub = $("statusSub");

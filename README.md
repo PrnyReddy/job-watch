@@ -4,7 +4,7 @@ Alerts when a company you follow posts a role that matches your filters. It runs
 Actions, with no server, paid API or LLM.
 
 GitHub's own schedule never fired in this repo, so a free cron-job.org job starts the watch
-workflow every 3 hours through `workflow_dispatch`. The portal's **Refresh now** button starts a
+workflow every hour through `workflow_dispatch`. The portal's **Refresh now** button starts a
 run on demand.
 
 **Portal:** [jobs.prny.tech](https://jobs.prny.tech/). It lists every
@@ -104,6 +104,8 @@ about jobs posted after that.
 - **Export:** download the list on screen, with its filters, as CSV or JSON.
 - **Best fit:** the default sort adds freshness to the fit score: +2 for jobs posted in the last
   3 days, -3 for jobs posted more than 30 days ago.
+- **Posted badge:** jobs posted in the last 24 hours say so in the list ("Posted 3 h ago"), since
+  the first hours after posting get the most callbacks.
 - **Date:** filter to jobs posted in the last 3 or 7 days, or new since your last visit (jobs first
   seen after the data you last had open; a dot marks them).
 - **One row per role:** the same company and title posted more than once (other cities, boards or
