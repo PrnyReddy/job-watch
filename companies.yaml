@@ -220,6 +220,34 @@ companies:
   - {name: Zscaler, ats: greenhouse, token: zscaler}
   - {name: "Postman", ats: workday, token: "postman.wd108/careers"}
   - {name: "AIVOX", ats: zoho, token: "aivox.zohorecruit.com"}
+  # Large employers' India centres on Workday, each with 10+ India software openings (added Dec 15)
+  - {name: "Walmart Global Tech", ats: workday, token: "walmart.wd504/WalmartExternal"}
+  - {name: "Wells Fargo", ats: workday, token: "wf.wd1/WellsFargoJobs"}
+  - {name: "Morgan Stanley", ats: workday, token: "ms.wd5/External"}
+  - {name: "Lloyds Technology Centre", ats: workday, token: "lbg.wd3/Lloyds_Technology_Centre"}
+  - {name: "LPL Financial", ats: workday, token: "lplfinancial.wd1/India_Ext"}
+  - {name: "Amgen", ats: workday, token: "amgen.wd1/Careers"}
+  - {name: "Applied Materials", ats: workday, token: "amat.wd1/External"}
+  - {name: "Chevron", ats: workday, token: "chevron.wd5/jobs"}
+  - {name: "Novartis", ats: workday, token: "novartis.wd3/Novartis_Careers"}
+  - {name: "Bristol Myers Squibb", ats: workday, token: "bristolmyerssquibb.wd5/BMS"}
+  - {name: "Caterpillar", ats: workday, token: "cat.wd5/CaterpillarCareers"}
+  - {name: "Fiserv", ats: workday, token: "fiserv.wd5/EXT"}
+  - {name: "GE HealthCare", ats: workday, token: "gehc.wd5/GEHC_ExternalSite"}
+  - {name: "GE Vernova", ats: workday, token: "gevernova.wd5/Vernova_ExternalSite"}
+  - {name: "S&P Global", ats: workday, token: "spgi.wd5/SPGI_Careers"}
+  - {name: "Gartner", ats: workday, token: "gartner.wd5/EXT"}
+  - {name: "Broadridge", ats: workday, token: "broadridge.wd5/Careers"}
+  - {name: "FIS", ats: workday, token: "fis.wd5/SearchJobs"}
+  - {name: "Equifax", ats: workday, token: "equifax.wd5/External"}
+  - {name: "Cardinal Health", ats: workday, token: "cardinalhealth.wd1/EXT"}
+  - {name: "LSEG", ats: workday, token: "lseg.wd3/Careers"}
+  - {name: "Blue Yonder", ats: workday, token: "jda.wd5/JDA_Careers"}
+  - {name: "Wolters Kluwer", ats: workday, token: "wk.wd3/External"}
+  - {name: "NCR", ats: workday, token: "ncr.wd1/ext_apac"}
+  - {name: "Bentley Systems", ats: workday, token: "bentleysystems.wd5/bentley"}
+  - {name: "Allegion", ats: workday, token: "allegion.wd5/careers"}
+  - {name: "Bank of America (India)", ats: workday, token: "ghr.wd1/lateral-ba_continuum"}
   # Indian startups with public boards and India openings (added Dec 15)
   - {name: Unacademy, ats: smartrecruiters, token: unacademy}
   - {name: Zluri, ats: keka, token: zluri}
