@@ -657,3 +657,33 @@ def test_plain_software_titles_in_off_profile_stacks_out(filters, title, ok):
 def title_ok_(title, f):
     from job_watch.watch import title_ok
     return title_ok({"title": title}, f)
+
+
+# Telegram alerts: only top, fresh new matches
+
+def test_alert_worthy_needs_fit_and_freshness(filters):
+    from datetime import datetime, timezone
+    from job_watch.watch import alert_worthy
+    now = datetime(2026, 12, 15, 12, tzinfo=timezone.utc)
+    good = {"fit": 10, "posted": "2026-12-15T06:00:00+00:00"}
+    assert alert_worthy(good, filters, now)
+    assert not alert_worthy({**good, "fit": 5}, filters, now)
+    assert not alert_worthy({**good, "posted": "2026-12-13T06:00:00+00:00"}, filters, now)
+    assert alert_worthy({**good, "posted": "2026-12-15"}, filters, now)  # Workday gives only a date
+    assert not alert_worthy({"fit": 10}, filters, now)
+
+
+def test_run_sends_only_alert_worthy_matches(repo, monkeypatch):
+    sent = []
+    monkeypatch.setattr(watch, "send_telegram", lambda jobs, *a, **k: sent.append((jobs, k.get("header"))))
+    env = {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "c"}
+    run(repo, fixture_fetcher(), env=env)
+    now = watch.datetime.now(watch.timezone.utc).isoformat()
+    fresh = {**job("GenAI Backend Engineer, Python", "Bengaluru, India", id="greenhouse:anthropic:50"), "posted": now,
+             "desc": "Python, LangChain, RAG, FastAPI"}
+    stale = {**fresh, "id": "greenhouse:anthropic:51", "title": "AI Engineer", "posted": "2020-01-01T00:00:00+00:00"}
+    run(repo, fixture_fetcher({"anthropic": [fresh, stale]}), env=env)
+    assert [[j["id"] for j in jobs] for jobs, _ in sent] == [["greenhouse:anthropic:50"]]
+    sent.clear()
+    run(repo, fixture_fetcher({"anthropic": [fresh, stale]}), env={**env, "ALERT_TEST": "true"})
+    assert len(sent) == 1 and sent[0][1].startswith("job-watch alerts work")

@@ -44,6 +44,8 @@ def compile_filters(cfg):
     fit = cfg.get("fit") or {}
     return {
         "max_years": (cfg.get("experience") or {}).get("max_years"),
+        "alert_min_fit": (cfg.get("alerts") or {}).get("min_fit", 8),
+        "alert_max_age_h": (cfg.get("alerts") or {}).get("max_age_hours", 24),
         "fit_title": _terms(fit.get("title")), "fit_skills": _terms(fit.get("skills")), "fit_avoid": _terms(fit.get("avoid")),
         "include": _rx(cfg["title"]["include"]),
         "require": _rx(cfg["title"].get("require_any")),
@@ -165,9 +167,29 @@ def snapshot(jobs, new_ids, prev, failed_keys, now):
     return sorted(out, key=lambda m: m["first_seen"], reverse=True)  # newest first, then company A-Z
 
 
-def send_telegram(new_matches, token, chat_id):
-    lines = [f"{j['company']}: {j['title']} ({j['location']})\n{j['url']}" for j in new_matches]
-    chunks, cur = [], f"{len(new_matches)} new matching job(s)"
+def alert_worthy(job, f, now):
+    """A new match good and fresh enough to ping about: fit at least alerts.min_fit, posted within alerts.max_age_hours."""
+    if job.get("fit", 0) < f["alert_min_fit"] or not job.get("posted"):
+        return False
+    posted = datetime.fromisoformat(job["posted"] if "T" in job["posted"] else job["posted"] + "T00:00:00+00:00")
+    if posted.tzinfo is None:
+        posted = posted.replace(tzinfo=timezone.utc)
+    return now - posted <= timedelta(hours=f["alert_max_age_h"])
+
+
+def _alert_line(j, now):
+    posted = j.get("posted") or ""
+    hours = (now - datetime.fromisoformat(posted if "T" in posted else posted + "T00:00:00+00:00")).total_seconds() / 3600 if posted else None
+    when = "posted today" if posted and "T" not in posted else f"posted {max(round(hours), 1)} h ago" if hours is not None else ""
+    skills = ", ".join(j.get("skills") or [])[:80]
+    meta = " · ".join(x for x in (j.get("location") or "", j.get("experience") or "", when, skills and f"fit: {skills}") if x)
+    return f"{j['company']}: {j['title']}\n{meta}\n{j['url']}"
+
+
+def send_telegram(new_matches, token, chat_id, header=None, now=None):
+    now = now or datetime.now(timezone.utc)
+    lines = [_alert_line(j, now) for j in new_matches]
+    chunks, cur = [], header or f"{len(new_matches)} new job(s) worth applying to now"
     for line in lines:
         if len(cur) + len(line) + 2 > TELEGRAM_LIMIT:
             chunks.append(cur)
@@ -324,8 +346,15 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
         json.dumps(now), json.dumps(stats), json.dumps(failed), json.dumps(list(suggest.values()), ensure_ascii=False),
         ",\n".join(json.dumps(j, ensure_ascii=False) for j in in_locations)))
 
-    if new_matches and env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
-        send_telegram(new_matches, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"])
+    if env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
+        token, chat = env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"]
+        clock = datetime.fromisoformat(now)
+        top = [j for j in new_matches if alert_worthy(j, filters, clock)]
+        if env.get("ALERT_TEST") == "true":
+            send_telegram(top[:3], token, chat, header=f"job-watch alerts work. You'll get new matches with fit "
+                          f"{filters['alert_min_fit']}+ posted in the last {filters['alert_max_age_h']} h.", now=clock)
+        elif top:
+            send_telegram(top, token, chat, now=clock)
 
     summary = ", ".join(f"{k} {v}" for k, v in stats.items())
     print(summary)

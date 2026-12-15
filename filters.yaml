@@ -129,6 +129,12 @@ fit:
     - plc
     - mainframe
 
+# Telegram alerts go out only for new matches this good and this fresh, so each one is worth
+# acting on right away. Everything else is in the portal.
+alerts:
+  min_fit: 8
+  max_age_hours: 24
+
 location:
   # The location text must contain one of these. Lever's country code and Ashby's
   # address country are added to the location text, so "India" covers most boards.

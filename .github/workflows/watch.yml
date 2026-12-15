@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "23 * * * *"  # hourly, off the top of the hour when GitHub's scheduler is busiest
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: Send a test Telegram message
+        type: boolean
+        default: false
   push:  # run right away when you add a company or change a filter
     branches: [main]
     paths: [companies.yaml, filters.yaml]
@@ -32,6 +37,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_TEST: ${{ inputs.test_alert }}
       - name: Commit state
         run: |
           git config user.name "github-actions[bot]"

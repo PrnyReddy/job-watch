@@ -79,8 +79,10 @@ alerts list the best fits first, and the portal's "Best fit" sort shows why each
 ## Alerts
 
 - **Portal (default).** New jobs carry a dot, and the Date menu filters to "New since my last visit".
-- **Telegram (optional).** Create a bot with [@BotFather](https://t.me/BotFather), then set two
-  secrets. Each command prompts for the value:
+- **Telegram (optional).** Pings only for new matches worth applying to right away: fit score
+  `alerts.min_fit` or more, posted in the last `alerts.max_age_hours` (`filters.yaml`). Create a
+  bot with [@BotFather](https://t.me/BotFather), then set two secrets. Each command prompts for
+  the value:
 
   ```bash
   gh secret set TELEGRAM_BOT_TOKEN -R <you>/job-watch
@@ -89,6 +91,8 @@ alerts list the best fits first, and the portal's "Best fit" sort shows why each
   ```bash
   gh secret set TELEGRAM_CHAT_ID -R <you>/job-watch
   ```
+
+  To check it, run the watch workflow by hand with "Send a test Telegram message" ticked.
 
 The first time a board is fetched, its existing jobs are recorded without an alert. You only hear
 about jobs posted after that.
