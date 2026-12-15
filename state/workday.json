@@ -9,6 +9,16 @@
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
  },
+ "workday:allegion.wd5/careers": {
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-15T21:46:05+00:00",
+  "ok": "2026-12-15T21:46:05+00:00",
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:amat.wd1/External": {
   "tried": "2026-12-15T21:34:26+00:00"
  },
@@ -44,6 +54,9 @@
   "full": "2026-12-15T20:19:23+00:00",
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:bentleysystems.wd5/bentley": {
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:blackrock.wd1/BlackRock_Professional": {
   "facets": {
@@ -81,6 +94,16 @@
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
  },
+ "workday:broadridge.wd5/Careers": {
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-15T21:46:05+00:00",
+  "ok": "2026-12-15T21:46:05+00:00",
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:cadence.wd1/External_Careers": {
   "facets": {
    "Location_Country": [
@@ -90,6 +113,9 @@
   "full": "2026-12-15T20:19:23+00:00",
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:cardinalhealth.wd1/EXT": {
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:cat.wd5/CaterpillarCareers": {
   "tried": "2026-12-15T21:34:26+00:00"
@@ -163,9 +189,12 @@
   "ok": "2026-12-15T21:42:07+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
  },
+ "workday:equifax.wd5/External": {
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:equinix.wd1/External": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T20:16:44+00:00"
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:expedia.wd108/search": {
   "facets": {
@@ -188,6 +217,23 @@
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
  },
+ "workday:fis.wd5/SearchJobs": {
+  "facets": {
+   "locations": [
+    "a2088ec533f41026992d77049749a891",
+    "a2088ec533f41026992e5a04dbb3a995",
+    "a2088ec533f41026992e481e6765a97c",
+    "bbc5678ae20c0100b02e92a2fe4b0000",
+    "a2088ec533f41026992e20cf8ae5a945",
+    "191f7c57cf8c1001bb496d0089360000",
+    "f3837ff2985c015f5cf3d7635118d0a2",
+    "a2088ec533f41026992fbf03338faaad"
+   ]
+  },
+  "full": "2026-12-15T21:46:05+00:00",
+  "ok": "2026-12-15T21:46:05+00:00",
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:fiserv.wd5/EXT": {
   "facets": {
    "locations": [
@@ -202,19 +248,32 @@
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
  },
+ "workday:gartner.wd5/EXT": {
+  "facets": {
+   "locationCountry": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-15T21:46:05+00:00",
+  "ok": "2026-12-15T21:46:05+00:00",
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:gehc.wd5/GEHC_ExternalSite": {
   "tried": "2026-12-15T21:34:26+00:00"
  },
  "workday:gevernova.wd5/Vernova_ExternalSite": {
   "tried": "2026-12-15T21:34:26+00:00"
  },
+ "workday:ghr.wd1/lateral-ba_continuum": {
+  "tried": "2026-12-15T21:46:05+00:00"
+ },
  "workday:hp.wd5/ExternalCareerSite": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T20:17:36+00:00"
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:hpe.wd5/Jobsathpe": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T20:17:36+00:00"
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:intel.wd1/External": {
   "facets": {
@@ -226,6 +285,16 @@
   "full": "2026-12-15T20:17:36+00:00",
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:jda.wd5/JDA_Careers": {
+  "facets": {
+   "locationCountry": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-15T21:46:05+00:00",
+  "ok": "2026-12-15T21:46:05+00:00",
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:kla.wd1/Search": {
   "facets": {
@@ -242,7 +311,7 @@
  },
  "workday:lowes.wd5/LWS_External_CS": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T20:17:36+00:00"
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:lplfinancial.wd1/India_Ext": {
   "facets": {
@@ -253,6 +322,9 @@
   "full": "2026-12-15T21:34:26+00:00",
   "ok": "2026-12-15T21:34:26+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:lseg.wd3/Careers": {
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:marvell.wd1/MarvellCareers": {
   "ok": "2026-12-14T18:00:13+00:00",
@@ -317,6 +389,9 @@
   "full": "2026-12-15T20:19:23+00:00",
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:ncr.wd1/ext_apac": {
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:nike.wd1/nke": {
   "facets": {
@@ -531,6 +606,9 @@
   "full": "2026-12-15T21:34:26+00:00",
   "ok": "2026-12-15T21:43:14+00:00",
   "tried": "2026-12-15T21:43:14+00:00"
+ },
+ "workday:wk.wd3/External": {
+  "tried": "2026-12-15T21:46:05+00:00"
  },
  "workday:workday.wd5/Workday": {
   "facets": {
