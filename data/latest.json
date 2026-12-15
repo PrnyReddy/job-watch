@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T04:00:22+00:00",
+ "generated_at": "2026-12-15T07:00:23+00:00",
  "stats": {
   "boards": 227,
   "boards_ok": 185,
   "boards_failed": 42,
   "boards_seeded": 0,
-  "jobs_seen": 25865,
-  "matches": 688,
-  "new_matches": 0,
-  "jobs_in_locations": 8862
+  "jobs_seen": 25870,
+  "matches": 683,
+  "new_matches": 3,
+  "jobs_in_locations": 8868
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -55,6 +55,74 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "smartrecruiters:BoschGroup:744000167088911",
+   "company": "Bosch",
+   "title": "Application SW Developer (Model-based) for Steering Platform",
+   "location": "coimbatore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167088911",
+   "posted": "2026-12-15T05:59:07.159Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Coimbatore"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T07:00:23+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+   "company": "Outsourced Pro Global",
+   "title": "Full-Stack AI Engineer (React + NestJS) - INDIA",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india?utm_source=api",
+   "posted": "2026-12-15T03:31:06+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": "3-5 years",
+   "via": "https://himalayas.app/companies/outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
+   "level": "Mid",
+   "remote": true,
+   "places": [],
+   "fit": 14,
+   "skills": [
+    "typescript",
+    "node.js",
+    "express",
+    "react",
+    "next.js",
+    "rag",
+    "postgresql",
+    "docker"
+   ],
+   "first_seen": "2026-12-15T07:00:23+00:00",
+   "new": true
+  },
+  {
+   "id": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
+   "company": "Razorpay",
+   "title": "Lead Software Development Engineer",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
+   "posted": "2026-10-23T06:21:53-04:00",
+   "updated": "2026-12-15T01:53:02-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T07:00:23+00:00",
+   "new": true
+  },
   {
    "id": "keka:10decoders:141382",
    "company": "10decoders",
@@ -680,31 +748,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:bitwarden:7886272003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer",
-   "location": "Noida",
-   "url": "https://bitwarden.com/careers/7886272003/?gh_jid=7886272003",
-   "posted": "2026-09-21T01:25:48-04:00",
-   "updated": "2026-12-14T08:05:03-05:00",
-   "source": "greenhouse",
-   "experience": "4-8 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Noida"
-   ],
-   "fit": 6,
-   "skills": [
-    "typescript",
-    "javascript",
-    "node.js",
-    "docker"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:bitwarden:7896907003",
    "company": "Bitwarden",
    "title": "Senior Software Engineer (Web Platforms)",
@@ -765,29 +808,6 @@
    "fit": 3,
    "skills": [
     "typescript"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:bitwarden:8196573003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer - Rust & Typescript",
-   "location": "Noida",
-   "url": "https://bitwarden.com/careers/8196573003/?gh_jid=8196573003",
-   "posted": "2026-11-11T00:09:04-05:00",
-   "updated": "2026-11-13T07:37:33-05:00",
-   "source": "greenhouse",
-   "experience": "4-6+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Noida"
-   ],
-   "fit": 4,
-   "skills": [
-    "typescript",
-    "node.js"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -3156,27 +3176,6 @@
    "new": false
   },
   {
-   "id": "ashby:mindbody:ee47e3f4-2fec-4c37-a028-159537038d00",
-   "company": "Mindbody",
-   "title": "Software Engineer I",
-   "location": "India",
-   "url": "https://jobs.ashbyhq.com/mindbody/ee47e3f4-2fec-4c37-a028-159537038d00",
-   "posted": "2026-12-07T08:06:10.008+00:00",
-   "updated": null,
-   "source": "ashby",
-   "experience": "2-4 years",
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 4,
-   "skills": [
-    "langchain",
-    "rag"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "lever:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
    "company": "Mindtickle",
    "title": "SDE-III",
@@ -5434,27 +5433,6 @@
    "new": false
   },
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:evb/jobs/sr-full-stack-software-engineer",
-   "company": "EVB",
-   "title": "Sr. Full-Stack Software Engineer",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer?utm_source=api",
-   "posted": "2026-11-19T16:43:03+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/evb/jobs/sr-full-stack-software-engineer",
-   "level": "Senior",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 1,
-   "skills": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:evs-inc/jobs/ai-solutions-engineer",
    "company": "EVS, Inc.",
    "title": "AI Solutions Engineer",
@@ -7571,26 +7549,6 @@
    "skills": [
     "python"
    ],
-   "first_seen": "2026-12-14T18:37:35+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:impactanalytics:41977",
-   "company": "Impact Analytics",
-   "title": "Software Engineer - Backend",
-   "location": "Bengaluru; India",
-   "url": "https://impactanalytics.keka.com/careers/jobdetails/41977",
-   "posted": "2026-12-11T12:27:16.583Z",
-   "updated": null,
-   "source": "keka",
-   "experience": "1-3 years",
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [],
    "first_seen": "2026-12-14T18:37:35+00:00",
    "new": false
   },
@@ -12409,28 +12367,6 @@
    "new": false
   },
   {
-   "id": "smartrecruiters:NielsenIQ:744000166892229",
-   "company": "NielsenIQ",
-   "title": "Data Scientist (ML models, Python, Statistics)",
-   "location": "Pune, MH, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166892229",
-   "posted": "2026-12-14T08:34:24.063Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
-   "fit": 7,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-14T16:53:21+00:00",
-   "new": false
-  },
-  {
    "company": "Expedia Group",
    "experience": null,
    "id": "workday:expedia.wd108/search:R-111412",
@@ -12734,46 +12670,6 @@
     "Bengaluru"
    ],
    "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000163963058",
-   "company": "Bosch",
-   "title": "Generative AI & Agent Systems Engineer",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963058",
-   "posted": "2026-11-27T05:22:10.367Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 6,
-   "skills": [],
-   "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000163962938",
-   "company": "Bosch",
-   "title": "Generative AI & Agent Systems Engineer",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163962938",
-   "posted": "2026-11-27T05:21:06.595Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 6,
    "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
