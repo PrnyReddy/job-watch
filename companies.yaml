@@ -206,7 +206,7 @@ companies:
   - {name: Turno, ats: keka, token: turno}
   - {name: Twilio, ats: greenhouse, token: twilio}
   - {name: Vercel, ats: greenhouse, token: vercel}
-  - {name: Visa, ats: workday, token: "visa.wd5/Visa_Early_Careers"}
+  - {name: Visa, ats: workday, token: "visa.wd5/Visa"}
   - {name: Western Digital, ats: smartrecruiters, token: WesternDigital}
   - {name: Wise, ats: smartrecruiters, token: Wise}
   - {name: Workday, ats: workday, token: workday.wd5/Workday}
