@@ -17176,7 +17176,8 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/full-stack-engineer-china",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/mobile-engineer-apac",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/senior-back-end-engineer-python",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:rustlabs/jobs/ai-red-teaming-research-task-author-web-research-usd-60-task",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sailpoint/jobs/ai-and-salesforce-engineer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sailpoint/jobs/salesforce-and-ai-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/fullstack-developer-ii-software-c-react",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/senior-developer-software",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:smart-working/jobs/senior-ml-engineer-remote-full-time-hr231",
@@ -17202,7 +17203,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/solutions-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tjx/jobs/senior-engineer-net-full-stack",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tjx/jobs/senior-engineer-net-full-stack-6187122900",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:twilio/jobs/senior-manager-software-engineering-l5-6496586973",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-data-scientist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-machine-learning-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/senior-data-scientist",
@@ -20466,7 +20466,6 @@
   "smartrecruiters:BoschGroup:744000151670229",
   "smartrecruiters:BoschGroup:744000151721035",
   "smartrecruiters:BoschGroup:744000151754459",
-  "smartrecruiters:BoschGroup:744000151756059",
   "smartrecruiters:BoschGroup:744000151757009",
   "smartrecruiters:BoschGroup:744000151763919",
   "smartrecruiters:BoschGroup:744000151816009",
@@ -23607,7 +23606,9 @@
   "smartrecruiters:BoschGroup:744000167078669",
   "smartrecruiters:BoschGroup:744000167078975",
   "smartrecruiters:BoschGroup:744000167079429",
-  "smartrecruiters:BoschGroup:744000167080639"
+  "smartrecruiters:BoschGroup:744000167080729",
+  "smartrecruiters:BoschGroup:744000167080769",
+  "smartrecruiters:BoschGroup:744000167080919"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -26041,7 +26042,6 @@
   "telegram:getjobss:8446"
  ],
  "telegram:gocareers": [
-  "telegram:gocareers:11802",
   "telegram:gocareers:11803",
   "telegram:gocareers:11805",
   "telegram:gocareers:11806",
@@ -26078,7 +26078,8 @@
   "telegram:gocareers:11837",
   "telegram:gocareers:11839",
   "telegram:gocareers:11840",
-  "telegram:gocareers:11841"
+  "telegram:gocareers:11841",
+  "telegram:gocareers:11842"
  ],
  "telegram:itreferral_jobs": [
   "telegram:itreferral_jobs:11530",
