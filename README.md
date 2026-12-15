@@ -3,7 +3,7 @@
 Hourly alerts when a company you follow posts a role that matches your filters. It runs free on
 GitHub Actions, with no server, paid API or LLM.
 
-**Portal:** [prnyreddy.github.io/job-watch](https://prnyreddy.github.io/job-watch/). It lists every
+**Portal:** [jobs.prny.tech](https://jobs.prny.tech/). It lists every
 open job in your locations, with filters and an application tracker.
 
 ## Sources

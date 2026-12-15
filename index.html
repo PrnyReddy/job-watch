@@ -479,8 +479,9 @@
 <script>
 "use strict";
 // On GitHub Pages, read the data straight from the branch, so the page is current after every run.
-const onPages = location.hostname.endsWith(".github.io");
-const REPO = onPages ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}` : null;
+// On GitHub Pages (its own address or the custom domain in CNAME), read live data from the repo; locally, the checked-out file.
+const REPO = location.hostname.endsWith(".github.io") ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}`
+  : location.hostname === "jobs.prny.tech" ? "PrnyReddy/job-watch" : null;
 const SRC = REPO ? `https://raw.githubusercontent.com/${REPO}/main/data/jobs.json` : "data/jobs.json";
 const STORE = "job-watch:tracker:v1", PREFS = "job-watch:filters:v2";
 const STATUSES = ["Saved", "Applied", "Interviewing", "Offer", "Rejected", "Withdrawn"];
