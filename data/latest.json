@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T02:11:52+00:00",
+ "generated_at": "2026-12-15T02:32:04+00:00",
  "stats": {
   "boards": 214,
-  "boards_ok": 171,
-  "boards_failed": 43,
-  "boards_seeded": 0,
-  "jobs_seen": 25507,
-  "matches": 494,
+  "boards_ok": 172,
+  "boards_failed": 42,
+  "boards_seeded": 1,
+  "jobs_seen": 25610,
+  "matches": 510,
   "new_matches": 0,
-  "jobs_in_locations": 8604
+  "jobs_in_locations": 8697
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -22,7 +22,7 @@
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
@@ -49,13 +49,357 @@
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "HTTPError: 429",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:visa.wd5/Visa:REF091214W",
+   "company": "Visa",
+   "title": "Data platform Engineer- Java, Scala ,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -4,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF090566W",
+   "company": "Visa",
+   "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 7,
+   "skills": [
+    "python",
+    "react"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF091451W-1",
+   "company": "Visa",
+   "title": "Software Engineer - Sr. Consultant level (10 - 13 years of exp in Python, strong GenAI solution development, Azure OpenAI, Azure AI Foundry, Azure AI Search)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1",
+   "posted": "2026-12-12",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 10,
+   "skills": [
+    "python",
+    "openai",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF091301W-1",
+   "company": "Visa",
+   "title": "Software Engineer - Sr. Consultant level (10+ Yrs, AI, Java/Python, RAG)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF072167W",
+   "company": "Visa",
+   "title": "Sr. Consultant Software Engineer (Java Backend + Gen AI/LLM)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level-4_REF072167W",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF089928W",
+   "company": "Visa",
+   "title": "Sr. Data Engineer-Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,AI exposure,Data Engineering-3+yrs",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer-Hadoop-Hive-Spark-Trino--Star-Rocks--Clickhouse-Data-engineering-3-yrs-AI-exposure_REF089928W",
+   "posted": "2026-11-28",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF088732W",
+   "company": "Visa",
+   "title": "Sr. ML Engineer",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-ML-Engineer_REF088732W",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF089273W-1",
+   "company": "Visa",
+   "title": "Sr. SW Engineer (3 - 5 years of exp in Python, AI & Agentic Automation)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer--3---5-years-of-exp-in-Python--AI---Agentic-Automation-_REF089273W-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF083019W",
+   "company": "Visa",
+   "title": "Sr. SW Engineer (3-5 yrs of experience in Python and GenAI Automation Development & basic Windows and MacOS knowledge)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer---Agentic-Developer--Java-Python--3-5-yrs-of-experience-_REF083019W",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF083128W",
+   "company": "Visa",
+   "title": "Sr. Software Engineer (3 - 5 years of experience in Python, JavaScript, Gen AI, SAP Ariba / Oracle EBS)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "javascript"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF088348W",
+   "company": "Visa",
+   "title": "Sr. Systems Engineer - Linux, Python, Kbs, Containers, On-Prem, Platform Engineering",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Systems-Engineer_REF088348W",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF089058W",
+   "company": "Visa",
+   "title": "Staff Data Platform Engineer",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Data-Engineer_REF089058W",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF087358W-1",
+   "company": "Visa",
+   "title": "Staff Data Platform Engineer (AWS, Databricks, Azure, IaC, Solution Architect, Devops, Java/Python, 6 - 10 Years)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Data-Platform-Engineer--AWS--Databricks--Azure--IaC--Solution-Architect--Java-Python--6---10-Years-_REF087358W-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [
+    "python",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF090806W",
+   "company": "Visa",
+   "title": "Staff ML Engineer",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-ML-Engineer_REF090806W",
+   "posted": "2026-12-05",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF087081W-1",
+   "company": "Visa",
+   "title": "Staff SW Engineer (8+ yrs - .Net/Java/Python, AI Development)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-SW-Engineer--10-12-years--exp---Net-Core---Java---Python--RAG--MCP-_REF087081W-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -3,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF090926W",
+   "company": "Visa",
+   "title": "Staff Software Engineer (7+ years, Java, GenAI)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Software-Engineer--7--years--Java--GenAI-_REF090926W",
+   "posted": "2026-12-04",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -3,
+   "skills": [],
+   "first_seen": "2026-12-15T02:32:04+00:00",
+   "new": false
+  },
   {
    "id": "keka:linearloop:124727",
    "company": "Linear Loop",

@@ -116,6 +116,15 @@
  "workday:thomsonreuters.wd5/External_Career_Site": {
   "ok": "2026-12-14T18:00:13+00:00"
  },
+ "workday:visa.wd5/Visa": {
+  "facets": {
+   "locationCountry": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-15T02:32:04+00:00",
+  "ok": "2026-12-15T02:32:04+00:00"
+ },
  "workday:visa.wd5/Visa_Early_Careers": {
   "ok": "2026-12-14T22:45:55+00:00"
  },
