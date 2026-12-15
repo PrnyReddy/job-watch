@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T13:00:23+00:00",
+ "generated_at": "2026-12-15T16:00:30+00:00",
  "stats": {
   "boards": 227,
-  "boards_ok": 183,
-  "boards_failed": 44,
+  "boards_ok": 185,
+  "boards_failed": 42,
   "boards_seeded": 0,
-  "jobs_seen": 25687,
-  "matches": 689,
-  "new_matches": 10,
-  "jobs_in_locations": 8866
+  "jobs_seen": 25818,
+  "matches": 690,
+  "new_matches": 2,
+  "jobs_in_locations": 8875
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -22,7 +22,7 @@
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
@@ -49,14 +49,85 @@
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "HTTPError: 429",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
-  "lever:zeta": "TimeoutError: The read operation timed out",
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "telegram:itreferral_jobs:11602",
+   "company": "Accenture Services Pvt Ltd",
+   "title": "Custom Software Engineer",
+   "location": "Gurgaon",
+   "url": "https://www.linkedin.com/jobs/view/4496967423/",
+   "posted": "2026-12-15T13:30:59+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "itreferral_jobs",
+   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Custom Software Engineer\n\ud83c\udfe2 Company: Accenture Services Pvt Ltd\n\ud83d\udccd Location: Gurgaon\n\nBuild tailored software solutions and make an impact at a global tech leader! \ud83d\ude80\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4496967423/\n\n#ITJobs #SoftwareEngineer #Hiring #TechCareers #Gurgaon #JobAlert #DeveloperJobs\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\ude80 Microsoft Hiring via AccioJob!\n\ud83d\udd39 Freshers & experienced can apply\n\ud83d\udc49 Apply: https://go.acciojob.com/URSste",
+   "post": "https://t.me/itreferral_jobs/11602",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T16:00:30+00:00",
+   "new": true
+  },
+  {
+   "id": "greenhouse:canonical:2804965",
+   "company": "Canonical",
+   "title": "Web Developer",
+   "location": "Home based - Worldwide",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/2804965",
+   "posted": "2021-03-05T12:03:58-05:00",
+   "updated": "2026-12-15T10:10:23-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-15T16:00:30+00:00",
+   "new": false
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112",
+   "company": "Tether Operations Limited",
+   "title": "AI Research Engineer (Multi-Modal Agents)",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112?utm_source=api",
+   "posted": "2026-11-28T00:07:12+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112",
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 9,
+   "skills": [
+    "python",
+    "node.js",
+    "bedrock"
+   ],
+   "first_seen": "2026-12-15T16:00:30+00:00",
+   "new": true
+  },
   {
    "id": "smartrecruiters:BoschGroup:744000167187116",
    "company": "Bosch",
@@ -75,7 +146,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:BoschGroup:744000167185446",
@@ -95,7 +166,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:BoschGroup:744000167124319",
@@ -115,7 +186,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:BoschGroup:744000167201704",
@@ -135,7 +206,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:evb/jobs/sr-full-stack-software-engineer",
@@ -156,7 +227,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:gokwik:173718",
@@ -176,7 +247,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:itreferral_jobs:11596",
@@ -200,7 +271,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:NielsenIQ:744000167136386",
@@ -220,7 +291,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:NielsenIQ:744000167128400",
@@ -238,7 +309,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:techdome:174142",
@@ -258,7 +329,7 @@
    "fit": 5,
    "skills": [],
    "first_seen": "2026-12-15T13:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:itreferral_jobs:11590",
@@ -1213,29 +1284,6 @@
    ],
    "fit": -2,
    "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:bitwarden:7896465003",
-   "company": "Bitwarden",
-   "title": "Senior Software Engineer - Rust",
-   "location": "Noida, Delhi NCR",
-   "url": "https://bitwarden.com/careers/7896465003/?gh_jid=7896465003",
-   "posted": "2026-08-18T18:46:00-04:00",
-   "updated": "2026-11-13T07:37:33-05:00",
-   "source": "greenhouse",
-   "experience": "4-6+ years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Noida",
-    "Delhi"
-   ],
-   "fit": 3,
-   "skills": [
-    "typescript"
-   ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
@@ -2774,29 +2822,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -2817,6 +2842,29 @@
     "docker",
     "kubernetes",
     "aws"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -3520,30 +3568,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -3566,6 +3590,30 @@
     "mongodb",
     "docker",
     "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
     "aws",
     "azure"
    ],
@@ -6067,29 +6115,6 @@
     "Worldwide"
    ],
    "fit": 6,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/ai-trainer-ml-engineering",
-   "company": "micro1",
-   "title": "AI Trainer (ML Engineering)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api",
-   "posted": "2026-12-14T13:00:10+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 7,
    "skills": [
     "python"
    ],
