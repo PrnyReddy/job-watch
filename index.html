@@ -1311,7 +1311,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   $("n-all").textContent = d.jobs.length.toLocaleString();
   $("n-channels").textContent = d.jobs.filter(j => j.source === "telegram").length.toLocaleString() || "";
   const hours = (Date.now() - Date.parse(d.generated_at)) / 36e5;
-  $("status").className = `status${hours > 3 ? " stale" : ""}`;
+  $("status").className = `status${hours > 4 ? " stale" : ""}`;  // runs come every 3 hours
   $("status").title = new Date(d.generated_at).toLocaleString();
   $("statusMain").textContent = `Updated ${ago(d.generated_at)}`;
   const sub = $("statusSub");
