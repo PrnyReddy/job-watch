@@ -1,0 +1,11 @@
+# Temporary: checks whether GitHub's scheduler starts any scheduled run in this repo. Delete once answered.
+name: schedule probe
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "scheduled run fired at $(date -u)"
