@@ -24,7 +24,8 @@ from job_watch import sources
 from job_watch.sources import fetch, resolve
 
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
-WORKDAY_MAX_429 = 3  # 429s in a row that end Workday for a run
+WORKDAY_MAX_429 = 5  # 429s in a row that end Workday for a run
+WORKDAY_AFTER_429_S = 15  # pause after a 429 before the next board
 WORKDAY_FULL_EVERY_H = 24  # read every page of a Workday board this often; in between, only its new jobs
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
@@ -272,11 +273,15 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
             return None, "skipped: Workday rate limit or time budget reached this run"
         jobs, err = fetcher(c)
         in_a_row[0] = in_a_row[0] + 1 if err and "429" in err else 0
+        if in_a_row[0]:
+            time.sleep(WORKDAY_AFTER_429_S)
         return jobs, err
 
-    # Cheap partial reads first, then full reads, longest-untried first.
-    order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday", keys[i] not in partial,
-                                                         wd.get(keys[i], {}).get("tried") or wd.get(keys[i], {}).get("ok", "")))
+    # Longest-untried first (never-tried boards lead), cheap partial reads before full ones only as a tie-break:
+    # putting all partial reads first let their 429s end the run before new boards were ever tried.
+    order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday",
+                                                         wd.get(keys[i], {}).get("tried") or wd.get(keys[i], {}).get("ok", ""),
+                                                         keys[i] not in partial))
     with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
         futures = {i: workday.submit(workday_fetch, companies[i]) if companies[i]["ats"] == "workday"
                    else pool.submit(fetcher, companies[i]) for i in order}

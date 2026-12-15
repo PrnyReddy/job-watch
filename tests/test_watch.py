@@ -394,8 +394,9 @@ def test_add_company_rejects_bad_input_and_unknown_boards(repo):
     assert (repo / "companies.yaml").read_text() == before
 
 
-def test_workday_429_skips_one_board_and_three_in_a_row_stop_the_rest(repo, monkeypatch):
-    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(5)]
+def test_workday_429_skips_one_board_and_five_in_a_row_stop_the_rest(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_AFTER_429_S", 0)
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(8)]
     (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, *wd]}))
     calls, ok = [], fixture_fetcher()
 
@@ -406,14 +407,16 @@ def test_workday_429_skips_one_board_and_three_in_a_row_stop_the_rest(repo, monk
         return ([], None) if c["token"] == "w1.wd1/x" else (None, "HTTPError: 429")
 
     stats = run(repo, fetch, env={})
-    # w0 429, w1 answers (the count resets), then w2, w3, w4 429: the third in a row would stop any more
-    assert [x for x in calls if x.startswith("w")] == ["w0.wd1/x", "w1.wd1/x", "w2.wd1/x", "w3.wd1/x", "w4.wd1/x"]
+    # w0 429, w1 answers (the count resets), then w2..w6 429: the fifth in a row stops w7
+    assert [x for x in calls if x.startswith("w")] == [f"w{i}.wd1/x" for i in range(7)]
     assert stats["boards_ok"] == 2
     state = json.loads((repo / "state/workday.json").read_text())
-    assert all("tried" in state[f"workday:w{i}.wd1/x"] for i in range(5)) and "ok" not in state["workday:w0.wd1/x"]
+    assert all("tried" in state[f"workday:w{i}.wd1/x"] for i in range(7)) and "ok" not in state["workday:w0.wd1/x"]
 
 
 def test_workday_board_that_keeps_failing_moves_to_the_back(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_MAX_429", 3)
+    monkeypatch.setattr(watch, "WORKDAY_AFTER_429_S", 0)
     wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(5)]
     (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": wd}))
     (repo / "state").mkdir(exist_ok=True)
@@ -699,3 +702,18 @@ def test_workable_normalize_and_board_link():
     assert j["experience"] == "3+ years" and j["posted"].startswith("2026-12-04")
     assert sources.find_board("https://apply.workable.com/weekday-1/") == ("workable", "weekday-1")
     assert sources.find_board("https://apply.workable.com/j/AB12") is None
+
+
+def test_never_tried_workday_board_goes_before_partial_reads(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_AFTER_429_S", 0)
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": wd}))
+    (repo / "state").mkdir(exist_ok=True)
+    recent = watch.datetime.now(watch.timezone.utc).isoformat(timespec="seconds")
+    # w0 and w1 were read fully today (cheap partial reads); w2 is new
+    (repo / "state/workday.json").write_text(json.dumps({f"workday:w{i}.wd1/x": {"ok": recent, "full": recent, "tried": recent}
+                                                         for i in range(2)}))
+    (repo / "state/seen.json").write_text(json.dumps({f"workday:w{i}.wd1/x": ["x"] for i in range(2)}))
+    calls = []
+    run(repo, lambda c: (calls.append(c["token"]), ([], None))[1], env={})
+    assert calls[0] == "w2.wd1/x"
