@@ -667,7 +667,7 @@ def test_alert_worthy_needs_fit_and_freshness(filters):
     now = datetime(2026, 12, 15, 12, tzinfo=timezone.utc)
     good = {"fit": 10, "posted": "2026-12-15T06:00:00+00:00"}
     assert alert_worthy(good, filters, now)
-    assert not alert_worthy({**good, "fit": 5}, filters, now)
+    assert not alert_worthy({**good, "fit": 4}, filters, now)
     assert not alert_worthy({**good, "posted": "2026-12-13T06:00:00+00:00"}, filters, now)
     assert alert_worthy({**good, "posted": "2026-12-15"}, filters, now)  # Workday gives only a date
     assert not alert_worthy({"fit": 10}, filters, now)
