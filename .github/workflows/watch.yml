@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write  # commit state/ and data/
-  issues: write    # open the alert issue
 
 concurrency:
   group: watch
@@ -33,18 +32,6 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      - name: Open an issue for new matches
-        if: hashFiles('out/issue.md') != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create alert --color 5b5fe6 --description "New matching jobs from a watch run" 2>/dev/null || true
-          url=$(gh issue create --title "$(cat out/issue_title.txt)" --body-file out/issue.md \
-            --assignee "${{ github.repository_owner }}" --label alert)
-          # Only the latest alert stays open; older ones close, pointing to it.
-          for n in $(gh issue list --label alert --state open --limit 100 --json number -q '.[].number'); do
-            [ "$n" = "${url##*/}" ] || gh issue close "$n" --comment "Superseded by $url"
-          done
       - name: Commit state
         run: |
           git config user.name "github-actions[bot]"

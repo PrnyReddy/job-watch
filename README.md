@@ -73,13 +73,12 @@ case-insensitive regex matched as a whole word, so `india` does not match "India
 field or from the description, where the board sends one (Greenhouse, Lever, Ashby, Recruitee,
 Himalayas, Keka, Zoho, Telegram); jobs that state no years stay. `fit` ranks matches, best first:
 +3 for each `fit.title` term in the title, +1 for each `fit.skills` term in the title or
-description (up to 6), -4 for each `fit.avoid` term in the title, +2 when the years fit. New-match
+description (up to 6), -4 for each `fit.avoid` term in the title, +2 when the years fit. Telegram
 alerts list the best fits first, and the portal's "Best fit" sort shows why each job fits.
 
 ## Alerts
 
-- **GitHub issue (default).** Each run with new matches opens one issue, assigned to you, so
-  GitHub notifies you by email and on mobile.
+- **Portal (default).** New jobs carry a dot, and the Date menu filters to "New since my last visit".
 - **Telegram (optional).** Create a bot with [@BotFather](https://t.me/BotFather), then set two
   secrets. Each command prompts for the value:
 

@@ -137,7 +137,6 @@ def fixture_fetcher(extra=None):
 def test_first_run_seeds_without_alerting(repo):
     stats = run(repo, fixture_fetcher(), env={})
     assert stats["boards_seeded"] == 3 and stats["new_matches"] == 0
-    assert not (repo / "out/issue.md").exists()
     state = json.loads((repo / "state/seen.json").read_text())
     assert set(state) == {"greenhouse:anthropic", "lever:levelai", "ashby:sarvam"}
     latest = json.loads((repo / "data/latest.json").read_text())
@@ -150,18 +149,14 @@ def test_second_run_alerts_only_on_new_matching_job(repo):
     first_seen = json.loads((repo / "data/latest.json").read_text())["matches"][0]["first_seen"]
     new = [job("AI Engineer", "Bengaluru, India", id="greenhouse:anthropic:42"),
            job("Recruiter", "Bengaluru, India", id="greenhouse:anthropic:43")]
-    stats = run(repo, fixture_fetcher({"anthropic": new}), env={"GITHUB_REPOSITORY": "o/r"})
+    stats = run(repo, fixture_fetcher({"anthropic": new}), env={})
     assert stats["new_matches"] == 1
-    body = (repo / "out/issue.md").read_text()
-    assert "AI Engineer" in body and "Recruiter" not in body
-    assert "https://github.com/o/r/blob/main/data/latest.json" in body
     latest = {m["id"]: m for m in json.loads((repo / "data/latest.json").read_text())["matches"]}
     assert latest["greenhouse:anthropic:42"]["new"] is True
     assert latest["ashby:sarvam:fcb15601-6440-41f7-aa79-b9992057a4b2"]["first_seen"] == first_seen
 
-    # third run, nothing new: the issue file from the last run is cleared
-    run(repo, fixture_fetcher({"anthropic": new}), env={})
-    assert not (repo / "out/issue.md").exists()
+    # third run: the same job is no longer new
+    assert run(repo, fixture_fetcher({"anthropic": new}), env={})["new_matches"] == 0
 
 
 def test_failed_board_keeps_its_matches_and_does_not_realert(repo):

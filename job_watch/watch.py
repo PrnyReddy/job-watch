@@ -23,7 +23,6 @@ import yaml
 from job_watch import sources
 from job_watch.sources import fetch, resolve
 
-MAX_ISSUE_ITEMS = 100  # GitHub caps an issue body at 65,536 characters
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
 WORKDAY_COOLDOWN_S = 60  # pause after Workday says 429, before one more try
 WORKDAY_FULL_EVERY_H = 24  # read every page of a Workday board this often; in between, only its new jobs
@@ -164,15 +163,6 @@ def snapshot(jobs, new_ids, prev, failed_keys, now):
     out += [{**m, "new": False} for m in prev if m["id"].rsplit(":", 1)[0] in failed_keys]
     out.sort(key=lambda m: (m["company"].lower(), m["title"]))
     return sorted(out, key=lambda m: m["first_seen"], reverse=True)  # newest first, then company A-Z
-
-
-def issue_body(new_matches, latest_url):
-    lines = [f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j['location'] or 'no location'})"
-             for j in new_matches[:MAX_ISSUE_ITEMS]]
-    if len(new_matches) > MAX_ISSUE_ITEMS:
-        lines.append(f"\n...and {len(new_matches) - MAX_ISSUE_ITEMS} more.")
-    lines.append(f"\nAll open matches: {latest_url}")
-    return "\n".join(lines) + "\n"
 
 
 def send_telegram(new_matches, token, chat_id):
@@ -334,16 +324,8 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
         json.dumps(now), json.dumps(stats), json.dumps(failed), json.dumps(list(suggest.values()), ensure_ascii=False),
         ",\n".join(json.dumps(j, ensure_ascii=False) for j in in_locations)))
 
-    out = root / "out"
-    out.mkdir(exist_ok=True)
-    for f in out.glob("issue*"):
-        f.unlink()
-    if new_matches:
-        repo_url = f"{env.get('GITHUB_SERVER_URL', 'https://github.com')}/{env.get('GITHUB_REPOSITORY', '')}"
-        (out / "issue_title.txt").write_text(f"{len(new_matches)} new matching job(s), {now[:16].replace('T', ' ')} UTC\n")
-        (out / "issue.md").write_text(issue_body(new_matches, f"{repo_url}/blob/main/data/latest.json"))
-        if env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
-            send_telegram(new_matches, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"])
+    if new_matches and env.get("TELEGRAM_BOT_TOKEN") and env.get("TELEGRAM_CHAT_ID"):
+        send_telegram(new_matches, env["TELEGRAM_BOT_TOKEN"], env["TELEGRAM_CHAT_ID"])
 
     summary = ", ".join(f"{k} {v}" for k, v in stats.items())
     print(summary)
