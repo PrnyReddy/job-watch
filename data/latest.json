@@ -1,52 +1,3058 @@
 {
- "generated_at": "2026-12-15T21:00:24+00:00",
+ "generated_at": "2026-12-15T21:34:26+00:00",
  "stats": {
-  "boards": 227,
-  "boards_ok": 193,
-  "boards_failed": 34,
-  "boards_seeded": 0,
-  "jobs_seen": 27210,
-  "matches": 973,
+  "boards": 254,
+  "boards_ok": 225,
+  "boards_failed": 29,
+  "boards_seeded": 7,
+  "jobs_seen": 29850,
+  "matches": 1123,
   "new_matches": 0,
-  "jobs_in_locations": 8844
+  "jobs_in_locations": 9362
  },
  "failed": {
-  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
-  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
   "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ffive.wd5/f5jobs": "HTTPError: 429",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
-  "workday:intel.wd1/External": "HTTPError: 429",
-  "workday:kla.wd1/Search": "HTTPError: 429",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
-  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
-  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
+  "workday:amgen.wd1/Careers": "HTTPError: 429",
+  "workday:amat.wd1/External": "HTTPError: 429",
+  "workday:novartis.wd3/Novartis_Careers": "HTTPError: 429",
+  "workday:cat.wd5/CaterpillarCareers": "HTTPError: 429",
+  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "HTTPError: 429",
+  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
+  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
+  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1601169",
+   "company": "Bristol Myers Squibb",
+   "title": "Senior Cloud Application Developer - II",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Senior-Cloud-Application-Developer---II_R1601169",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1608321",
+   "company": "Bristol Myers Squibb",
+   "title": "Senior Full Stack Engineer",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Senior-Full-Stack-Engineer_R1608321",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1608491",
+   "company": "Bristol Myers Squibb",
+   "title": "Senior Full Stack Engineer - Marketing Capabilities",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Senior-Full-Stack-Engineer---Marketing-Capabilities_R1608491",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1603909",
+   "company": "Bristol Myers Squibb",
+   "title": "Senior Software Engineer",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Senior-Software-Engineer_R1603909",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1608332",
+   "company": "Bristol Myers Squibb",
+   "title": "Software Engineer - II, Full Stack Engineer",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Software-Engineer---II--Full-Stack-Engineer_R1608332",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1608875",
+   "company": "Bristol Myers Squibb",
+   "title": "Software Engineer - II, Full Stack Engineer",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Software-Engineer---II--Full-Stack-Engineer_R1608875",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:bristolmyerssquibb.wd5/BMS:R1608694-1",
+   "company": "Bristol Myers Squibb",
+   "title": "Software Engineer II - Vault CRM - Administrator and AI Engineering",
+   "location": "Hyderabad - TS - IN; India",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Software-Engineer-II---Vault-CRM---Administrator-and-AI-Engineering_R1608694-1",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:chevron.wd5/jobs:R000075471-4",
+   "company": "Chevron",
+   "title": "Integration Software Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Bengaluru-Karnataka-India/Integration-Software-Engineer_R000075471-4",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:chevron.wd5/jobs:R000075499-4",
+   "company": "Chevron",
+   "title": "Senior Integration Software Engineer - Geophysics",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://chevron.wd5.myworkdayjobs.com/jobs/job/Bengaluru-Karnataka-India/Senior-Integration-Software-Engineer---Geophysics_R000075499-4",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10408072",
+   "company": "Fiserv",
+   "title": "Advisor, Software Development Engineering",
+   "location": "Pune - Trion Business Park, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10408072",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10407551",
+   "company": "Fiserv",
+   "title": "Advisor, Software Development Engineering",
+   "location": "Pune - Trion Business Park, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-I_R-10407551",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10408077",
+   "company": "Fiserv",
+   "title": "Software Development Engineering - Advisor II",
+   "location": "Pune - Trion Business Park, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Software-Development-Engineering---Advisor-II_R-10408077",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10404236",
+   "company": "Fiserv",
+   "title": "Specialist, Software Development Engineering",
+   "location": "Noida, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Noida-India/Specialist--Software-Development-Engineering_R-10404236",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Noida"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10404235",
+   "company": "Fiserv",
+   "title": "Specialist, Software Development Engineering",
+   "location": "Noida, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Noida-India/Specialist--Software-Development-Engineering_R-10404235",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Noida"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10407278",
+   "company": "Fiserv",
+   "title": "Tech Lead, Software Development Engineering",
+   "location": "Pune - Trion Business Park, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Software-Development-Engineering_R-10407278",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:fiserv.wd5/EXT:R-10408692",
+   "company": "Fiserv",
+   "title": "Tech Lead, Software Development Engineering(UI/UX Designer/Developer)",
+   "location": "Pune - Trion Business Park, India",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Tech-Lead--Software-Development-Engineering-UI-UX-Designer-Developer-_R-10408692",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-050117",
+   "company": "LPL Financial",
+   "title": "AVP, Software Engineering PL/SQL Developer and AWS",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/AVP--Software-Engineering-NET-C--Python-AWS-Cloud_R-050117",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 1,
+   "skills": [
+    "aws"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054934",
+   "company": "LPL Financial",
+   "title": "Eng II - Software Engineering (Archer)",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Eng-II---Software-Engineering--Archer-_R-054934",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054938",
+   "company": "LPL Financial",
+   "title": "Engineer I, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-I--Software-Development_R-054938",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054935",
+   "company": "LPL Financial",
+   "title": "Engineer II - Software Engineering (Archer)",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II---Software-Engineering--Archer-_R-054935",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-053395",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Dev - Niche skill Call Center/NICE",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Dev---Niche-skill-Call-Center-NICE_R-053395",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-053399",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Dev - Niche skill Call Center/NICE",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Dev---Niche-skill-Call-Center-NICE_R-053399",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-053397",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Dev - Niche skill Call Center/NICE",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Dev---Niche-skill-Call-Center-NICE_R-053397",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-053398",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Dev - Niche skill Call Center/NICE",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Dev---Niche-skill-Call-Center-NICE_R-053398",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054500",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054500",
+   "posted": "2026-12-04",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054814",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054814",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054815",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054815",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054503",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054503",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054497",
+   "company": "LPL Financial",
+   "title": "Engineer II, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Engineer-II--Software-Development_R-054497",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-050035",
+   "company": "LPL Financial",
+   "title": "Platform Engineer II \u2013 Compute",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Platform-Engineer-II---Compute_R-050035",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-050038",
+   "company": "LPL Financial",
+   "title": "Platform Engineer II \u2013 Hybrid Cloud Engineer",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Platform-Engineer-II---Hybrid-Cloud-Engineer_R-050038",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-052411",
+   "company": "LPL Financial",
+   "title": "Platform Engineer II \u2013 Windows / Active Directory",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Platform-Engineer-II---Windows---Active-Directory_R-052411",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-050795",
+   "company": "LPL Financial",
+   "title": "Senior Engineer - Software Engineering - Platform Modernization",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Engineer---Software-Engineering---Platform-Modernization_R-050795",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-050294",
+   "company": "LPL Financial",
+   "title": "Senior Professional - Application Support Analyst/Developer - Tier 2 - Technology Operations Planning & Support",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Professional---Application-Support-Analyst-Developer---Tier-2---Technology-Operations-Planning---Support_R-050294",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-055033",
+   "company": "LPL Financial",
+   "title": "Senior Software Developer - Captiva SME",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Software-Developer---Captiva-SME_R-055033",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-055034",
+   "company": "LPL Financial",
+   "title": "Senior Software Engineer - Documentum",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Senior-Software-Engineer---Documentum_R-055034",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-047766",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, AI & ML Engineering",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--AI---ML-Engineering_R-047766",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 4,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054318",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, Software Dev",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--Software-Dev_R-054318",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054742",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--Software-Development_R-054742",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054496",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--Software-Development_R-054496",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054499",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--Software-Development_R-054499",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-049420",
+   "company": "LPL Financial",
+   "title": "Sr Engineer, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Engineer--Software-Development_R-049420",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-053756",
+   "company": "LPL Financial",
+   "title": "Sr Software Engineer",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/Sr-Software-Engineer_R-053756",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:lplfinancial.wd1/India_Ext:R-054498",
+   "company": "LPL Financial",
+   "title": "Sr.Software Engineer, Software Development",
+   "location": "Hyderabad; India",
+   "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/SrSoftware-Engineer--Software-Development_R-054498",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ms.wd5/External:PT-JR044520",
+   "company": "Morgan Stanley",
+   "title": "Fullstack Developer_Director_Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Bengaluru-India/Fullstack-Developer-Director-Software-Engineer_PT-JR044520",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ms.wd5/External:PT-JR046727-2",
+   "company": "Morgan Stanley",
+   "title": "Senior Full Stack Engineer _Vice President _Software Engineer",
+   "location": "Mumbai, India",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Mumbai-India/Senior-Full-Stack-Engineer--Vice-President--Software-Engineer_PT-JR046727-2",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ms.wd5/External:PT-JR038720-1",
+   "company": "Morgan Stanley",
+   "title": "Senior Software Engineer (GenAI) - Parametric",
+   "location": "Mumbai, India",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Mumbai-India/Senior-Software-Engineer--GenAI----Parametric_PT-JR038720-1",
+   "posted": "2026-11-25",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2719420-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND) DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2719420-1",
+   "posted": "2026-12-03",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2653891",
+   "company": "Walmart Global Tech",
+   "title": "(IND) DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2653891",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2594766-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND) DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2594766-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2707494",
+   "company": "Walmart Global Tech",
+   "title": "(IND) SENIOR, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2707494",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2636013",
+   "company": "Walmart Global Tech",
+   "title": "(IND) SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2636013",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2600904-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2600904-1",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2614527",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2614527",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2646910",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2646910",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2711187",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711187",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2725924",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2725924",
+   "posted": "2026-12-08",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2711086",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711086",
+   "posted": "2026-12-08",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2597765",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2597765",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2707447-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2707447-1",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2658118",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2658118",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2647632",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2647632",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2656781",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656781",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2656784",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656784",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2677806",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2677806",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2623189",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2623189",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2611442",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2611442",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2629806",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2629806",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2632790",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2632790",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2632795",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2632795",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2558008",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2558008",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2408449",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2408449",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2370464",
+   "company": "Walmart Global Tech",
+   "title": "(IND) STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2370464",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2533616",
+   "company": "Walmart Global Tech",
+   "title": "(IND) Software Engineer II",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Software-Engineer-II_R-2533616",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2732514-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND) Software Engineer III",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-III_R-2732514-1",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2542979",
+   "company": "Walmart Global Tech",
+   "title": "(IND) Software Engineer III",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--Software-Engineer-III_R-2542979",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2707443-1",
+   "company": "Walmart Global Tech",
+   "title": "(IND)STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND-STAFF--SOFTWARE-ENGINEER_R-2707443-1",
+   "posted": "2026-11-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2669661",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/DISTINGUISHED--SOFTWARE-ENGINEER_R-2669661",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2657165-1",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/DISTINGUISHED--SOFTWARE-ENGINEER_R-2657165-1",
+   "posted": "2026-11-27",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2656059",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/DISTINGUISHED--SOFTWARE-ENGINEER_R-2656059",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2434465-4",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office RMZ Millenia Biz Park; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-RMZ-Millenia-Biz-Park/DISTINGUISHED--SOFTWARE-ENGINEER_R-2434465-4",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2645124-1",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS_R-2645124-1",
+   "posted": "2026-12-08",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2658131",
+   "company": "Walmart Global Tech",
+   "title": "DISTINGUISHED, SOFTWARE ENGINEER - WFS-ICC Atlas Platform",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS-ICC-Atlas-Platform_R-2658131",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2698758",
+   "company": "Walmart Global Tech",
+   "title": "Distinguished, Machine Learning Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Machine-Learning-Engineer_R-2698758",
+   "posted": "2026-11-20",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2676662-1",
+   "company": "Walmart Global Tech",
+   "title": "Distinguished, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Software-Engineer_R-2676662-1",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2719550",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719550",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2699042",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR--SOFTWARE-ENGINEER_R-2699042",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2711112",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--SOFTWARE-ENGINEER_R-2711112",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2726993",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--SOFTWARE-ENGINEER_R-2726993",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2694949",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2694949",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2699088",
+   "company": "Walmart Global Tech",
+   "title": "SENIOR, SOFTWARE ENGINEER (Spark, Hive, BigQuery, Python)",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2699088",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2692575",
+   "company": "Walmart Global Tech",
+   "title": "SOFTWARE ENGINEER III",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/SOFTWARE-ENGINEER-III_R-2692575",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2691727",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2691727",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2719577",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2719577",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2686771",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2686771",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2697713",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/STAFF--SOFTWARE-ENGINEER_R-2697713",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2713985",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2713985",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2678963-1",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 10; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/STAFF--SOFTWARE-ENGINEER_R-2678963-1",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2698634",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/STAFF--SOFTWARE-ENGINEER_R-2698634",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2569444",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2569444",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2724901-1",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724901-1",
+   "posted": "2026-12-08",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2724909",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724909",
+   "posted": "2026-12-08",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2668080",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/STAFF--SOFTWARE-ENGINEER_R-2668080",
+   "posted": "2026-12-07",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2714058",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2714058",
+   "posted": "2026-12-02",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2668084-1",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/STAFF--SOFTWARE-ENGINEER_R-2668084-1",
+   "posted": "2026-12-01",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2696013",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2696013",
+   "posted": "2026-11-25",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2707446",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2707446",
+   "posted": "2026-11-25",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2698704",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2698704",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2696161",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2696161",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2679224",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2679224",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2679152",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2679152",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2679217",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2679217",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2550498",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2550498",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2656777",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2656777",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2670843",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2670843",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2682694",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2682694",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2694951",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER_R-2694951",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2670812",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2670812",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2670807",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER_R-2670807",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2632796",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER_R-2632796",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2675777",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER (Fullstack)",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER--Fullstack-_R-2675777",
+   "posted": "2026-11-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2638669",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER (Fullstack)",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER--Fullstack-_R-2638669",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2660505",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER - Full Stack",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/STAFF--SOFTWARE-ENGINEER---Full-Stack_R-2660505",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-1642453",
+   "company": "Walmart Global Tech",
+   "title": "Senior Software Engineer",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/Senior-Software-Engineer---Java_R-1642453",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2712666",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2712666",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2712675-1",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2712675-1",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2663441-1",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Senior--Software-Engineer_R-2663441-1",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2712667",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2712667",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2697285",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2697285",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2653928-1",
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2653928-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-1671744",
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/Software-Engineer---III---Java_R-1671744",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2639895",
+   "company": "Walmart Global Tech",
+   "title": "Software Engineer III (BigData)",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III--BigData-_R-2639895",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-1899086",
+   "company": "Walmart Global Tech",
+   "title": "Staff Software Engineer",
+   "location": "IN KA BANGALORE Home Office PW II; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PW-II/Staff-Software-Engineer_R-1899086",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2444083",
+   "company": "Walmart Global Tech",
+   "title": "Staff Software Engineer - Backend",
+   "location": "IN KA BANGALORE Home Office PTPP2; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP2/Staff-Software-Engineer---Backend_R-2444083",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2696006",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Data Scientist \u2013 AI Agent Platform",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Data-Scientist---AI-Agent-Platform_R-2696006",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2727716",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Machine Learning Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Machine-Learning-Engineer_R-2727716",
+   "posted": "2026-12-11",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2707438",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Software-Engineer_R-2707438",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2656841",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2656841",
+   "posted": "2026-12-07",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2688571",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2688571",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2697278",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Software-Engineer_R-2697278",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2697259",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2697259",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2697257",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2697257",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2564293",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer - BE",
+   "location": "IN TN CHENNAI Home Office Capita Land; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer---BE_R-2564293",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2720617",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Staff--Software-engineer_R-2720617",
+   "posted": "2026-12-09",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-585309",
+   "company": "Wells Fargo",
+   "title": "Lead Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-585309",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-564800-1",
+   "company": "Wells Fargo",
+   "title": "Lead Software Engineer",
+   "location": "2 Locations; India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-564800-1",
+   "posted": "2026-11-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-591601",
+   "company": "Wells Fargo",
+   "title": "Lead Software Engineer - GenAI, LLM, RAG, Agentic AI",
+   "location": "Hyderabad, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591601",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 11,
+   "skills": [
+    "rag"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-591633",
+   "company": "Wells Fargo",
+   "title": "Lead Software Engineer - GenAI, LLM, RAG, Agentic AI",
+   "location": "Hyderabad, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---GenAI--LLM--RAG--Agentic-AI_R-591633",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 11,
+   "skills": [
+    "rag"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-588466",
+   "company": "Wells Fargo",
+   "title": "Lead Software Engineer - Observability, Python, MongoDB, AI Framework",
+   "location": "Hyderabad, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466",
+   "posted": "2026-12-13",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "mongodb"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:wf.wd1/WellsFargoJobs:R-588758",
+   "company": "Wells Fargo",
+   "title": "Lead Specialty Software Engineer - SRE, DevOps, Agentic AI, Python",
+   "location": "Bengaluru, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T21:34:26+00:00",
+   "new": false
+  },
   {
    "id": "workday:adobe.wd5/external_experienced:R173668",
    "company": "Adobe",
@@ -10266,6 +13272,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -10288,30 +13318,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -20513,29 +23519,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -20549,6 +23532,29 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "fit": 5,
    "skills": [
