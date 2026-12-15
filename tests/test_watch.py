@@ -394,45 +394,43 @@ def test_add_company_rejects_bad_input_and_unknown_boards(repo):
     assert (repo / "companies.yaml").read_text() == before
 
 
-def test_workday_pauses_once_on_429_then_stops_and_other_boards_still_run(repo, monkeypatch):
-    monkeypatch.setattr(watch, "WORKDAY_COOLDOWN_S", 0)
-    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
+def test_workday_429_skips_one_board_and_three_in_a_row_stop_the_rest(repo, monkeypatch):
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(5)]
     (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [GH, *wd]}))
-    calls = []
-    ok = fixture_fetcher()
+    calls, ok = [], fixture_fetcher()
 
     def fetch(c):
         calls.append(c["token"])
-        return (None, "HTTPError: 429") if c["ats"] == "workday" else ok(c)
+        if c["ats"] != "workday":
+            return ok(c)
+        return ([], None) if c["token"] == "w1.wd1/x" else (None, "HTTPError: 429")
 
     stats = run(repo, fetch, env={})
-    assert calls.count("w0.wd1/x") == 2 and "w1.wd1/x" not in calls and "w2.wd1/x" not in calls
-    assert stats["boards_failed"] == 3 and stats["boards_ok"] == 1
-    failed = json.loads((repo / "data/latest.json").read_text())["failed"]
-    assert failed["workday:w2.wd1/x"].startswith("skipped")
+    # w0 429, w1 answers (the count resets), then w2, w3, w4 429: the third in a row would stop any more
+    assert [x for x in calls if x.startswith("w")] == ["w0.wd1/x", "w1.wd1/x", "w2.wd1/x", "w3.wd1/x", "w4.wd1/x"]
+    assert stats["boards_ok"] == 2
+    state = json.loads((repo / "state/workday.json").read_text())
+    assert all("tried" in state[f"workday:w{i}.wd1/x"] for i in range(5)) and "ok" not in state["workday:w0.wd1/x"]
 
 
-def test_workday_recovers_after_pause_and_oldest_boards_go_first(repo, monkeypatch):
-    monkeypatch.setattr(watch, "WORKDAY_COOLDOWN_S", 0)
-    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(3)]
-    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": [*wd]}))
+def test_workday_board_that_keeps_failing_moves_to_the_back(repo, monkeypatch):
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(5)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": wd}))
     (repo / "state").mkdir(exist_ok=True)
-    (repo / "state/workday.json").write_text(json.dumps({"workday:w0.wd1/x": "2026-12-14T10:00:00+00:00",
-                                                         "workday:w1.wd1/x": "2026-12-14T09:00:00+00:00"}))
-    calls, limited = [], {"w2.wd1/x": 1}
+    # w0 was read longest ago, but it 429s every time; it used to go first every run and block the rest
+    (repo / "state/workday.json").write_text(json.dumps({"workday:w0.wd1/x": {"ok": "2026-12-01T00:00:00+00:00"},
+        **{f"workday:w{i}.wd1/x": {"ok": f"2026-12-1{i}T00:00:00+00:00"} for i in range(1, 5)}}))
+    calls = []
 
     def fetch(c):
         calls.append(c["token"])
-        if limited.get(c["token"]):
-            limited[c["token"]] -= 1
-            return None, "HTTPError: 429"
-        return [], None
+        return (None, "HTTPError: 429") if c["token"] in ("w0.wd1/x", "w1.wd1/x", "w2.wd1/x") else ([], None)
 
-    stats = run(repo, fetch, env={})
-    # never-fetched w2 first (and retried after its pause), then the older w1, then w0
-    assert calls == ["w2.wd1/x", "w2.wd1/x", "w1.wd1/x", "w0.wd1/x"]
-    assert stats["boards_failed"] == 0
-    assert set(json.loads((repo / "state/workday.json").read_text())) == {f"workday:w{i}.wd1/x" for i in range(3)}
+    run(repo, fetch, env={})
+    assert calls == ["w0.wd1/x", "w1.wd1/x", "w2.wd1/x"]  # three 429s in a row: stop
+    calls.clear()
+    run(repo, fetch, env={})
+    assert calls[:2] == ["w3.wd1/x", "w4.wd1/x"]  # the untried boards now go first
 
 
 # Zoho Recruit (fixture trimmed from AIVOX's public careers page)

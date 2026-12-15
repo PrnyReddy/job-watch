@@ -24,7 +24,7 @@ from job_watch import sources
 from job_watch.sources import fetch, resolve
 
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
-WORKDAY_COOLDOWN_S = 60  # pause after Workday says 429, before one more try
+WORKDAY_MAX_429 = 3  # 429s in a row that end Workday for a run
 WORKDAY_FULL_EVERY_H = 24  # read every page of a Workday board this often; in between, only its new jobs
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
@@ -249,10 +249,10 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     keys = [f"{c['ats']}:{c['token']}" for c in companies]
-    # Workday rate-limits per burst of requests, so its boards go one at a time within a time budget. On a 429
-    # they pause once and try again; a second 429 ends Workday for this run. Boards refreshed longest ago go
-    # first, so over a few runs every board gets its turn. Others never wait on them; a skipped board keeps
-    # its state and is tried again next run.
+    # Workday rate-limits GitHub's runners, often per company: one board can 429 every run while the next one
+    # answers. So its boards go one at a time within a time budget, a 429 skips only that board, and only
+    # WORKDAY_MAX_429 in a row end Workday for the run. Boards tried longest ago go first, so a board that keeps
+    # failing moves to the back instead of blocking the rest. A skipped board keeps its state.
     # Workday lists newest first, so between full reads a board is read only up to its first known job, and its
     # India filter is remembered: one request a board instead of one per 20 jobs plus one to find the filter.
     wd_path = root / "state/workday.json"
@@ -265,33 +265,30 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     companies = [{**c, "known": set(state[k])} if k in partial else c for c, k in zip(companies, keys)]
     jobs_path = root / "data/jobs.json"
     prev_jobs = json.loads(jobs_path.read_text())["jobs"] if jobs_path.exists() else []
-    deadline, tripped, cooled = time.monotonic() + WORKDAY_BUDGET_S, [], []
+    deadline, in_a_row = time.monotonic() + WORKDAY_BUDGET_S, [0]
 
     def workday_fetch(c):
-        while True:
-            if tripped or time.monotonic() > deadline:
-                return None, "skipped: Workday rate limit or time budget reached this run"
-            jobs, err = fetcher(c)
-            if not (err and "429" in err):
-                return jobs, err
-            if cooled or deadline - time.monotonic() < WORKDAY_COOLDOWN_S + 30:
-                tripped.append(c["token"])
-                return jobs, err
-            cooled.append(c["token"])
-            time.sleep(WORKDAY_COOLDOWN_S)
+        if in_a_row[0] >= WORKDAY_MAX_429 or time.monotonic() > deadline:
+            return None, "skipped: Workday rate limit or time budget reached this run"
+        jobs, err = fetcher(c)
+        in_a_row[0] = in_a_row[0] + 1 if err and "429" in err else 0
+        return jobs, err
 
-    # Cheap partial reads first, then full reads, longest-unread first: a 429 then costs the fewest boards.
+    # Cheap partial reads first, then full reads, longest-untried first.
     order = sorted(range(len(companies)), key=lambda i: (companies[i]["ats"] == "workday", keys[i] not in partial,
-                                                         wd.get(keys[i], {}).get("ok", "")))
+                                                         wd.get(keys[i], {}).get("tried") or wd.get(keys[i], {}).get("ok", "")))
     with ThreadPoolExecutor(max_workers=8) as pool, ThreadPoolExecutor(max_workers=1) as workday:
         futures = {i: workday.submit(workday_fetch, companies[i]) if companies[i]["ats"] == "workday"
                    else pool.submit(fetcher, companies[i]) for i in order}
         fetched = [futures[i].result() for i in range(len(companies))]
     for i, (c, k) in enumerate(zip(companies, keys)):
         jobs, err = fetched[i]
-        if c["ats"] != "workday" or jobs is None:
+        if c["ats"] != "workday" or (err or "").startswith("skipped"):
             continue
         entry = wd.setdefault(k, {})
+        entry["tried"] = now
+        if jobs is None:
+            continue
         entry["ok"] = now
         if k in partial:  # a partial read: the board's other jobs are last run's
             got = {j["id"] for j in jobs}
