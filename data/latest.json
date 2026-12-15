@@ -1,22 +1,49 @@
 {
- "generated_at": "2026-12-15T20:19:23+00:00",
+ "generated_at": "2026-12-15T21:00:24+00:00",
  "stats": {
   "boards": 227,
-  "boards_ok": 220,
-  "boards_failed": 7,
+  "boards_ok": 193,
+  "boards_failed": 34,
   "boards_seeded": 0,
-  "jobs_seen": 30185,
+  "jobs_seen": 27210,
   "matches": 973,
-  "new_matches": 22,
-  "jobs_in_locations": 8843
+  "new_matches": 0,
+  "jobs_in_locations": 8844
  },
  "failed": {
+  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
+  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "HTTPError: 429",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:intel.wd1/External": "HTTPError: 429",
+  "workday:kla.wd1/Search": "HTTPError: 429",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
@@ -1038,7 +1065,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2031495",
@@ -2996,7 +3023,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261017015",
@@ -3014,7 +3041,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261014113",
@@ -3032,7 +3059,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261014100",
@@ -3050,7 +3077,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261014106",
@@ -3068,7 +3095,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261014118",
@@ -3086,7 +3113,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261001252",
@@ -3464,7 +3491,7 @@
     "python"
    ],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:26960320-5",
@@ -3804,7 +3831,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:micron.wd1/External:JR110751-1",
@@ -4142,7 +4169,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:nike.wd1/nke:R-97856",
@@ -5484,7 +5511,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024408-1",
@@ -5504,7 +5531,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-025659",
@@ -5524,7 +5551,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-025681",
@@ -5544,7 +5571,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-025680",
@@ -5564,7 +5591,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024411-1",
@@ -5684,7 +5711,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139397-1",
@@ -5704,7 +5731,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139038",
@@ -5989,7 +6016,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:redhat.wd5/jobs:R-061138",
@@ -6009,7 +6036,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:statestreet.wd1/Global:R-801729",
@@ -6029,7 +6056,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:statestreet.wd1/Global:R-799722-1",
@@ -6089,7 +6116,7 @@
     "node.js"
    ],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:thomsonreuters.wd5/External_Career_Site:JREQ204760",
@@ -6223,7 +6250,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T20:19:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:zebra.wd501/Zebra_careers:110924-1",
