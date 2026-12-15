@@ -1671,7 +1671,6 @@
   "ashby:deepgram:e8b2cd20-bd98-4977-b9a9-cfa6868cc122",
   "ashby:deepgram:ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
   "ashby:deepgram:ec9f63e6-b7b4-4d58-8552-9cfeef5e82c6",
-  "ashby:deepgram:f428c615-65e8-4d4d-84dd-ba0da64f1a9b",
   "ashby:deepgram:f61b747a-6a4e-4d8e-91b8-6e7eb451ed39",
   "ashby:deepgram:fca140bc-9fc7-43f8-b62d-e49b268666d1",
   "ashby:deepgram:fcd70595-9e0c-4347-914e-cb4a51be3492"
@@ -2189,7 +2188,6 @@
   "ashby:harvey:db7a2623-bc3c-4db9-b1e3-500c2622d194",
   "ashby:harvey:dc967ec2-5fd8-4a92-9c81-513265cec47e",
   "ashby:harvey:dcacb8c5-d91b-4f8f-a444-d8c86cb606c9",
-  "ashby:harvey:dd56ec18-3c16-42e0-89c1-2348b25c1a98",
   "ashby:harvey:ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
   "ashby:harvey:de1d9fbe-c7a9-49ac-b5c0-aaaa606325b2",
   "ashby:harvey:e021f3ef-1be5-4d4c-b92b-030ae70f2327",
@@ -5621,6 +5619,7 @@
   "greenhouse:agoda:7510683",
   "greenhouse:agoda:7510684",
   "greenhouse:agoda:7515039",
+  "greenhouse:agoda:7529815",
   "greenhouse:agoda:7532656",
   "greenhouse:agoda:7532659",
   "greenhouse:agoda:7532687",
@@ -5676,7 +5675,9 @@
   "greenhouse:agoda:8163672",
   "greenhouse:agoda:8166587",
   "greenhouse:agoda:8168617",
+  "greenhouse:agoda:8169329",
   "greenhouse:agoda:8172727",
+  "greenhouse:agoda:8184210",
   "greenhouse:agoda:8190448",
   "greenhouse:agoda:8190510",
   "greenhouse:agoda:8190514",
@@ -5700,6 +5701,7 @@
   "greenhouse:agoda:8210430",
   "greenhouse:agoda:8212776",
   "greenhouse:agoda:8215001",
+  "greenhouse:agoda:8219726",
   "greenhouse:agoda:8222548",
   "greenhouse:agoda:8229408",
   "greenhouse:agoda:8229976",
@@ -5744,7 +5746,6 @@
   "greenhouse:agoda:8280925",
   "greenhouse:agoda:8280949",
   "greenhouse:agoda:8284146",
-  "greenhouse:agoda:8284247",
   "greenhouse:agoda:8286712",
   "greenhouse:agoda:8288433",
   "greenhouse:agoda:8288618",
@@ -5889,7 +5890,8 @@
   "greenhouse:agoda:8477074",
   "greenhouse:agoda:8484195",
   "greenhouse:agoda:8484211",
-  "greenhouse:agoda:8484940"
+  "greenhouse:agoda:8484940",
+  "greenhouse:agoda:8486832"
  ],
  "greenhouse:airbnb": [
   "greenhouse:airbnb:6757302",
@@ -6779,6 +6781,7 @@
   "greenhouse:anthropic:5508615008",
   "greenhouse:anthropic:5508906008",
   "greenhouse:anthropic:5509053008",
+  "greenhouse:anthropic:5509366008",
   "greenhouse:anthropic:5509432008",
   "greenhouse:anthropic:5509434008",
   "greenhouse:anthropic:5509591008",
@@ -6879,7 +6882,6 @@
   "greenhouse:binance:5002679101",
   "greenhouse:binance:5002683101",
   "greenhouse:binance:5002687101",
-  "greenhouse:binance:5002689101",
   "greenhouse:binance:5002691101",
   "greenhouse:binance:5002703101",
   "greenhouse:binance:5002707101",
@@ -9749,7 +9751,6 @@
   "greenhouse:databricks:8603672002",
   "greenhouse:databricks:8603684002",
   "greenhouse:databricks:8604585002",
-  "greenhouse:databricks:8605160002",
   "greenhouse:databricks:8607718002",
   "greenhouse:databricks:8608603002",
   "greenhouse:databricks:8611108002",
@@ -9977,7 +9978,6 @@
   "greenhouse:databricks:8870724002",
   "greenhouse:databricks:8870726002",
   "greenhouse:databricks:8870940002",
-  "greenhouse:databricks:8871486002",
   "greenhouse:databricks:8872760002",
   "greenhouse:databricks:8874579002",
   "greenhouse:databricks:8874892002",
@@ -11023,7 +11023,6 @@
   "greenhouse:elastic:8433057",
   "greenhouse:elastic:8435426",
   "greenhouse:elastic:8435432",
-  "greenhouse:elastic:8436959",
   "greenhouse:elastic:8438482",
   "greenhouse:elastic:8438485",
   "greenhouse:elastic:8438486",
@@ -12636,7 +12635,8 @@
   "greenhouse:mongodb:8476133",
   "greenhouse:mongodb:8477445",
   "greenhouse:mongodb:8484337",
-  "greenhouse:mongodb:8484559"
+  "greenhouse:mongodb:8484559",
+  "greenhouse:mongodb:8486834"
  ],
  "greenhouse:nebius": [
   "greenhouse:nebius:4376374101",
@@ -13988,7 +13988,6 @@
   "greenhouse:purestorage:8169046",
   "greenhouse:purestorage:8169141",
   "greenhouse:purestorage:8170823",
-  "greenhouse:purestorage:8170836",
   "greenhouse:purestorage:8172524",
   "greenhouse:purestorage:8174566",
   "greenhouse:purestorage:8175848",
@@ -17176,8 +17175,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/full-stack-engineer-china",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/mobile-engineer-apac",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/senior-back-end-engineer-python",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sailpoint/jobs/ai-and-salesforce-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sailpoint/jobs/salesforce-and-ai-developer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:rustlabs/jobs/ai-red-teaming-research-task-author-web-research-usd-60-task",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/fullstack-developer-ii-software-c-react",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/senior-developer-software",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:smart-working/jobs/senior-ml-engineer-remote-full-time-hr231",
@@ -17203,6 +17201,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/solutions-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tjx/jobs/senior-engineer-net-full-stack",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tjx/jobs/senior-engineer-net-full-stack-6187122900",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:twilio/jobs/senior-manager-software-engineering-l5-6496586973",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-data-scientist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-machine-learning-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/senior-data-scientist",
@@ -20362,7 +20361,6 @@
   "smartrecruiters:BoschGroup:744000150564830",
   "smartrecruiters:BoschGroup:744000150569870",
   "smartrecruiters:BoschGroup:744000150586129",
-  "smartrecruiters:BoschGroup:744000150593009",
   "smartrecruiters:BoschGroup:744000150596634",
   "smartrecruiters:BoschGroup:744000150597759",
   "smartrecruiters:BoschGroup:744000150598508",
@@ -21491,7 +21489,6 @@
   "smartrecruiters:BoschGroup:744000159979179",
   "smartrecruiters:BoschGroup:744000160057208",
   "smartrecruiters:BoschGroup:744000160074769",
-  "smartrecruiters:BoschGroup:744000160075054",
   "smartrecruiters:BoschGroup:744000160114109",
   "smartrecruiters:BoschGroup:744000160116633",
   "smartrecruiters:BoschGroup:744000160117778",
@@ -22609,7 +22606,6 @@
   "smartrecruiters:BoschGroup:744000164378983",
   "smartrecruiters:BoschGroup:744000164431278",
   "smartrecruiters:BoschGroup:744000164458939",
-  "smartrecruiters:BoschGroup:744000164461620",
   "smartrecruiters:BoschGroup:744000164463089",
   "smartrecruiters:BoschGroup:744000164464779",
   "smartrecruiters:BoschGroup:744000164464904",
@@ -23608,7 +23604,8 @@
   "smartrecruiters:BoschGroup:744000167079429",
   "smartrecruiters:BoschGroup:744000167080729",
   "smartrecruiters:BoschGroup:744000167080769",
-  "smartrecruiters:BoschGroup:744000167080919"
+  "smartrecruiters:BoschGroup:744000167080919",
+  "smartrecruiters:BoschGroup:744000167082319"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -23888,7 +23885,6 @@
   "smartrecruiters:Experian:744000163460624",
   "smartrecruiters:Experian:744000163536859",
   "smartrecruiters:Experian:744000163599989",
-  "smartrecruiters:Experian:744000163600339",
   "smartrecruiters:Experian:744000163625770",
   "smartrecruiters:Experian:744000163628584",
   "smartrecruiters:Experian:744000163630024",
@@ -24034,7 +24030,8 @@
   "smartrecruiters:Experian:744000167019879",
   "smartrecruiters:Experian:744000167032789",
   "smartrecruiters:Experian:744000167049207",
-  "smartrecruiters:Experian:744000167077811"
+  "smartrecruiters:Experian:744000167077811",
+  "smartrecruiters:Experian:744000167082179"
  ],
  "smartrecruiters:Freshworks": [
   "smartrecruiters:Freshworks:744000121531857",
@@ -24218,7 +24215,6 @@
   "smartrecruiters:Grab:744000144721390",
   "smartrecruiters:Grab:744000144737309",
   "smartrecruiters:Grab:744000145416309",
-  "smartrecruiters:Grab:744000145573399",
   "smartrecruiters:Grab:744000145647179",
   "smartrecruiters:Grab:744000146143500",
   "smartrecruiters:Grab:744000146154299",
@@ -24287,7 +24283,6 @@
   "smartrecruiters:Grab:744000154365676",
   "smartrecruiters:Grab:744000154367299",
   "smartrecruiters:Grab:744000154380299",
-  "smartrecruiters:Grab:744000154453554",
   "smartrecruiters:Grab:744000154917459",
   "smartrecruiters:Grab:744000154972789",
   "smartrecruiters:Grab:744000154974959",
@@ -24573,7 +24568,10 @@
   "smartrecruiters:Grab:744000167076021",
   "smartrecruiters:Grab:744000167077429",
   "smartrecruiters:Grab:744000167078009",
-  "smartrecruiters:Grab:744000167078209"
+  "smartrecruiters:Grab:744000167078209",
+  "smartrecruiters:Grab:744000167081109",
+  "smartrecruiters:Grab:744000167081369",
+  "smartrecruiters:Grab:744000167081959"
  ],
  "smartrecruiters:NielsenIQ": [
   "smartrecruiters:NielsenIQ:744000031767145",
@@ -26042,7 +26040,6 @@
   "telegram:getjobss:8446"
  ],
  "telegram:gocareers": [
-  "telegram:gocareers:11803",
   "telegram:gocareers:11805",
   "telegram:gocareers:11806",
   "telegram:gocareers:11807",
@@ -26079,12 +26076,10 @@
   "telegram:gocareers:11839",
   "telegram:gocareers:11840",
   "telegram:gocareers:11841",
-  "telegram:gocareers:11842"
+  "telegram:gocareers:11842",
+  "telegram:gocareers:11843"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11530",
-  "telegram:itreferral_jobs:11531",
-  "telegram:itreferral_jobs:11533",
   "telegram:itreferral_jobs:11535",
   "telegram:itreferral_jobs:11536",
   "telegram:itreferral_jobs:11537",
@@ -26104,7 +26099,9 @@
   "telegram:itreferral_jobs:11563",
   "telegram:itreferral_jobs:11564",
   "telegram:itreferral_jobs:11565",
-  "telegram:itreferral_jobs:11567"
+  "telegram:itreferral_jobs:11567",
+  "telegram:itreferral_jobs:11573",
+  "telegram:itreferral_jobs:11574"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",

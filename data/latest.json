@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T03:03:37+00:00",
+ "generated_at": "2026-12-15T04:00:22+00:00",
  "stats": {
   "boards": 227,
   "boards_ok": 185,
   "boards_failed": 42,
   "boards_seeded": 0,
-  "jobs_seen": 25868,
+  "jobs_seen": 25865,
   "matches": 688,
-  "new_matches": 1,
-  "jobs_in_locations": 8864
+  "new_matches": 0,
+  "jobs_in_locations": 8862
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -197,7 +197,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T03:03:37+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:visa.wd5/Visa:REF059465W",
