@@ -103,6 +103,13 @@ about jobs posted after that.
 - **Summary:** the sidebar shows how many jobs in the list were first seen each day over 14 days,
   and a count per level; click a level to filter by it.
 - **Export:** download the list on screen, with its filters, as CSV or JSON.
+- **Best fit:** the default sort adds freshness to the fit score: +2 for jobs posted in the last
+  3 days, -3 for jobs posted more than 30 days ago.
+- **Date:** filter to jobs posted in the last 3 or 7 days, or new since your last visit (jobs first
+  seen after the data you last had open; a dot marks them).
+- **One row per role:** the same company and title posted more than once (other cities, boards or
+  teams) is one row; its pane lists the other postings.
+- **Referrals:** each job's pane links to a LinkedIn people search for engineers at that company.
 - **Tracker:** press Track on a job, or add one from LinkedIn, Naukri or a referral. Move it through
   Saved, Applied, Interviewing, Offer, Rejected or Withdrawn, with an applied date and notes.
 - **Privacy:** the tracker lives only in your browser's local storage, never in this public repo.

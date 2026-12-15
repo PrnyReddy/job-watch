@@ -278,6 +278,7 @@
   .pane h3 { margin: 4px 0 -8px; font-size: 12.5px; font-weight: 600; color: var(--text-2); display: flex; gap: 8px; align-items: baseline; }
   .pane h3 .n { color: var(--text-3); font-weight: 500; }
   .pane h3 .clear { margin-left: auto; padding: 0; }
+  .pane .also { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 13px; color: var(--text-2); }
   .others { list-style: none; margin: 0 -8px; padding: 0; }
   .others button { display: grid; gap: 1px; width: 100%; border: 0; background: none; padding: 7px 8px; border-radius: 6px;
     cursor: pointer; text-align: left; color: var(--text); transition: background .12s; }
@@ -401,9 +402,11 @@
           <div class="menu" data-key="levels"></div>
           <div class="menu" data-key="sites"></div>
           <select class="pill" id="company" aria-label="Company"><option value="">Company</option></select>
-          <select class="pill" id="age" aria-label="First seen">
-            <option value="">First seen</option><option value="1">Last 24 hours</option>
-            <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+          <select class="pill" id="age" aria-label="Date">
+            <option value="">Date</option><option value="visit">New since my last visit</option>
+            <option value="p3">Posted in last 3 days</option><option value="p7">Posted in last 7 days</option>
+            <option value="1">First seen in 24 hours</option><option value="7">First seen in 7 days</option>
+            <option value="30">First seen in 30 days</option>
           </select>
           <select class="pill" id="sort" aria-label="Sort">
             <option value="fit">Best fit</option><option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
@@ -644,12 +647,14 @@ addEventListener("click", e => { if (openMenu && !openMenu.contains(e.target)) c
 
 // ---------- jobs ----------
 function filtered() {
-  const q = $("q").value.trim().toLowerCase(), co = $("company").value, age = +$("age").value, hide = $("hideTracked").checked;
-  const since = age ? Date.now() - age * 864e5 : 0;
+  const q = $("q").value.trim().toLowerCase(), co = $("company").value, age = $("age").value, hide = $("hideTracked").checked;
+  const days = n => Date.now() - n * 864e5;
+  const dateOk = j => !age || (age === "visit" ? sinceVisit(j)
+    : age[0] === "p" ? !!j.posted && Date.parse(j.posted) >= days(+age.slice(1)) : Date.parse(j.first_seen) >= days(+age));
   const base = data.jobs.filter(j =>
     (view === "all" || view === "channels" || j.match) && (view !== "new" || j.new) &&
     (view !== "channels" || j.source === "telegram") && (!co || j.company === co) &&
-    (!since || Date.parse(j.first_seen) >= since) && (!hide || !tracker[j.id]) &&
+    dateOk(j) && (!hide || !(tracker[j.id] || j.also?.some(x => tracker[x.id]))) &&
     (!q || `${j.company} ${j.title} ${j.location}`.toLowerCase().includes(q)));
   // Each menu's counts apply every other filter, so a count says what choosing it would show.
   const ok = {
@@ -667,10 +672,22 @@ function filtered() {
   const sort = $("sort").value;
   if (sort === "company") rows.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
   else if (sort === "posted") rows.sort((a, b) => (b.posted || "").localeCompare(a.posted || ""));
-  else if (sort === "fit") rows.sort((a, b) => (b.fit ?? -99) - (a.fit ?? -99) || (b.first_seen || "").localeCompare(a.first_seen || ""));
+  else if (sort === "fit") rows.sort((a, b) => score(b) - score(a) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   else rows.sort((a, b) => (b.new - a.new) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   return { rows, counts };
 }
+
+// Best fit adds freshness to the watcher's fit score: the first days after posting get the most callbacks.
+function freshness(j) {
+  if (!j.posted) return 0;
+  const d = (Date.now() - Date.parse(j.posted)) / 864e5;
+  return d <= 3 ? 2 : d > 30 ? -3 : 0;
+}
+function score(j) { return (j.fit ?? -99) + freshness(j); }
+
+// "New since my last visit": jobs first seen in a run after the data you last had open.
+const LAST_VISIT = "job-watch:last-visit", lastVisit = localStorage.getItem(LAST_VISIT);
+function sinceVisit(j) { return lastVisit ? (j.first_seen || "") > lastVisit : !!j.new; }
 
 // Newest-first lists are grouped by when a job appeared, so what is new reads first.
 function groupOf(j) {
@@ -736,7 +753,7 @@ function jobRow(j) {
   const li = el("li", null, { className: `row${j.id === paneId ? " cur" : ""}` });
   li.dataset.id = j.id;
   const title = el("div", null, { className: "title" });
-  if (j.new) title.append(el("span", null, { className: "dot", title: "New in the last run" }));
+  if (sinceVisit(j)) title.append(el("span", null, { className: "dot", title: lastVisit ? "New since your last visit" : "New in the last run" }));
   const url = safeUrl(j.url);
   const name = url ? el("a", j.title, { href: url, target: "_blank", rel: "noopener" })
     : el("button", j.title, { type: "button", className: "linkish" });
@@ -750,6 +767,7 @@ function jobRow(j) {
   if (j.level !== "Not stated") title.append(el("span", j.level, { className: "tag" }));
   if (j.experience) title.append(el("span", j.experience, { className: "tag" }));
   if (j.remote) title.append(el("span", "Remote", { className: "tag" }));
+  if (j.also) title.append(el("span", `+${j.also.length} more ${j.also.length > 1 ? "postings" : "posting"}`, { className: "tag" }));
   if (!j.match) title.append(el("span", "Outside filters", { className: "tag out" }));
   const sub = el("div", null, { className: "sub" });
   sub.append(el("b", j.company), ` · ${place(j).join(", ")} · ${ago(j.first_seen, true)}`);
@@ -971,7 +989,9 @@ function renderPane() {
     j.post ? ["Channel", el("a", `${j.channel} on Telegram`, { href: post, target: "_blank", rel: "noopener" })]
       : safeUrl(j.via) ? ["Job site", el("a", `${site(j.source)}`, { href: safeUrl(j.via), target: "_blank", rel: "noopener" })]
       : ["Job site", site(j.source)],
-    ["Your filters", j.match ? "Matches" : "Outside them"]]) {
+    ["Your filters", j.match ? "Matches" : "Outside them"],
+    ["Referrals", el("a", `Find people at ${j.company} on LinkedIn`, { target: "_blank", rel: "noopener",
+      href: `https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(`${j.company} engineer`)}` })]]) {
     const dd = el("dd");
     dd.append(v);
     facts.append(el("dt", k), dd);
@@ -980,6 +1000,19 @@ function renderPane() {
   const others = data.jobs.filter(o => o.company === j.company && o.id !== j.id)
     .sort((a, b) => (b.match - a.match) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   const parts = [head, h, ...(tags.childElementCount ? [tags] : []), actions, facts];
+  if (j.also) {
+    const h3 = el("h3", "Same title, other postings");
+    h3.append(el("span", j.also.length.toLocaleString(), { className: "n" }));
+    const ul = el("ul", null, { className: "also" });
+    for (const x of j.also) {
+      const li = el("li");
+      const u = safeUrl(x.url);
+      li.append(u ? el("a", x.location || "Location not given", { href: u, target: "_blank", rel: "noopener" }) : x.location || "—",
+        ` · ${site(x.source)}`);
+      ul.append(li);
+    }
+    parts.push(h3, ul);
+  }
   if (j.text) {  // a channel post is its own description
     const h3 = el("h3", "Post");
     parts.push(h3, el("p", j.text, { className: "post" }));
@@ -1301,8 +1334,25 @@ view = VIEWS.includes(hashView) ? hashView : (VIEWS.includes(p.view) ? p.view : 
 showView(hashView === "tracker" ? "tracker" : view, true);
 
 fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then(d => {
+  // One row per company and title: other postings of it (other cities, boards or teams) are listed in its pane.
+  // The row is the newest posting that matches your filters, else the newest.
+  const roles = new Map();
+  for (const j of d.jobs) {
+    const k = `${j.company}|${j.title}`.toLowerCase().replace(/\s+/g, " ");
+    (roles.get(k) || roles.set(k, []).get(k)).push(j);
+  }
+  d.jobs = [...roles.values()].map(g => {
+    const [first, ...rest] = [...g.filter(j => j.match), ...g.filter(j => !j.match)];
+    if (rest.length) {
+      first.also = rest;
+      first.places = [...new Set(g.flatMap(j => j.places))];
+      first.remote = g.some(j => j.remote); first.new = g.some(j => j.new);
+    }
+    return first;
+  });
   data = d;
-  byId = new Map(d.jobs.map(j => [j.id, j]));
+  byId = new Map(d.jobs.flatMap(j => [[j.id, j], ...(j.also || []).map(x => [x.id, j])]));
+  addEventListener("visibilitychange", () => { if (document.hidden) localStorage.setItem(LAST_VISIT, d.generated_at); });
   const s = d.stats, failed = Object.entries(d.failed || {});
   const matches = d.jobs.filter(j => j.match), fresh = matches.filter(j => j.new).length;
   $("n-new").textContent = fresh || "";
