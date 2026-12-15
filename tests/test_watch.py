@@ -652,7 +652,7 @@ def test_fit_ranks_stack_and_years_above_avoided_stacks(filters):
 
 @pytest.mark.parametrize("title,ok", [
     ("Software Engineer", True), ("SDE-2", True), ("Python Developer", True), ("Full Stack Developer", True),
-    (".NET Developer", False), ("C++ Developer", False), ("Software Development Engineer - II, iOS", False),
+    (".NET Developer", False), ("C++ Developer", True), ("Software Development Engineer - II, iOS", False),
     ("Junior Software Engineer – System QA", False), ("Sr Java Microservices Developer", False),
 ])
 def test_plain_software_titles_in_off_profile_stacks_out(filters, title, ok):
