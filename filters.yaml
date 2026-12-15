@@ -13,6 +13,12 @@ title:
     - full[\s-]?stack
     - platform
     - back[\s-]?end
+    # plain software roles, the 2-4 year openings Indian companies post most
+    - software
+    - sde
+    - swe
+    - developer
+    - python
   # ...and at least one of these, so "Support Agent" or "Platform Marketing Lead" stay out.
   require_any:
     - engineers?
@@ -37,6 +43,35 @@ title:
     - internship
     - sales
     - physical design  # chip design "backend", not software
+    # stacks and tracks outside your profile
+    - qa
+    - sdet
+    - test(ing)?
+    - quality
+    - ios
+    - android
+    - flutter
+    - mobile
+    - java
+    - \.net
+    - c\+\+
+    - embedded
+    - firmware
+    - salesforce
+    - sap
+    - servicenow
+    - mainframe
+    - cobol
+    - html
+    - email
+    - wordpress
+    - php
+    - shopify
+    - unity
+    - game
+    - abap
+    - autosar
+    - adas
 
 # Experience: a job whose posting asks for more years than this is not a match. Jobs that state no years stay.
 # Years come from the board's own field, or from the description (Greenhouse, Lever, Ashby, Recruitee, Himalayas).

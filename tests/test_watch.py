@@ -648,3 +648,17 @@ def test_fit_ranks_stack_and_years_above_avoided_stacks(filters):
     senior = enrich(job("Senior Backend Engineer"), filters)
     assert good["fit"] > senior["fit"] > java["fit"]
     assert good["skills"] == ["python", "langchain", "rag", "aws"]
+
+
+@pytest.mark.parametrize("title,ok", [
+    ("Software Engineer", True), ("SDE-2", True), ("Python Developer", True), ("Full Stack Developer", True),
+    (".NET Developer", False), ("C++ Developer", False), ("Software Development Engineer - II, iOS", False),
+    ("Junior Software Engineer – System QA", False), ("Sr Java Microservices Developer", False),
+])
+def test_plain_software_titles_in_off_profile_stacks_out(filters, title, ok):
+    assert title_ok_(title, filters) is ok
+
+
+def title_ok_(title, f):
+    from job_watch.watch import title_ok
+    return title_ok({"title": title}, f)

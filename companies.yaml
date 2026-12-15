@@ -220,6 +220,20 @@ companies:
   - {name: Zscaler, ats: greenhouse, token: zscaler}
   - {name: "Postman", ats: workday, token: "postman.wd108/careers"}
   - {name: "AIVOX", ats: zoho, token: "aivox.zohorecruit.com"}
+  # Indian startups with public boards and India openings (added Dec 15)
+  - {name: Unacademy, ats: smartrecruiters, token: unacademy}
+  - {name: Zluri, ats: keka, token: zluri}
+  - {name: "Kuku FM", ats: keka, token: kukufm}
+  - {name: Jupiter, ats: keka, token: jupiter}
+  - {name: Truecaller, ats: greenhouse, token: truecaller}
+  - {name: Bureau, ats: ashby, token: bureau}
+  - {name: Signzy, ats: keka, token: signzy}
+  - {name: Teachmint, ats: keka, token: teachmint}
+  - {name: Toddle, ats: keka, token: toddle}
+  - {name: Navi, ats: ashby, token: navi}
+  - {name: Dhan, ats: keka, token: raise}
+  - {name: WebEngage, ats: keka, token: webklipper}
+  - {name: Adda247, ats: keka, token: adda247}
   # Public Telegram channels: each post becomes a job, read from the channel's web preview at t.me/s/<token>.
   - {name: "AI Jobs", ats: telegram, token: AiIndiaJobs}
   - {name: "Off Campus Phodenge", ats: telegram, token: offcampus_phodenge}

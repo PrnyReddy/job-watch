@@ -31,7 +31,8 @@ TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
 
 
 def _rx(patterns):
-    return re.compile(r"\b(?:" + "|".join(patterns) + r")\b", re.I) if patterns else None
+    # A whole-word match that also works for terms starting or ending in a symbol, such as ".net" or "c++".
+    return re.compile(r"(?<!\w)(?:" + "|".join(patterns) + r")(?!\w)", re.I) if patterns else None
 
 
 def _terms(patterns):
