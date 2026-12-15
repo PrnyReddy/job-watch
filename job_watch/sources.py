@@ -259,7 +259,13 @@ def _india_facet(facets):
 WORKDAY_FACETS = {}
 
 
-def fetch_workday(company, max_pages=100):
+# Workday lists newest first. A read stops after this many pages (the newest 200 India jobs): older postings matter
+# least, and a big board's full read (Amgen: 34 pages) used to hit a 429 partway and lose everything.
+WORKDAY_MAX_PAGES = 10
+
+
+def fetch_workday(company, max_pages=None):
+    max_pages = max_pages or WORKDAY_MAX_PAGES
     """Workday pages at 20 postings, newest first. Ask for India only when the tenant has an India filter.
 
     With company["known"] (the job ids seen before), stop at the first page that holds a known job: the rest
