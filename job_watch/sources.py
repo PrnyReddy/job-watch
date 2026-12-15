@@ -30,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 USER_AGENT = "job-watch/0.1 (+https://github.com/PrnyReddy/job-watch)"
 
 URLS = {
-    "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{token}/jobs",
+    "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true",
     "lever": "https://api.lever.co/v0/postings/{token}?mode=json",
     "lever_eu": "https://api.eu.lever.co/v0/postings/{token}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{token}?includeCompensation=false",
@@ -82,7 +82,8 @@ def normalize(company, raw):
     """Turn one board's raw response into a list of jobs in the shared schema."""
     ats, token, name = company["ats"], company["token"], company["name"]
 
-    def job(job_id, title, location, url, posted, updated, experience=None):
+    def job(job_id, title, location, url, posted, updated, experience=None, desc=None):
+        desc = _plain(desc)
         return {
             "id": f"{ats}:{token}:{job_id}",
             "company": name,
@@ -92,13 +93,14 @@ def normalize(company, raw):
             "posted": _iso(posted),
             "updated": _iso(updated),
             "source": ats,
-            "experience": experience,
+            "experience": experience or years_in(desc),
+            **({"desc": desc[:8000]} if desc else {}),  # for the run's fit score only; watch drops it before saving
         }
 
     if ats == "greenhouse":
         return [
             job(j["id"], j["title"], (j.get("location") or {}).get("name", ""), j["absolute_url"],
-                j.get("first_published"), j.get("updated_at"))
+                j.get("first_published"), j.get("updated_at"), None, html.unescape(j.get("content") or ""))
             for j in raw["jobs"]
         ]
     if ats in ("lever", "lever_eu"):
@@ -107,7 +109,9 @@ def normalize(company, raw):
             cats = j.get("categories") or {}
             country = "India" if j.get("country") == "IN" else ""
             loc = _join(cats.get("location"), *(cats.get("allLocations") or []), country)
-            out.append(job(j["id"], j.get("text"), loc, j["hostedUrl"], j.get("createdAt"), None))
+            lists = " ".join(f"{l.get('text', '')} {l.get('content', '')}" for l in j.get("lists") or [])
+            out.append(job(j["id"], j.get("text"), loc, j["hostedUrl"], j.get("createdAt"), None, None,
+                           f"{j.get('descriptionPlain') or ''} {lists} {j.get('additionalPlain') or ''}"))
         return out
     if ats == "ashby":
         out = []
@@ -117,7 +121,7 @@ def normalize(company, raw):
             country = (((j.get("address") or {}).get("postalAddress") or {}).get("addressCountry")) or ""
             secondary = [s.get("location") for s in j.get("secondaryLocations") or []]
             loc = _join(j.get("location"), *secondary, country)
-            out.append(job(j["id"], j.get("title"), loc, j["jobUrl"], j.get("publishedAt"), None))
+            out.append(job(j["id"], j.get("title"), loc, j["jobUrl"], j.get("publishedAt"), None, None, j.get("descriptionPlain")))
         return out
     if ats == "smartrecruiters":
         out = []
@@ -135,7 +139,8 @@ def normalize(company, raw):
         for j in raw["offers"]:
             others = [x for l in j.get("locations") or [] for x in (l.get("name"), l.get("country"))]
             loc = _join(j.get("location"), j.get("city"), j.get("country"), *others)
-            out.append(job(j["id"], j.get("title"), loc, j.get("careers_url"), j.get("published_at"), j.get("updated_at")))
+            out.append(job(j["id"], j.get("title"), loc, j.get("careers_url"), j.get("published_at"), j.get("updated_at"), None,
+                           f"{j.get('description') or ''} {j.get('requirements') or ''}"))
         return out
     if ats == "zoho":
         out = []
@@ -176,7 +181,7 @@ def normalize(company, raw):
                      else "; ".join(places) or "Worldwide")
             posted = datetime.fromtimestamp(int(j["pubDate"]), timezone.utc).isoformat(timespec="seconds") if j.get("pubDate") else None
             out.append({**job(j["guid"].split("/companies/")[-1], j.get("title"), f"Remote; {where}", j["applicationLink"],
-                              posted, None), "company": j.get("companyName") or name, "via": j["guid"]})
+                              posted, None, None, j.get("description")), "company": j.get("companyName") or name, "via": j["guid"]})
         return out
     if ats == "workday":
         host, site = _workday(token)
@@ -337,6 +342,28 @@ def _unwrap(url):
 
 
 YEARS = re.compile(r"\b(\d{1,2}\s*(?:[-–]|to)\s*\d{1,2}|\d{1,2}\+?)\s*(?:years?|yrs?)\b", re.I)
+# In a job description, a year count only counts when it is about experience: "3+ years of Python experience",
+# "Experience: 2-4 years". "Founded 10 years ago" is not.
+_N = r"(\d{1,2}\s*\+?\s*(?:(?:[-–]|to)\s*\d{1,2}\s*\+?)?)\s*(?:years?|yrs?)"
+EXPERIENCE = re.compile(rf"\b{_N}(?:['’]s?)?\s+(?:of\s+)?(?:[\w/.+#,-]+\s+){{0,5}}?(?:experience|exp\b)"
+                        rf"|\bexperience\s*(?:of|:|-|–|required:?)?\s*(?:minimum\s+|at least\s+)?{_N}\b", re.I)
+
+
+def _plain(text):
+    """HTML or plain text -> one line of plain text."""
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+
+
+def years_in(text):
+    """The years of experience a description asks for, as "3+ years" or "2-4 years", or None.
+    shortcut: the first mention wins, so "3+ years required, 5+ preferred" reads as 3+; good enough for a filter."""
+    m = EXPERIENCE.search(text or "")
+    if not m:
+        return None
+    n = re.sub(r"\s+", "", m.group(1) or m.group(2)).replace("to", "-").replace("–", "-")
+    return f"{n} years" if int(re.match(r"\d+", n).group()) <= 20 else None
 
 
 def telegram_fields(text, links):

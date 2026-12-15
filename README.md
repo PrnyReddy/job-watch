@@ -65,6 +65,13 @@ Edit [`filters.yaml`](filters.yaml). A title must contain an `include` word and 
 word, and no `exclude` word. The location must contain a `location.include` word. Each entry is a
 case-insensitive regex matched as a whole word, so `india` does not match "Indiana".
 
+`experience.max_years` hides jobs that ask for more years than that. Years come from the board's own
+field or from the description, where the board sends one (Greenhouse, Lever, Ashby, Recruitee,
+Himalayas, Keka, Zoho, Telegram); jobs that state no years stay. `fit` ranks matches, best first:
++3 for each `fit.title` term in the title, +1 for each `fit.skills` term in the title or
+description (up to 6), -4 for each `fit.avoid` term in the title, +2 when the years fit. New-match
+alerts list the best fits first, and the portal's "Best fit" sort shows why each job fits.
+
 ## Alerts
 
 - **GitHub issue (default).** Each run with new matches opens one issue, assigned to you, so

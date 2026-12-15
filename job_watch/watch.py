@@ -34,8 +34,17 @@ def _rx(patterns):
     return re.compile(r"\b(?:" + "|".join(patterns) + r")\b", re.I) if patterns else None
 
 
+def _terms(patterns):
+    """(display name, regex) for each fit term. Not \\b-wrapped, so ".net" and "c++" work."""
+    return [(re.sub(r"[\\?()]", "", re.sub(r"\[[^\]]*\]\??", " ", p)).replace("|", "/"),
+             re.compile(rf"(?<![\w.+#])(?:{p})(?![\w+#])", re.I)) for p in patterns or []]
+
+
 def compile_filters(cfg):
+    fit = cfg.get("fit") or {}
     return {
+        "max_years": (cfg.get("experience") or {}).get("max_years"),
+        "fit_title": _terms(fit.get("title")), "fit_skills": _terms(fit.get("skills")), "fit_avoid": _terms(fit.get("avoid")),
         "include": _rx(cfg["title"]["include"]),
         "require": _rx(cfg["title"].get("require_any")),
         "exclude": _rx(cfg["title"].get("exclude")),
@@ -63,8 +72,33 @@ def location_ok(job, f):
     return bool(f["bare_remote"] and re.fullmatch(r"\s*remote\s*", loc, re.I))
 
 
+def min_years(job):
+    """The low end of the experience a job asks for ("3-5 years" -> 3), or None if it does not say."""
+    m = re.match(r"\s*(\d+)", job.get("experience") or "")
+    return int(m.group(1)) if m else None
+
+
+def years_ok(job, f):
+    years = min_years(job)
+    return f.get("max_years") is None or years is None or years <= f["max_years"]
+
+
 def matches(job, f):
-    return title_ok(job, f) and location_ok(job, f)
+    return title_ok(job, f) and location_ok(job, f) and years_ok(job, f)
+
+
+def fit(job, f):
+    """A rough score for ranking matches, and the skills it found. No model: terms from filters.yaml and the years."""
+    title, text = job["title"], job.get("desc") or job.get("text") or ""
+    score = 3 * sum(1 for _, rx in f.get("fit_title", []) if rx.search(title))
+    skills = [name for name, rx in f.get("fit_skills", []) if rx.search(title) or rx.search(text)]
+    score += min(len(skills), 6) - 4 * sum(1 for _, rx in f.get("fit_avoid", []) if rx.search(title))
+    years = min_years(job)
+    if years is not None and f.get("max_years") is not None:
+        score += 2 if years <= f["max_years"] else -4
+    elif job.get("level") in ("Senior", "Staff", "Lead+"):
+        score -= 2  # a senior title that states no years usually wants more than a few
+    return score, skills
 
 
 # Level is a guess from the title: few boards publish experience, and none in the same way. First rule wins.
@@ -87,15 +121,19 @@ PLACES = [
 PLACES = [(name, re.compile(rx, re.I)) for name, rx in PLACES]
 
 
-def enrich(job):
-    """Add the fields the portal filters on: level, remote and places."""
+def enrich(job, f=None):
+    """Add the fields the portal filters on: level, remote, places and, with filters, fit. Drops the description."""
     title, loc = job["title"], job["location"] or ""
     level = next((name for name, rx in LEVELS if rx.search(title)), "Not stated")
     if level == "Not stated" and (m := re.match(r"\s*(\d+)", job.get("experience") or "")):
         years = int(m.group(1))  # the low end of "1-3 years", from boards that publish experience
         level = "Entry" if years < 2 else "Mid" if years < 5 else "Senior" if years < 8 else "Staff"
     places = [name for name, rx in PLACES if rx.search(loc)]
-    return {**job, "level": level, "remote": bool(REMOTE.search(loc)), "places": places}
+    out = {**job, "level": level, "remote": bool(REMOTE.search(loc)), "places": places}
+    if f is not None:
+        out["fit"], out["skills"] = fit(out, f)
+    out.pop("desc", None)  # descriptions would make data/jobs.json huge
+    return out
 
 
 def diff(state, results):
@@ -261,13 +299,16 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     for k in partial & set(new_state):  # a partial read does not see closed jobs: keep known ids until a full read
         new_state[k] = sorted(set(new_state[k]) | set(state[k]))
     all_jobs = [j for jobs in results.values() if jobs for j in jobs]
-    located = [enrich(j) for j in all_jobs if location_ok(j, filters)]
-    matched = [j for j in located if title_ok(j, filters)]
+    located = [enrich(j, filters) for j in all_jobs if location_ok(j, filters)]
+    matched = [j for j in located if title_ok(j, filters) and years_ok(j, filters)]
     new_ids = {j["id"] for j in new_jobs}
-    new_matches = [j for j in matched if j["id"] in new_ids]
+    new_matches = sorted((j for j in matched if j["id"] in new_ids), key=lambda j: -j.get("fit", 0))  # best fit first
     latest = snapshot(matched, new_ids, prev, set(failed), now)
+    for j in latest:  # matches kept from a failed board's last run may predate fit scores
+        if "fit" not in j:
+            j["fit"], j["skills"] = fit(j, filters)
     match_ids = {m["id"] for m in latest}
-    in_locations = [{**j, "match": j["id"] in match_ids}
+    in_locations = [{**j, "match": j["id"] in match_ids, **({} if "fit" in j else dict(zip(("fit", "skills"), fit(j, filters))))}
                     for j in snapshot(located, new_ids, prev_jobs, set(failed), now)]
     # Job boards that channel posts link to and that are not watched yet: one click away from being added.
     suggest, channel_names = {}, {c["name"] for c in companies if c["ats"] == "telegram"}

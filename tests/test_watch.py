@@ -612,3 +612,39 @@ def test_add_company_goes_into_companies_not_into_not_suggested(repo):
     add_company(repo, "https://t.me/AiIndiaJobs", "AI Jobs")
     cfg = yaml.safe_load((repo / "companies.yaml").read_text())
     assert cfg["not_suggested"] == ["greenhouse:x"] and cfg["companies"][-1]["token"] == "AiIndiaJobs"
+
+
+# Experience and fit
+
+@pytest.mark.parametrize("text,years", [
+    ("We need 3+ years of Python experience.", "3+ years"), ("Experience: 2-4 years", "2-4 years"),
+    ("Minimum 4 to 6 years of relevant work experience", "4-6 years"), ("5 years’ experience in backend", "5 years"),
+    ("<li>7+ years of hands-on software engineering experience</li>", "7+ years"),
+    ("Founded 10 years ago, we build tools.", None), ("", None),
+])
+def test_years_in_description(text, years):
+    assert sources.years_in(sources._plain(text)) == years
+
+
+def test_description_gives_experience_and_is_dropped_before_saving(filters):
+    raw = {"jobs": [{"id": 1, "title": "Backend Engineer", "location": {"name": "Bengaluru, India"}, "absolute_url": "u",
+                     "content": "&lt;p&gt;3+ years of experience with Python, FastAPI and Kafka&lt;/p&gt;"}]}
+    j = normalize({"name": "X", "ats": "greenhouse", "token": "x"}, raw)[0]
+    assert j["experience"] == "3+ years" and "FastAPI" in j["desc"]
+    e = enrich(j, filters)
+    assert "desc" not in e and {"python", "fastapi", "kafka"} <= set(e["skills"]) and e["fit"] > 0
+
+
+def test_years_cap_hides_senior_postings_but_keeps_unstated(filters):
+    assert filters["max_years"] == 4
+    ok = {**job("AI Engineer"), "experience": "2-4 years"}
+    too_many = {**job("AI Engineer"), "experience": "5+ years"}
+    assert matches(ok, filters) and not matches(too_many, filters) and matches(job("AI Engineer"), filters)
+
+
+def test_fit_ranks_stack_and_years_above_avoided_stacks(filters):
+    good = enrich({**job("GenAI Backend Engineer"), "experience": "3 years", "desc": "Python, LangChain, RAG, AWS"}, filters)
+    java = enrich({**job("Java Backend Engineer"), "desc": "Java, Spring"}, filters)
+    senior = enrich(job("Senior Backend Engineer"), filters)
+    assert good["fit"] > senior["fit"] > java["fit"]
+    assert good["skills"] == ["python", "langchain", "rag", "aws"]

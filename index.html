@@ -404,7 +404,7 @@
             <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
           </select>
           <select class="pill" id="sort" aria-label="Sort">
-            <option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
+            <option value="fit">Best fit</option><option value="seen">Newest first</option><option value="posted">Posted date</option><option value="company">Company A–Z</option>
           </select>
           <label class="toggle"><input type="checkbox" id="hideTracked"> Hide tracked</label>
           <button class="clear" id="reset" type="button" hidden>Clear filters</button>
@@ -646,6 +646,7 @@ function filtered() {
   const sort = $("sort").value;
   if (sort === "company") rows.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
   else if (sort === "posted") rows.sort((a, b) => (b.posted || "").localeCompare(a.posted || ""));
+  else if (sort === "fit") rows.sort((a, b) => (b.fit ?? -99) - (a.fit ?? -99) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   else rows.sort((a, b) => (b.new - a.new) || (b.first_seen || "").localeCompare(a.first_seen || ""));
   return { rows, counts };
 }
@@ -746,7 +747,7 @@ function render({ enter = false } = {}) {
   $("viewTitle").firstChild.textContent = VIEW_TITLES[view] || "Matches";
   $("viewCount").textContent = data.generated_at ? rows.length.toLocaleString() : "";
   const filtersOn = sel.levels.size + sel.places.size + sel.sites.size + ["q", "company", "age"].filter(id => $(id).value).length
-    + ($("hideTracked").checked ? 1 : 0) + ($("sort").value !== "seen" ? 1 : 0);
+    + ($("hideTracked").checked ? 1 : 0) + ($("sort").value !== "fit" ? 1 : 0);
   $("reset").hidden = !filtersOn;
   ["company", "age"].forEach(id => $(id).classList.toggle("on", !!$(id).value));
   renderTracker();
@@ -943,7 +944,8 @@ function renderPane() {
   };
   const facts = el("dl", null, { className: "facts" });
   for (const [k, v] of [["Location", j.location || "Not given"], ["Cities", place(j).join(", ")],
-    ["Experience", j.experience || "Not given"], ["Level", j.level === "Not stated" ? "Not stated" : `${j.level} (guessed)`],
+    ["Experience", j.experience || "Not given"],
+    ["Fits because", j.skills?.length ? j.skills.join(", ") : j.fit != null ? "Title only" : "Not scored yet"], ["Level", j.level === "Not stated" ? "Not stated" : `${j.level} (guessed)`],
     ["First seen", when(j.first_seen)], ["Posted", when(j.posted)],
     j.post ? ["Channel", el("a", `${j.channel} on Telegram`, { href: post, target: "_blank", rel: "noopener" })]
       : safeUrl(j.via) ? ["Job site", el("a", `${site(j.source)}`, { href: safeUrl(j.via), target: "_blank", rel: "noopener" })]
@@ -1218,7 +1220,7 @@ $("more").onclick = () => {
 };
 $("reset").onclick = () => {
   for (const id of ["q", "company", "age"]) $(id).value = "";
-  $("sort").value = "seen"; $("hideTracked").checked = false;
+  $("sort").value = "fit"; $("hideTracked").checked = false;
   sel.levels.clear(); sel.places.clear(); sel.sites.clear(); shown = PAGE; render({ enter: true });
 };
 

@@ -38,6 +38,64 @@ title:
     - sales
     - physical design  # chip design "backend", not software
 
+# Experience: a job whose posting asks for more years than this is not a match. Jobs that state no years stay.
+# Years come from the board's own field, or from the description (Greenhouse, Lever, Ashby, Recruitee, Himalayas).
+experience:
+  max_years: 4
+
+# Fit ranks the matches, best first. Terms are case-insensitive regular expressions.
+fit:
+  # +3 for each one in the title
+  title:
+    - gen ?ai
+    - ai
+    - llms?
+    - agents?
+    - agentic
+    - ml
+    - machine learning
+    - full[\s-]?stack
+    - back[\s-]?end
+    - python
+  # +1 for each one in the title or description, up to 6
+  skills:
+    - python
+    - typescript
+    - javascript
+    - node(\.?js)?
+    - fastapi
+    - express
+    - react
+    - next\.?js
+    - langchain
+    - langgraph
+    - autogen
+    - rag
+    - openai
+    - bedrock
+    - kafka
+    - postgres(ql)?
+    - mongodb
+    - redis
+    - elasticsearch
+    - docker
+    - kubernetes
+    - aws
+    - azure
+  # -4 for each one in the title: stacks that would be the core of the job
+  avoid:
+    - java
+    - spring
+    - \.net
+    - c\+\+
+    - "c#"
+    - embedded
+    - firmware
+    - rtos
+    - scada
+    - plc
+    - mainframe
+
 location:
   # The location text must contain one of these. Lever's country code and Ashby's
   # address country are added to the location text, so "India" covers most boards.
