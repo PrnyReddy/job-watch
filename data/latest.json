@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-15T07:00:23+00:00",
+ "generated_at": "2026-12-15T10:00:27+00:00",
  "stats": {
   "boards": 227,
   "boards_ok": 185,
   "boards_failed": 42,
   "boards_seeded": 0,
-  "jobs_seen": 25870,
+  "jobs_seen": 25812,
   "matches": 683,
-  "new_matches": 3,
-  "jobs_in_locations": 8868
+  "new_matches": 10,
+  "jobs_in_locations": 8856
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -56,6 +56,228 @@
  },
  "matches": [
   {
+   "id": "telegram:itreferral_jobs:11590",
+   "company": "Accenture",
+   "title": "Application Developer",
+   "location": "Noida, India",
+   "url": "https://www.linkedin.com/jobs/view/4448325376/",
+   "posted": "2026-12-15T09:30:58+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "itreferral_jobs",
+   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Application Developer\n\ud83c\udfe2 Company: Accenture\n\ud83d\udccd Location: Noida, India\n\nJoin Accenture's global team and build innovative digital solutions! Work with cutting-edge technology across 40+ industries. \ud83d\ude80\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4448325376/\n\n#ITJobs #ApplicationDeveloper #TechJobs #Accenture #Hiring #NoidaJobs #DevJobs #CareerOpportunity\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udcc9 Tech Layoff Tracker + Career Navigator!\n\ud83d\udd39 Stay ahead with live layoff updates & career guidance\n\ud83d\udc49 Check Now: https://careertoolkit.in",
+   "post": "https://t.me/itreferral_jobs/11590",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Noida"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000167117062",
+   "company": "Bosch",
+   "title": "Full-Stack Automation Developer:",
+   "location": "bengaluru, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167117062",
+   "posted": "2026-12-15T09:47:38.822Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "smartrecruiters:BoschGroup:744000167116495",
+   "company": "Bosch",
+   "title": "[BD] DevOps / Platform Engineer",
+   "location": "bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167116495",
+   "posted": "2026-12-15T09:46:51.328Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:itreferral_jobs:11584",
+   "company": "GoTrust Mass",
+   "title": "Python Developer",
+   "location": "",
+   "url": "https://go.acciojob.com/EUGgK8",
+   "posted": "2026-12-15T08:26:08+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "itreferral_jobs",
+   "text": "*\ud83d\udea8\ud83d\udd25 GoTrust Mass Hiring Announced for Freshers \ud83d\ude31*\n\n\ud83c\udf93 Eligibility: Any Degree || Any Branch\n(2023, 2024, 2025, 2026 & 2027 batches)\n\n\ud83d\udcbc Role: Python Developer\n\ud83d\udc49 *Apply Link:* https://go.acciojob.com/EUGgK8\n\n\ud83d\udcbc Role: Software / Full Stack Developer\n\ud83d\udc49 *Apply Link:* https://go.acciojob.com/MmB6y5\n\n\u2705 Skills Required: Basics of Python\n\u2705 NO Resume shortlisting\n\u2705 Direct Assessment Opportunities\n\ud83d\udcb0 CTC: Up to \u20b95 LPA\n\n*\u26a1 Apply ASAP! Openings may close anytime. Don't miss out!*",
+   "post": "https://t.me/itreferral_jobs/11584",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "fit": 4,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:dot_aware:15413",
+   "company": "Inspira Education",
+   "title": "Full Stack Software Engineer - Cloud & SaaS",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502288839",
+   "posted": "2026-12-15T09:18:11+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": "1-3 years",
+   "channel": "dot_aware",
+   "text": "\ud83d\udcccInspira Education is hiring for Full Stack Software Engineer - Cloud & SaaS\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
+   "post": "https://t.me/dot_aware/15413",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "fit": 5,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:dot_aware:15418",
+   "company": "Inspira Education",
+   "title": "React Native Developer",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502288839",
+   "posted": "2026-12-15T09:18:41+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": "1-3 years",
+   "channel": "dot_aware",
+   "text": "\ud83d\udcccInspira Education is hiring for React Native Developer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
+   "post": "https://t.me/dot_aware/15418",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "fit": 3,
+   "skills": [
+    "react"
+   ],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:dot_aware:15415",
+   "company": "Inspira Education",
+   "title": "Software Engineer",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502288839",
+   "posted": "2026-12-15T09:18:25+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": "1-3 years",
+   "channel": "dot_aware",
+   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
+   "post": "https://t.me/dot_aware/15415",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "fit": 2,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:dot_aware:15417",
+   "company": "Inspira Education",
+   "title": "Software Engineer",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502288839",
+   "posted": "2026-12-15T09:18:38+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": "1-3 years",
+   "channel": "dot_aware",
+   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
+   "post": "https://t.me/dot_aware/15417",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "fit": 2,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:dot_aware:15416",
+   "company": "Inspira Education",
+   "title": "Software Engineer, CX",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502288839",
+   "posted": "2026-12-15T09:18:31+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": "1-3 years",
+   "channel": "dot_aware",
+   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer, CX\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
+   "post": "https://t.me/dot_aware/15416",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [],
+   "fit": 2,
+   "skills": [],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:visa.wd5/Visa:REF090789W",
+   "company": "Visa",
+   "title": "Data Scientist (Python, ML Scientist, Statistical Modelling, End to End Model Development) (3-5 years)",
+   "location": "IN - Bengaluru, India",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-Scientist--Python--ML-Scientist--Statistical-Modelling--End-to-End-Model-Development---3-5-years-_REF090789W",
+   "posted": "2026-12-15",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T10:00:27+00:00",
+   "new": true
+  },
+  {
    "id": "smartrecruiters:BoschGroup:744000167088911",
    "company": "Bosch",
    "title": "Application SW Developer (Model-based) for Steering Platform",
@@ -73,7 +295,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T07:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:outsourced-pro-global/jobs/full-stack-ai-engineer-react-nestjs-india",
@@ -101,7 +323,7 @@
     "docker"
    ],
    "first_seen": "2026-12-15T07:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "greenhouse:razorpaysoftwareprivatelimited:4746961005",
@@ -121,7 +343,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-15T07:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:10decoders:141382",
@@ -980,46 +1202,6 @@
    "new": false
   },
   {
-   "id": "smartrecruiters:BoschGroup:744000166829988",
-   "company": "Bosch",
-   "title": "EAD2-JD003 Drive Software Developer",
-   "location": "hosur road bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829988",
-   "posted": "2026-12-13T19:02:25.890Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 0,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166829858",
-   "company": "Bosch",
-   "title": "EAD2-JD004 Senior Drive Software Engineer",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829858",
-   "posted": "2026-12-13T19:01:25.197Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "smartrecruiters:BoschGroup:744000161220364",
    "company": "Bosch",
    "title": "HMI Developer - EPS1",
@@ -1306,26 +1488,6 @@
    "location": "bangalore, India",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155527049",
    "posted": "2026-10-14T14:06:45.724Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000155525251",
-   "company": "Bosch",
-   "title": "Sr MATLAB ASW Developer -EDC3",
-   "location": "bangalore, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155525251",
-   "posted": "2026-10-14T14:06:06.353Z",
    "updated": null,
    "source": "smartrecruiters",
    "experience": null,
@@ -2427,29 +2589,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -2470,6 +2609,29 @@
     "docker",
     "kubernetes",
     "aws"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -3130,30 +3292,6 @@
    "new": false
   },
   {
-   "id": "telegram:dot_aware:15375",
-   "company": "Mellow Vault",
-   "title": "Software Developer - Fresher",
-   "location": "Noida",
-   "url": "https://cutshort.io/job/Software-Developer-Fresher-Noida-Mellow-Vault-DCz51CLT",
-   "posted": "2026-12-09T16:07:17+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "0 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccMellow Vault is hiring for Software Developer - Fresher\nExperience: 0 years\nSalary: 3-4 LPA\nApply here: https://cutshort.io/job/Software-Developer-Fresher-Noida-Mellow-Vault-DCz51CLT",
-   "post": "https://t.me/dot_aware/15375",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Noida"
-   ],
-   "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "telegram:offcampus_phodenge:4206",
    "company": "Microsoft",
    "title": "Software Engineer 2",
@@ -3197,30 +3335,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -3243,6 +3357,30 @@
     "mongodb",
     "docker",
     "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
     "aws",
     "azure"
    ],
@@ -4032,28 +4170,6 @@
    "new": false
   },
   {
-   "id": "telegram:dot_aware:15374",
-   "company": "Siemens",
-   "title": "Software Development Engineer - CFD",
-   "location": "",
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524281",
-   "posted": "2026-12-09T16:07:11+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "0 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccSiemens is hiring for Software Development Engineer - CFD\nExperience: 0 years\nSalary: 18-24 LPA\nApply here: https://jobs.siemens.com/en_US/externaljobs/JobDetail/524281",
-   "post": "https://t.me/dot_aware/15374",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "telegram:offcampus_phodenge:4211",
    "company": "Siemens Healthineers",
    "title": "Software Trainee Engineer",
@@ -4199,28 +4315,6 @@
    "skills": [
     "javascript"
    ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15383",
-   "company": "Strive Health",
-   "title": "Software Development Engineer I",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/strivehealth/jobs/4733673006",
-   "posted": "2026-12-10T16:05:21+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "2 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccStrive Health is hiring for Software Development Engineer I\nExperience: 2 years\nSalary: $$44K-$50K\nApply here: https://job-boards.greenhouse.io/strivehealth/jobs/4733673006",
-   "post": "https://t.me/dot_aware/15383",
-   "board": "greenhouse:strivehealth",
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 2,
-   "skills": [],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
@@ -4838,7 +4932,7 @@
    "title": "Software Engineer - Sr. Consultant level (10 - 13 years of exp in Python, strong GenAI solution development, Azure OpenAI, Azure AI Foundry, Azure AI Search)",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -4968,7 +5062,7 @@
    "title": "Staff Data Platform Engineer",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Staff-Data-Engineer_REF089058W",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -5275,30 +5369,6 @@
     "kubernetes",
     "aws",
     "azure"
-   ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15377",
-   "company": "CGI",
-   "title": "Software Engineering - Python AI Apprentice",
-   "location": "",
-   "url": "https://go.acciojob.com/tLKbw4",
-   "posted": "2026-12-10T09:22:18+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "0 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\ude80 CGI Hiring Freshers, Apply Now!!\n\n\ud83d\udcbc Role: Software Engineering - Python AI Apprentice\n\ud83c\udf93 Qualification: Bachelor's degree (or pursuing final year) in: CS, IT, AI, Data Science, Electronics & Communication, Related engineering disciplines\n\ud83d\udc76 Experience: Fresher (0 Years)\n\n\ud83e\udd16 Python + AI opportunity for freshers!\n\n\ud83d\udd17 Apply Here: https://go.acciojob.com/tLKbw4\n\n\u2764\ufe0f\ud83d\udc6c Share this opportunity with your friends! \ud83d\udc6b\u2728",
-   "post": "https://t.me/dot_aware/15377",
-   "board": null,
-   "level": "Intern",
-   "remote": false,
-   "places": [],
-   "fit": 9,
-   "skills": [
-    "python"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -5677,28 +5747,6 @@
    "places": [
     "Bengaluru"
    ],
-   "fit": 5,
-   "skills": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15373",
-   "company": "MagnovaLabs",
-   "title": "Back End Developer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4497425238",
-   "posted": "2026-12-09T16:07:04+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccMagnovaLabs is hiring for Back End Developer\nExperience: 1-3 years\nSalary: 3-4 LPA\nApply here: https://www.linkedin.com/jobs/view/4497425238",
-   "post": "https://t.me/dot_aware/15373",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
    "fit": 5,
    "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
@@ -7493,7 +7541,7 @@
   {
    "id": "keka:gdtc:118752",
    "company": "GDTC",
-   "title": "Sr Full Stack Developer",
+   "title": "Senior Full Stack Developer",
    "location": "Mumbai; India; Navi Mumbai",
    "url": "https://gdtc.keka.com/careers/jobdetails/118752",
    "posted": "2026-02-09T07:00:52.17Z",
@@ -12590,31 +12638,6 @@
    "new": false
   },
   {
-   "id": "smartrecruiters:BoschGroup:744000166828398",
-   "company": "Bosch",
-   "title": "Backend Developer (FastAPI, Python, AWS, MongoDB)",
-   "location": "bengaluru, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828398",
-   "posted": "2026-12-13T18:20:50.543Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 10,
-   "skills": [
-    "python",
-    "fastapi",
-    "mongodb",
-    "aws"
-   ],
-   "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
    "id": "smartrecruiters:BoschGroup:744000162446433",
    "company": "Bosch",
    "title": "Data Engineering & Agentic AI",
@@ -12733,26 +12756,6 @@
    "skills": [
     "azure"
    ],
-   "first_seen": "2026-12-14T04:46:23+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:BoschGroup:744000166828438",
-   "company": "Bosch",
-   "title": "Machine Learning Engineer",
-   "location": "bengaluru, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828438",
-   "posted": "2026-12-13T18:22:11.125Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 3,
-   "skills": [],
    "first_seen": "2026-12-14T04:46:23+00:00",
    "new": false
   },
@@ -14711,29 +14714,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -14747,6 +14727,29 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "fit": 5,
    "skills": [
