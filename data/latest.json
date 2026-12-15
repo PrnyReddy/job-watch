@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T20:08:57+00:00",
+ "generated_at": "2026-12-15T20:12:41+00:00",
  "stats": {
   "boards": 227,
   "boards_ok": 185,
   "boards_failed": 42,
   "boards_seeded": 0,
-  "jobs_seen": 25822,
+  "jobs_seen": 25820,
   "matches": 688,
   "new_matches": 0,
   "jobs_in_locations": 8869
@@ -14814,29 +14814,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -14850,6 +14827,29 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "fit": 5,
    "skills": [
