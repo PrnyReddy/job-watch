@@ -20,7 +20,7 @@
   "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:amat.wd1/External": {
-  "tried": "2026-12-15T21:51:36+00:00"
+  "tried": "2026-12-16T01:00:29+00:00"
  },
  "workday:amgen.wd1/Careers": {
   "tried": "2026-12-16T00:00:25+00:00"
@@ -138,7 +138,7 @@
   "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:cat.wd5/CaterpillarCareers": {
-  "tried": "2026-12-15T22:00:23+00:00"
+  "tried": "2026-12-16T01:00:29+00:00"
  },
  "workday:chevron.wd5/jobs": {
   "facets": {
@@ -285,10 +285,10 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:gehc.wd5/GEHC_ExternalSite": {
-  "tried": "2026-12-15T22:00:23+00:00"
+  "tried": "2026-12-16T01:00:29+00:00"
  },
  "workday:gevernova.wd5/Vernova_ExternalSite": {
-  "tried": "2026-12-15T22:00:23+00:00"
+  "tried": "2026-12-16T01:00:29+00:00"
  },
  "workday:ghr.wd1/lateral-ba_continuum": {
   "tried": "2026-12-16T00:00:25+00:00"
@@ -440,7 +440,7 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:novartis.wd3/Novartis_Careers": {
-  "tried": "2026-12-15T22:00:23+00:00"
+  "tried": "2026-12-16T01:00:29+00:00"
  },
  "workday:nvidia.wd5/NVIDIAExternalCareerSite": {
   "facets": {
