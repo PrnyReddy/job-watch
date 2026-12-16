@@ -16,14 +16,14 @@
    ]
   },
   "full": "2026-12-15T21:46:05+00:00",
-  "ok": "2026-12-15T21:46:05+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:amat.wd1/External": {
   "tried": "2026-12-15T21:51:36+00:00"
  },
  "workday:amgen.wd1/Careers": {
-  "tried": "2026-12-15T21:51:36+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:analogdevices.wd1/External": {
   "facets": {
@@ -56,7 +56,20 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:bentleysystems.wd5/bentley": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "facets": {
+   "locations": [
+    "85ad544f8e991002017ae7e2a3790000",
+    "85ad544f8e991002017b2f9b5d590000",
+    "275c06b6038d10020142db8c4baa0000",
+    "85ad544f8e991002017af9fce0a90000",
+    "85ad544f8e991002017af6628bc00000",
+    "756c8ebe39b810013e8045bea4780000",
+    "49dbec23204a10013e847645bcbb0000"
+   ]
+  },
+  "full": "2026-12-16T00:00:25+00:00",
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:blackrock.wd1/BlackRock_Professional": {
   "facets": {
@@ -115,7 +128,14 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:cardinalhealth.wd1/EXT": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-16T00:00:25+00:00",
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:cat.wd5/CaterpillarCareers": {
   "tried": "2026-12-15T22:00:23+00:00"
@@ -190,11 +210,17 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:equifax.wd5/External": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:equinix.wd1/External": {
-  "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-16T00:00:25+00:00",
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:expedia.wd108/search": {
   "facets": {
@@ -231,8 +257,8 @@
    ]
   },
   "full": "2026-12-15T21:46:05+00:00",
-  "ok": "2026-12-15T21:46:05+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:fiserv.wd5/EXT": {
   "facets": {
@@ -265,15 +291,21 @@
   "tried": "2026-12-15T22:00:23+00:00"
  },
  "workday:ghr.wd1/lateral-ba_continuum": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:hp.wd5/ExternalCareerSite": {
-  "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "facets": {
+   "Location_Country": [
+    "c4f78be1a8f14da0ab49ce1162348a5e"
+   ]
+  },
+  "full": "2026-12-16T00:00:25+00:00",
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:hpe.wd5/Jobsathpe": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:intel.wd1/External": {
   "facets": {
@@ -293,8 +325,8 @@
    ]
   },
   "full": "2026-12-15T21:46:05+00:00",
-  "ok": "2026-12-15T21:46:05+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "ok": "2026-12-16T00:00:25+00:00",
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:kla.wd1/Search": {
   "facets": {
@@ -307,11 +339,11 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:lbg.wd3/Lloyds_Technology_Centre": {
-  "tried": "2026-12-15T21:51:36+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:lowes.wd5/LWS_External_CS": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:lplfinancial.wd1/India_Ext": {
   "facets": {
@@ -324,15 +356,15 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:lseg.wd3/Careers": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:marvell.wd1/MarvellCareers": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:51:36+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:mastercard.wd1/CorporateCareers": {
   "ok": "2026-12-14T18:00:13+00:00",
-  "tried": "2026-12-15T21:51:36+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:medtronic.wd1/MedtronicCareers": {
   "facets": {
@@ -391,7 +423,7 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:ncr.wd1/ext_apac": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:nike.wd1/nke": {
   "facets": {
@@ -608,7 +640,7 @@
   "tried": "2026-12-15T23:00:27+00:00"
  },
  "workday:wk.wd3/External": {
-  "tried": "2026-12-15T21:46:05+00:00"
+  "tried": "2026-12-16T00:00:25+00:00"
  },
  "workday:workday.wd5/Workday": {
   "facets": {
