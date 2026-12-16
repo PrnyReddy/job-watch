@@ -1364,7 +1364,8 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   data = d;
   byId = new Map(d.jobs.flatMap(j => [[j.id, j], ...(j.also || []).map(x => [x.id, j])]));
   addEventListener("visibilitychange", () => { if (document.hidden) localStorage.setItem(LAST_VISIT, d.generated_at); });
-  const s = d.stats, failed = Object.entries(d.failed || {});
+  // Workday boards waiting their turn (a few are read each run) are not failures.
+  const s = d.stats, failed = Object.entries(d.failed || {}).filter(([, e]) => !e.startsWith("skipped: Workday's turn"));
   const matches = d.jobs.filter(j => j.match), fresh = matches.filter(j => j.new).length;
   $("n-new").textContent = fresh || "";
   $("newDot").hidden = !fresh;
@@ -1376,7 +1377,7 @@ fetch(SRC, { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(`HTTP $
   $("status").title = new Date(d.generated_at).toLocaleString();
   $("statusMain").textContent = `Updated ${ago(d.generated_at)}`;
   const sub = $("statusSub");
-  sub.replaceChildren(`${s.jobs_seen.toLocaleString()} jobs at ${(s.boards_ok ?? s.boards)} of ${s.boards} boards`);
+  sub.replaceChildren(`${s.jobs_seen.toLocaleString()} jobs; ${failed.length ? `${s.boards - failed.length} of ${s.boards}` : `all ${s.boards}`} boards up to date`);
   if (failed.length) {
     const b = el("button", `${failed.length} boards could not be read`, { type: "button" });
     b.onclick = () => { showView(view); $("failedBox").open = true; $("failedBox").scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" }); };

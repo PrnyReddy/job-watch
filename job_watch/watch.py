@@ -25,6 +25,7 @@ from job_watch.sources import fetch, resolve
 
 WORKDAY_BUDGET_S = 420  # all Workday boards together, per run
 WORKDAY_MAX_429 = 5  # 429s in a row that end Workday for a run
+WORKDAY_PER_RUN = 15  # boards tried per run; with hourly runs, every board comes round about every 5 hours
 WORKDAY_AFTER_429_S = 15  # pause after a 429 before the next board
 WORKDAY_FULL_EVERY_H = 24  # read every page of a Workday board this often; in between, only its new jobs
 TELEGRAM_LIMIT = 4000  # Telegram caps a message at 4,096 characters
@@ -266,11 +267,15 @@ def run(root, fetcher=_fetch_one, env=os.environ, resolver=resolve):
     companies = [{**c, "known": set(state[k])} if k in partial else c for c, k in zip(companies, keys)]
     jobs_path = root / "data/jobs.json"
     prev_jobs = json.loads(jobs_path.read_text())["jobs"] if jobs_path.exists() else []
-    deadline, in_a_row = time.monotonic() + WORKDAY_BUDGET_S, [0]
+    deadline, in_a_row, tries = time.monotonic() + WORKDAY_BUDGET_S, [0], [0]
 
     def workday_fetch(c):
+        # A few boards a run: trying all of them every hour drew 429s from the first request on.
+        if tries[0] >= WORKDAY_PER_RUN:
+            return None, "skipped: Workday's turn comes in a later run"
         if in_a_row[0] >= WORKDAY_MAX_429 or time.monotonic() > deadline:
             return None, "skipped: Workday rate limit or time budget reached this run"
+        tries[0] += 1
         jobs, err = fetcher(c)
         in_a_row[0] = in_a_row[0] + 1 if err and "429" in err else 0
         if in_a_row[0]:

@@ -717,3 +717,16 @@ def test_never_tried_workday_board_goes_before_partial_reads(repo, monkeypatch):
     calls = []
     run(repo, lambda c: (calls.append(c["token"]), ([], None))[1], env={})
     assert calls[0] == "w2.wd1/x"
+
+
+def test_workday_tries_only_a_few_boards_a_run(repo, monkeypatch):
+    monkeypatch.setattr(watch, "WORKDAY_PER_RUN", 2)
+    wd = [{"name": f"W{i}", "ats": "workday", "token": f"w{i}.wd1/x"} for i in range(4)]
+    (repo / "companies.yaml").write_text(yaml.safe_dump({"companies": wd}))
+    calls = []
+    fetch = lambda c: (calls.append(c["token"]), ([], None))[1]
+    run(repo, fetch, env={})
+    first = list(calls)
+    calls.clear()
+    run(repo, fetch, env={})
+    assert len(first) == 2 and len(calls) == 2 and not set(first) & set(calls)  # the next run takes the others
