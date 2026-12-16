@@ -1,18 +1,22 @@
 {
- "generated_at": "2026-12-16T16:00:25+00:00",
+ "generated_at": "2026-12-16T17:00:27+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 193,
-  "boards_failed": 65,
+  "boards_ok": 191,
+  "boards_failed": 67,
   "boards_seeded": 0,
-  "jobs_seen": 27419,
-  "matches": 1372,
-  "new_matches": 4,
-  "jobs_in_locations": 11032
+  "jobs_seen": 27593,
+  "matches": 1373,
+  "new_matches": 1,
+  "jobs_in_locations": 11052
  },
  "failed": {
-  "workday:analogdevices.wd1/External": "HTTPError: 429",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -44,40 +48,60 @@
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "HTTPError: 429",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
   "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amgen.wd1/Careers": "HTTPError: 429",
+  "workday:amat.wd1/External": "HTTPError: 429",
   "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "HTTPError: 429",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
-  "workday:gartner.wd5/EXT": "HTTPError: 429",
-  "workday:broadridge.wd5/Careers": "HTTPError: 429",
-  "workday:fis.wd5/SearchJobs": "HTTPError: 429",
-  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
-  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:jda.wd5/JDA_Careers": "HTTPError: 429",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "HTTPError: 429",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "HTTPError: 429",
+  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bentleysystems.wd5/bentley": "HTTPError: 429",
-  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workable:weekday-1:E73D00C9FB",
+   "company": "Weekday (client roles)",
+   "title": "Machine Learning Engineer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/E73D00C9FB",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workable",
+   "experience": "2+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-16T17:00:27+00:00",
+   "new": true
+  },
   {
    "id": "keka:10decoders:150324",
    "company": "10decoders",
@@ -94,7 +118,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:adobe.wd5/external_experienced:R174197",
@@ -114,7 +138,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workable:weekday-1:0E05C51127",
@@ -137,7 +161,7 @@
     "react"
    ],
    "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workable:weekday-1:5E34887923",
@@ -159,7 +183,7 @@
     "aws"
    ],
    "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:bristolmyerssquibb.wd5/BMS:R1607623",
