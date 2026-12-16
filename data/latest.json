@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T06:00:24+00:00",
+ "generated_at": "2026-12-16T07:00:25+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 195,
-  "boards_failed": 63,
+  "boards_ok": 191,
+  "boards_failed": 67,
   "boards_seeded": 0,
-  "jobs_seen": 27735,
-  "matches": 1274,
+  "jobs_seen": 27506,
+  "matches": 1273,
   "new_matches": 3,
   "jobs_in_locations": 10519
  },
@@ -45,37 +45,105 @@
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:sprinklr.wd1/careers": "HTTPError: 429",
-  "workday:statestreet.wd1/Global": "HTTPError: 429",
-  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ms.wd5/External": "HTTPError: 429",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lplfinancial.wd1/India_Ext": "HTTPError: 429",
-  "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "HTTPError: 429",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amgen.wd1/Careers": "HTTPError: 429",
   "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:chevron.wd5/jobs": "HTTPError: 429",
+  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bristolmyerssquibb.wd5/BMS": "HTTPError: 429",
+  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fiserv.wd5/EXT": "HTTPError: 429",
+  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
+  "workday:gartner.wd5/EXT": "HTTPError: 429",
+  "workday:broadridge.wd5/Careers": "HTTPError: 429",
   "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
-  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "HTTPError: 429",
+  "workday:allegion.wd5/careers": "HTTPError: 429",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "smartrecruiters:Grab:744000167365872",
+   "company": "Grab",
+   "title": "Lead Software Engineer, Backend",
+   "location": "Bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000167365872",
+   "posted": "2026-12-16T06:57:09.190Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-16T07:00:25+00:00",
+   "new": true
+  },
+  {
+   "id": "keka:kukufm:100670",
+   "company": "Kuku FM",
+   "title": "AI Sound Engineer - Bangalore",
+   "location": "Bengaluru; India",
+   "url": "https://kukufm.keka.com/careers/jobdetails/100670",
+   "posted": "2026-12-16T06:14:32.513Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "2-4 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [],
+   "first_seen": "2026-12-16T07:00:25+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:itreferral_jobs:11624",
+   "company": "Siemens Healthineers",
+   "title": "Software Developer (C",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4499946152/",
+   "posted": "2026-12-16T06:30:57+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "itreferral_jobs",
+   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Software Developer (C#)\n\ud83c\udfe2 Company: Siemens Healthineers\n\ud83d\udccd Location: Bengaluru\n\nJoin a global medtech leader pioneering healthcare breakthroughs! Build innovative solutions that impact millions of lives worldwide. \ud83c\udf0d\ud83d\udca1\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4499946152/\n\n#CSharp #SoftwareDeveloper #ITJobs #TechJobs #Bengaluru #Hiring #MedTech #JobAlert\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udce2 IT Referral Jobs \u2013 Telegram\n\ud83d\udd39 Daily job alerts\n\ud83d\udd39 Free to join\n\ud83d\udc49 Join Now: https://tinyurl.com/IT-Referral-Jobs",
+   "post": "https://t.me/itreferral_jobs/11624",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T07:00:25+00:00",
+   "new": true
+  },
   {
    "id": "keka:amantya:100659",
    "company": "Amantya Technologies",
@@ -94,7 +162,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-16T06:00:24+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "greenhouse:gleanwork:4536272005",
@@ -119,7 +187,7 @@
     "azure"
    ],
    "first_seen": "2026-12-16T06:00:24+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2707450",
@@ -139,7 +207,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-16T06:00:24+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:nike.wd1/nke:R-86848-1",
@@ -13632,29 +13700,6 @@
    "new": false
   },
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112",
-   "company": "Tether Operations Limited",
-   "title": "AI Research Engineer (Multi-Modal Agents)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112?utm_source=api",
-   "posted": "2026-11-28T00:07:12+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/tether-operations-limited/jobs/ai-research-engineer-multi-modal-agents-6473760112",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "fit": 9,
-   "skills": [
-    "python",
-    "node.js",
-    "bedrock"
-   ],
-   "first_seen": "2026-12-15T16:00:30+00:00",
-   "new": false
-  },
-  {
    "id": "smartrecruiters:BoschGroup:744000167187116",
    "company": "Bosch",
    "title": "EAD2-JD003 Drive Software Developer",
@@ -13901,30 +13946,6 @@
    "new": false
   },
   {
-   "id": "telegram:itreferral_jobs:11584",
-   "company": "GoTrust Mass",
-   "title": "Python Developer",
-   "location": "",
-   "url": "https://go.acciojob.com/EUGgK8",
-   "posted": "2026-12-15T08:26:08+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "itreferral_jobs",
-   "text": "*\ud83d\udea8\ud83d\udd25 GoTrust Mass Hiring Announced for Freshers \ud83d\ude31*\n\n\ud83c\udf93 Eligibility: Any Degree || Any Branch\n(2023, 2024, 2025, 2026 & 2027 batches)\n\n\ud83d\udcbc Role: Python Developer\n\ud83d\udc49 *Apply Link:* https://go.acciojob.com/EUGgK8\n\n\ud83d\udcbc Role: Software / Full Stack Developer\n\ud83d\udc49 *Apply Link:* https://go.acciojob.com/MmB6y5\n\n\u2705 Skills Required: Basics of Python\n\u2705 NO Resume shortlisting\n\u2705 Direct Assessment Opportunities\n\ud83d\udcb0 CTC: Up to \u20b95 LPA\n\n*\u26a1 Apply ASAP! Openings may close anytime. Don't miss out!*",
-   "post": "https://t.me/itreferral_jobs/11584",
-   "board": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
-   "fit": 4,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
    "id": "telegram:dot_aware:15413",
    "company": "Inspira Education",
    "title": "Full Stack Software Engineer - Cloud & SaaS",
@@ -14140,26 +14161,6 @@
    "remote": false,
    "places": [],
    "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T03:03:37+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:amantya:93145",
-   "company": "Amantya Technologies",
-   "title": "C++ DBMS Developer",
-   "location": "Gurugram; India",
-   "url": "https://amantya.keka.com/careers/jobdetails/93145",
-   "posted": "2026-10-23T09:18:02.093Z",
-   "updated": null,
-   "source": "keka",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 0,
    "skills": [],
    "first_seen": "2026-12-15T03:03:37+00:00",
    "new": false
@@ -14467,28 +14468,6 @@
    "places": [],
    "fit": 2,
    "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "keka:amantya:93433",
-   "company": "Amantya Technologies",
-   "title": "Golang Python Developer",
-   "location": "Gurugram; India",
-   "url": "https://amantya.keka.com/careers/jobdetails/93433",
-   "posted": "2026-10-23T09:17:20.9Z",
-   "updated": null,
-   "source": "keka",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 4,
-   "skills": [
-    "python"
-   ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
