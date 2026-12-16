@@ -132,7 +132,7 @@ fit:
 # Telegram alerts go out only for new matches this good and this fresh, so each one is worth
 # acting on right away. Everything else is in the portal.
 alerts:
-  min_fit: 6
+  min_fit: 5
   max_age_hours: 24
 
 location:
