@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T18:00:28+00:00",
+ "generated_at": "2026-12-16T19:00:21+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 195,
-  "boards_failed": 63,
+  "boards_ok": 197,
+  "boards_failed": 61,
   "boards_seeded": 1,
-  "jobs_seen": 27604,
-  "matches": 1393,
-  "new_matches": 0,
-  "jobs_in_locations": 11110
+  "jobs_seen": 28179,
+  "matches": 1419,
+  "new_matches": 5,
+  "jobs_in_locations": 11174
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
@@ -18,26 +18,24 @@
   "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:cisco.wd5/Cisco_Careers": "HTTPError: 429",
-  "workday:citi.wd5/2": "HTTPError: 429",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
-  "workday:db.wd3/DBWebsite": "HTTPError: 429",
-  "workday:ffive.wd5/f5jobs": "HTTPError: 429",
-  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
-  "workday:lowes.wd5/LWS_External_CS": "HTTPError: 429",
-  "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
-  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
+  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
+  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
+  "workday:nasdaq.wd1/Global_External_Site": "HTTPError: 429",
+  "workday:nike.wd1/nke": "HTTPError: 429",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "HTTPError: 429",
+  "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
+  "workday:redhat.wd5/jobs": "HTTPError: 429",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
   "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
@@ -59,8 +57,8 @@
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
   "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "HTTPError: 429",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
   "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
@@ -69,13 +67,568 @@
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
   "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
+  "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
   "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:motorolasolutions.wd5/Careers:R71772",
+   "company": "Motorola Solutions",
+   "title": "Full Stack Developer (IT)",
+   "location": "Bangalore, India",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R71772",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:motorolasolutions.wd5/Careers:R71769",
+   "company": "Motorola Solutions",
+   "title": "IT - Full Stack Developer",
+   "location": "Bangalore, India",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/IT---Full-Stack-Developer_R71769",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158809-2",
+   "company": "NCR",
+   "title": "Senior Software Engineer",
+   "location": "HYDERABAD, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/HYDERABAD-IND/Senior-Software-Engineer_R0158809-2",
+   "posted": "2026-12-14",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159129",
+   "company": "NCR",
+   "title": "Senior Software Engineer",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0159129",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158801",
+   "company": "NCR",
+   "title": "Senior Software Engineer",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0158801",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158802",
+   "company": "NCR",
+   "title": "Senior Software Engineer",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0158802",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158477",
+   "company": "NCR",
+   "title": "Senior Software Engineer",
+   "location": "HYDERABAD, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/HYDERABAD-IND/Senior-Software-Engineer_R0158477",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159288",
+   "company": "NCR",
+   "title": "Senior Software Engineer (Golang, Cloud, Kubernetes)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer--Golang--Cloud--Kubernetes-_R0159288",
+   "posted": "2026-12-07",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -1,
+   "skills": [
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158458",
+   "company": "NCR",
+   "title": "Senior Software Engineer (Golang, GCP, AI)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/AI-Migration-Engineer--Golang-with-AI-_R0158458",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159297-1",
+   "company": "NCR",
+   "title": "Senior Software Engineer (Golang,Kubernetes,GCP)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0159297-1",
+   "posted": "2026-11-26",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -1,
+   "skills": [
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159298",
+   "company": "NCR",
+   "title": "Senior Software Engineer-(Golang, Kubernetes & GCP)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Senior-Software-Engineer_R0159298",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -1,
+   "skills": [
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159016",
+   "company": "NCR",
+   "title": "Software Engineer (II)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer--II-_R0159016",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159015-1",
+   "company": "NCR",
+   "title": "Software Engineer (II)",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer--II-_R0159015-1",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159130-2",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159130-2",
+   "posted": "2026-12-10",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159159",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159159",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159162",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159162",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159163",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159163",
+   "posted": "2026-11-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159123",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159123",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0158570",
+   "company": "NCR",
+   "title": "Software Engineer II",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0158570",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0157670",
+   "company": "NCR",
+   "title": "Software Engineer II - Edge",
+   "location": "HYDERABAD, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/HYDERABAD-IND/Software-Engineer-II---Edge_R0157670",
+   "posted": "2026-11-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159287",
+   "company": "NCR",
+   "title": "Software Engineer II-Golang & Kubernetes",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II-Golang---Kubernetes_R0159287",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 1,
+   "skills": [
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159285",
+   "company": "NCR",
+   "title": "Software Engineer II-Golang & Kubernetes",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0159285",
+   "posted": "2026-11-24",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": 1,
+   "skills": [
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159161",
+   "company": "NCR",
+   "title": "Software Engineer III",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-III_R0159161",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:ncr.wd1/ext_apac:R0159160-3",
+   "company": "NCR",
+   "title": "Software Engineer III",
+   "location": "CHENNAI, IND; India",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-III_R0159160-3",
+   "posted": "2026-11-19",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": false
+  },
+  {
+   "id": "workday:paloaltonetworks.wd5/panwexternalcareers:JR-025658",
+   "company": "Palo Alto Networks",
+   "title": "Staff AI Engineer",
+   "location": "Office - India - Bangalore Bagmane Tech Park",
+   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-AI-Engineer_JR-025658",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139076-1",
+   "company": "PayPal",
+   "title": "Senior Software Engineer - Python",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Python_R0139076-1",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139317",
+   "company": "PayPal",
+   "title": "Staff Software Engineer - Frontend (React.js, Node.js)",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Staff-Software-Engineer---Frontend--Reactjs--Nodejs-_R0139317",
+   "posted": "2026-12-16",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 0,
+   "skills": [
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-16T19:00:21+00:00",
+   "new": true
+  },
   {
    "id": "workday:wk.wd3/External:R0061194-1",
    "company": "Wolters Kluwer",
@@ -13532,7 +14085,7 @@
    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer---Site-Reliability-Engineering---Cloud-Platform-and-Services_R70889",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -13558,7 +14111,7 @@
    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -13584,7 +14137,7 @@
    "title": "Software Engineer(Python/Perl, Any database, Linux, Networking concepts knowledge)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-Python-Perl--Any-database--Microsevices--Kubernetes-_R68186",
-   "posted": "2026-11-17",
+   "posted": "2026-11-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14926,7 +15479,7 @@
    "title": "Senior Technical Marketing Engineer (Software Firewall) - NetSec",
    "location": "Office - India - Bangalore Bagmane Tech Park",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Senior-Technical-Marketing-Engineer--Software-Firewall----NetSec_JR-025563",
-   "posted": "2026-12-14",
+   "posted": "2026-12-13",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14966,7 +15519,7 @@
    "title": "Sr IT Software Engineer",
    "location": "Office - India - Bangalore",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore/Sr-IT-Software-Engineer_JR-024631",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14986,7 +15539,7 @@
    "title": "Staff AI Engineer",
    "location": "Office - India - Bangalore Bagmane Tech Park",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-AI-Engineer_JR-024408-1",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -15006,7 +15559,7 @@
    "title": "Staff AI Engineer",
    "location": "Office - India - Bangalore Bagmane Tech Park",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-Machine-Learning-Engineer_JR-025659",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -15026,7 +15579,7 @@
    "title": "Staff Engineer Software",
    "location": "Office - India - Hyderabad",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Staff-Engineer-Software_JR-025681",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -15046,7 +15599,7 @@
    "title": "Staff Engineer Software",
    "location": "Office - India - Hyderabad",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Hyderabad/Staff-Engineer-Software_JR-025680",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -15066,7 +15619,7 @@
    "title": "Staff IT Software Engineer",
    "location": "Office - India - Bangalore Bagmane Tech Park",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-024411-1",
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -15086,7 +15639,7 @@
    "title": "Staff IT Software Engineer",
    "location": "Office - India - Bangalore Bagmane Tech Park",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-025392",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -19419,6 +19972,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -19441,30 +20018,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -21424,29 +21977,6 @@
    ],
    "fit": 3,
    "skills": [],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/full-stack-engineer",
-   "company": "Description Ciklum",
-   "title": "Full Stack Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/description-ciklum/jobs/full-stack-engineer?utm_source=api",
-   "posted": "2026-12-09T22:25:18+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/description-ciklum/jobs/full-stack-engineer",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "fit": 6,
-   "skills": [
-    "typescript",
-    "react",
-    "aws"
-   ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -25569,7 +26099,7 @@
    "title": "Full Stack Developer",
    "location": "Bangalore, India (ZIN114)",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746",
-   "posted": "2026-11-21",
+   "posted": "2026-11-20",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -25691,7 +26221,7 @@
    "title": "Software Engineer (Elastic Search or any enterprise observability tools Prometheus/Grafana Cloud/On prem Observability Azure/AWS/GCP advanced concepts Kubernetes, Linux and Docker DevOps advanced Agentic AI fundamentals)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer--Elastic-Search-or-any-enterprise-observability-tools-Prometheus-Grafana-Cloud-On-prem-Observability-Azure-AWS-GCP-advanced-concepts-Kubernetes--Linux-and-Docker-DevOps-advanced-Agentic-AI-fundamentals-_R69469-1",
-   "posted": "2026-11-20",
+   "posted": "2026-11-19",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -25716,7 +26246,7 @@
    "title": "Staff Research Engineer - 3D Vision & Embodied AI",
    "location": "Bangalore, India (ZIN122)",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN122/Staff-Research-Engineer---3D-Vision---Embodied-AI_R71202",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -26140,7 +26670,7 @@
    "title": "Staff AI Engineer",
    "location": "Office - India - Bangalore",
    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore/Staff-AI-Engineer_JR-024638",
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -29017,29 +29547,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -29053,6 +29560,29 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "fit": 5,
    "skills": [
