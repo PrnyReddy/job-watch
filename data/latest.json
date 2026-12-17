@@ -1,21 +1,17 @@
 {
- "generated_at": "2026-12-17T18:00:22+00:00",
+ "generated_at": "2026-12-17T19:00:27+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 195,
-  "boards_failed": 63,
+  "boards_ok": 200,
+  "boards_failed": 58,
   "boards_seeded": 0,
-  "jobs_seen": 27694,
+  "jobs_seen": 28069,
   "matches": 1418,
-  "new_matches": 6,
-  "jobs_in_locations": 11465
+  "new_matches": 1,
+  "jobs_in_locations": 11469
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
-  "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
+  "workday:analogdevices.wd1/External": "HTTPError: 429",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
   "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
@@ -28,75 +24,71 @@
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:kla.wd1/Search": "HTTPError: 429",
-  "workday:lowes.wd5/LWS_External_CS": "HTTPError: 429",
+  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
   "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
-  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:micron.wd1/External": "HTTPError: 429",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nike.wd1/nke": "HTTPError: 429",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paypal.wd1/jobs": "HTTPError: 429",
+  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "HTTPError: 429",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
+  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:redhat.wd5/jobs": "HTTPError: 429",
-  "workday:sprinklr.wd1/careers": "HTTPError: 429",
+  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
+  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
   "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
-  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
+  "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
   "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
   "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
   "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
   "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
   "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:lseg.wd3/Careers": "HTTPError: 429",
+  "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
   "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
   "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
-  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:accuknox/jobs/ai-security-engineer-trainee",
-   "company": "AccuKnox",
-   "title": "AI Security Engineer Trainee",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee?utm_source=api",
-   "posted": "2026-11-24T09:15:15+00:00",
+   "id": "workday:zebra.wd501/Zebra_careers:JR104145",
+   "company": "Zebra Technologies",
+   "title": "Software Engineer, Professional I",
+   "location": "Bengaluru, India",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Software-Engineer--Professional-I_JR104145",
+   "posted": "2026-12-17",
    "updated": null,
-   "source": "himalayas",
+   "source": "workday",
    "experience": null,
-   "via": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee",
-   "level": "Intern",
-   "remote": true,
-   "places": [],
-   "fit": 6,
-   "skills": [
-    "langchain",
-    "rag",
-    "kubernetes"
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
-   "first_seen": "2026-12-17T18:00:22+00:00",
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-17T19:00:27+00:00",
    "new": true
   },
   {
@@ -119,7 +111,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-17T18:00:22+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:dot_aware:15445",
@@ -141,7 +133,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-17T18:00:22+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:dot_aware:15447",
@@ -163,7 +155,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-17T18:00:22+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:dot_aware:15443",
@@ -187,7 +179,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-17T18:00:22+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:dot_aware:15442",
@@ -209,7 +201,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-17T18:00:22+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:medtronic.wd1/MedtronicCareers:R83835-1",
@@ -9471,7 +9463,7 @@
    "title": "Advisor, Software Development Engineering",
    "location": "Pune - Trion Business Park, India",
    "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Pune---Trion-Business-Park-India/Advisor--Software-Development-Engineering_R-10408072",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -12266,7 +12258,7 @@
    "title": "Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate",
    "location": "Gurugram, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Python-Developer--Securities-Lending---BlackRock-Global-Markets--Associate_R267053",
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -20036,6 +20028,29 @@
    "new": false
   },
   {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -20056,29 +20071,6 @@
     "docker",
     "kubernetes",
     "aws"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -20690,30 +20682,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20736,6 +20704,30 @@
     "mongodb",
     "docker",
     "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
     "aws",
     "azure"
    ],
