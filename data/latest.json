@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T16:00:30+00:00",
+ "generated_at": "2026-12-17T17:00:27+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 188,
-  "boards_failed": 70,
+  "boards_ok": 195,
+  "boards_failed": 63,
   "boards_seeded": 0,
-  "jobs_seen": 27194,
-  "matches": 1411,
-  "new_matches": 0,
-  "jobs_in_locations": 11448
+  "jobs_seen": 27605,
+  "matches": 1412,
+  "new_matches": 1,
+  "jobs_in_locations": 11453
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -21,22 +21,15 @@
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
-  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
   "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
-  "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nasdaq.wd1/Global_External_Site": "HTTPError: 429",
   "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
@@ -59,30 +52,50 @@
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amat.wd1/External": "HTTPError: 429",
   "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "HTTPError: 429",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:equifax.wd5/External": "HTTPError: 429",
+  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:jda.wd5/JDA_Careers": "HTTPError: 429",
+  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bentleysystems.wd5/bentley": "HTTPError: 429",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
   "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:medtronic.wd1/MedtronicCareers:R83835-1",
+   "company": "Medtronic",
+   "title": "Associate IT Developer - LLM Engineer",
+   "location": "Nanakramguda, Hyderabad, India",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Associate-IT-Developer---LLM-Engineer_R83835-1",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-17T17:00:27+00:00",
+   "new": true
+  },
   {
    "id": "workday:lbg.wd3/Lloyds_Technology_Centre:165202",
    "company": "Lloyds Technology Centre",
@@ -7523,7 +7536,7 @@
    "title": "Staff Engineer, Product Software",
    "location": "Bangalore Office BLS2; India",
    "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Bangalore-Office-BLS2/Staff-Engineer--Product-Software_JR-164464-1",
-   "posted": "2026-11-24",
+   "posted": "2026-12-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14921,7 +14934,7 @@
    "title": "Software Engineer",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer_R69470",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14961,7 +14974,7 @@
    "title": "Software Engineer I",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-I_R69349",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -19888,29 +19901,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -19931,6 +19921,29 @@
     "docker",
     "kubernetes",
     "aws"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -20542,6 +20555,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20564,30 +20601,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -26017,7 +26030,7 @@
    "title": "AI Engineer / Developer (Cloud & Communications)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Engineer---Developer--Cloud---Communications-_R70675",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -29386,29 +29399,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -29422,6 +29412,29 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "fit": 5,
    "skills": [
