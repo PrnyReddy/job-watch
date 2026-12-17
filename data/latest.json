@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T07:00:23+00:00",
+ "generated_at": "2026-12-17T08:00:27+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 188,
-  "boards_failed": 70,
+  "boards_ok": 189,
+  "boards_failed": 69,
   "boards_seeded": 0,
-  "jobs_seen": 27164,
-  "matches": 1380,
-  "new_matches": 1,
+  "jobs_seen": 27177,
+  "matches": 1378,
+  "new_matches": 3,
   "jobs_in_locations": 11179
  },
  "failed": {
@@ -20,14 +20,13 @@
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:citi.wd5/2": "HTTPError: 429",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
+  "workday:equinix.wd1/External": "HTTPError: 429",
   "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "HTTPError: 429",
+  "workday:hp.wd5/ExternalCareerSite": "HTTPError: 429",
+  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
   "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
@@ -58,10 +57,10 @@
   "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amgen.wd1/Careers": "HTTPError: 429",
-  "workday:amat.wd1/External": "HTTPError: 429",
+  "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "HTTPError: 429",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
@@ -73,16 +72,82 @@
   "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "HTTPError: 429",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
-  "workday:allegion.wd5/careers": "HTTPError: 429",
-  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
+  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "telegram:dot_aware:15439",
+   "company": "DotAware",
+   "title": "From ZERO coding \u279c Job-ready Developer",
+   "location": "",
+   "url": "https://go.acciojob.com/3hrL8a",
+   "posted": "2026-12-17T07:36:36+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "dot_aware",
+   "text": "From ZERO coding \u279c Job-ready Developer \u26a1\n\nFull Stack Certification is all you need in 2026!\n\nCompanies don\u2019t want degrees anymore \u2014 they want SKILLS \ud83d\udcbc\n\nMaster Full Stack Development & get ahead!\n\nRegister Now\ud83d\udc47 :- \n\nhttps://go.acciojob.com/3hrL8a\n\nHurry, limited seats available!",
+   "post": "https://t.me/dot_aware/15439",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-17T08:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "smartrecruiters:Grab:744000167600669",
+   "company": "Grab",
+   "title": "Senior Software Engineer, Backend",
+   "location": "Bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000167600669",
+   "posted": "2026-12-17T07:14:55.220Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-17T08:00:27+00:00",
+   "new": true
+  },
+  {
+   "id": "ashby:kong:1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+   "company": "Kong",
+   "title": "Software Engineer 2, Managed Gateways",
+   "location": "Bangalore, India; India",
+   "url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+   "posted": "2026-12-17T07:05:17.125+00:00",
+   "updated": null,
+   "source": "ashby",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-17T08:00:27+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:scopic/jobs/remote-machine-learning-engineer",
    "company": "Scopic",
@@ -120,7 +185,7 @@
     "azure"
    ],
    "first_seen": "2026-12-17T07:00:23+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2033001-1",
@@ -2489,26 +2554,6 @@
     "Hyderabad"
    ],
    "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-16T15:00:33+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:NielsenIQ:744000167447129",
-   "company": "NielsenIQ",
-   "title": "Software Engineer - Oracle PL/SQL",
-   "location": "Chennai, TN, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167447129",
-   "posted": "2026-12-16T14:37:54.823Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 0,
    "skills": [],
    "first_seen": "2026-12-16T15:00:33+00:00",
    "new": false
@@ -13493,7 +13538,7 @@
    "title": "Sr. Software Developer - Observability Tracing (Hybrid)",
    "location": "India - Bangalore",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Sr-Engineer---Observability-Tracing--Hybrid-_R29204",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -17610,26 +17655,6 @@
    "new": false
   },
   {
-   "id": "smartrecruiters:BoschGroup:744000164776278",
-   "company": "Bosch",
-   "title": "2026/03: HW Developer (PS-DC Projects)",
-   "location": "bengaluru, India",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164776278",
-   "posted": "2026-12-02T11:27:40.399Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 0,
-   "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "smartrecruiters:BoschGroup:744000158593709",
    "company": "Bosch",
    "title": "2026_MS_EMT1_VM_Senior VS Code Extension Developer (TypeScript | DevOps | CI/CD | Kubernetes)",
@@ -19293,34 +19318,6 @@
    "new": false
   },
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:h2o-ai/jobs/software-engineer-2822749594",
-   "company": "h2o.ai",
-   "title": "Software Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/h2o-ai/jobs/software-engineer-2822749594?utm_source=api",
-   "posted": "2026-12-02T13:04:36+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": "2+ years",
-   "via": "https://himalayas.app/companies/h2o-ai/jobs/software-engineer-2822749594",
-   "level": "Mid",
-   "remote": true,
-   "places": [],
-   "fit": 8,
-   "skills": [
-    "python",
-    "typescript",
-    "react",
-    "postgresql",
-    "docker",
-    "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
    "company": "Hevo Data",
    "title": "Associate SDE",
@@ -19941,26 +19938,6 @@
    "skills": [
     "python"
    ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:NielsenIQ:744000162730608",
-   "company": "NielsenIQ",
-   "title": "Software Engineer",
-   "location": "Chennai, TN, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000162730608",
-   "posted": "2026-11-20T13:09:04.495Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 0,
-   "skills": [],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
@@ -21824,30 +21801,6 @@
    "skills": [
     "python"
    ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:getjobss:8411",
-   "company": "Jobs (getjobss)",
-   "title": "Junior Fullstack Engineer - ETS",
-   "location": "Hyderabad, India",
-   "url": "https://jobs.apple.com/en-in/details/200694892-1052/junior-fullstack-engineer-ets?team=SFTWR",
-   "posted": "2026-12-03T13:13:04+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "getjobss",
-   "text": "Apple\nPosition: Junior Fullstack Engineer - ETS\nQualifications: Bachelor\u2019s Degree\nExperience: Freshers/ Experienced\nLocation: Hyderabad, India\n\n\ud83d\udcccApply Link: https://jobs.apple.com/en-in/details/200694892-1052/junior-fullstack-engineer-ets?team=SFTWR\n\n\ud83d\udc49WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n\ud83d\udc49Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities \u2764\ufe0f",
-   "post": "https://t.me/getjobss/8411",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 3,
-   "skills": [],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
   },
@@ -24033,7 +23986,7 @@
    "title": "Full Stack Engineer III",
    "location": "India - Bangalore",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167",
-   "posted": "2026-12-10",
+   "posted": "2026-12-09",
    "updated": null,
    "source": "workday",
    "experience": null,
