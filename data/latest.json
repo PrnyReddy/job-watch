@@ -1,81 +1,127 @@
 {
- "generated_at": "2026-12-17T06:00:36+00:00",
+ "generated_at": "2026-12-17T07:00:23+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 195,
-  "boards_failed": 63,
+  "boards_ok": 188,
+  "boards_failed": 70,
   "boards_seeded": 0,
-  "jobs_seen": 27768,
-  "matches": 1382,
-  "new_matches": 3,
-  "jobs_in_locations": 11185
+  "jobs_seen": 27164,
+  "matches": 1380,
+  "new_matches": 1,
+  "jobs_in_locations": 11179
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
-  "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
-  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
-  "workday:ciena.wd5/Careers": "HTTPError: 429",
-  "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
-  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
-  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
-  "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
-  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
-  "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
-  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
-  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
-  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
-  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:equifax.wd5/External": "HTTPError: 429",
-  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
-  "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:jda.wd5/JDA_Careers": "HTTPError: 429",
-  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
-  "workday:bentleysystems.wd5/bentley": "HTTPError: 429",
-  "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
-  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:citi.wd5/2": "HTTPError: 429",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amgen.wd1/Careers": "HTTPError: 429",
+  "workday:amat.wd1/External": "HTTPError: 429",
+  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
+  "workday:allegion.wd5/careers": "HTTPError: 429",
+  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:scopic/jobs/remote-machine-learning-engineer",
+   "company": "Scopic",
+   "title": "Remote Machine Learning Engineer",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer?utm_source=api",
+   "posted": "2026-12-17T05:25:06+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": "4+ years",
+   "via": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
+   "level": "Mid",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "fastapi",
+    "express",
+    "react",
+    "next.js",
+    "langgraph",
+    "rag",
+    "openai",
+    "bedrock",
+    "postgresql",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-17T07:00:23+00:00",
+   "new": true
+  },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2033001-1",
    "company": "Cisco",
@@ -94,7 +140,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T06:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workable:weekday-1:2083176812",
@@ -116,7 +162,7 @@
     "python"
    ],
    "first_seen": "2026-12-17T06:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workable:weekday-1:2083176812",
@@ -138,7 +184,7 @@
     "python"
    ],
    "first_seen": "2026-12-17T06:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:gevernova.wd5/Vernova_ExternalSite:R5061301-1",
@@ -3632,30 +3678,6 @@
    "new": false
   },
   {
-   "id": "telegram:itreferral_jobs:11631",
-   "company": "Accenture",
-   "title": "Web Developer",
-   "location": "Ahmedabad, India",
-   "url": "https://www.linkedin.com/jobs/view/4489445611/",
-   "posted": "2026-12-16T09:30:49+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "itreferral_jobs",
-   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Web Developer\n\ud83c\udfe2 Company: Accenture\n\ud83d\udccd Location: Ahmedabad, India\n\nJoin Accenture's global tech powerhouse and build cutting-edge digital solutions for Fortune 500 clients! \ud83d\ude80\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4489445611/\n\n#WebDeveloper #ITJobs #TechJobs #Accenture #Hiring #Ahmedabad #FrontendDeveloper #CareerOpportunity\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83c\udfc6 Tata Group Business Quiz \u2013 Get Certified by Tata!\n\ud83c\udfaf 15 MCQs | Open to anyone 18+\n\ud83c\udf81 Win prizes incl. London Business School programme & \u20b92.5 lakh cash\n\ud83d\udc49 Take the Quiz: https://tinyurl.com/yebc2v52",
-   "post": "https://t.me/itreferral_jobs/11631",
-   "board": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Ahmedabad"
-   ],
-   "fit": 0,
-   "skills": [],
-   "first_seen": "2026-12-16T10:00:30+00:00",
-   "new": false
-  },
-  {
    "id": "workday:bristolmyerssquibb.wd5/BMS:R1607962",
    "company": "Bristol Myers Squibb",
    "title": "Senior Software Engineer, Enterprise Integration Developer",
@@ -4464,30 +4486,6 @@
     "Bengaluru"
    ],
    "fit": 5,
-   "skills": [],
-   "first_seen": "2026-12-16T07:00:25+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:itreferral_jobs:11624",
-   "company": "Siemens Healthineers",
-   "title": "Software Developer (C",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4499946152/",
-   "posted": "2026-12-16T06:30:57+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "itreferral_jobs",
-   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Software Developer (C#)\n\ud83c\udfe2 Company: Siemens Healthineers\n\ud83d\udccd Location: Bengaluru\n\nJoin a global medtech leader pioneering healthcare breakthroughs! Build innovative solutions that impact millions of lives worldwide. \ud83c\udf0d\ud83d\udca1\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4499946152/\n\n#CSharp #SoftwareDeveloper #ITJobs #TechJobs #Bengaluru #Hiring #MedTech #JobAlert\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udce2 IT Referral Jobs \u2013 Telegram\n\ud83d\udd39 Daily job alerts\n\ud83d\udd39 Free to join\n\ud83d\udc49 Join Now: https://tinyurl.com/IT-Referral-Jobs",
-   "post": "https://t.me/itreferral_jobs/11624",
-   "board": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 0,
    "skills": [],
    "first_seen": "2026-12-16T07:00:25+00:00",
    "new": false
@@ -19022,6 +19020,29 @@
    "new": false
   },
   {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -19042,29 +19063,6 @@
     "docker",
     "kubernetes",
     "aws"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
@@ -21429,29 +21427,6 @@
     "node.js",
     "next.js",
     "postgresql"
-   ],
-   "first_seen": "2026-12-14T22:57:59+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:accuknox/jobs/ai-security-engineer-trainee",
-   "company": "AccuKnox",
-   "title": "AI Security Engineer Trainee",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee?utm_source=api",
-   "posted": "2026-11-24T09:15:15+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/accuknox/jobs/ai-security-engineer-trainee",
-   "level": "Intern",
-   "remote": true,
-   "places": [],
-   "fit": 6,
-   "skills": [
-    "langchain",
-    "rag",
-    "kubernetes"
    ],
    "first_seen": "2026-12-14T22:57:59+00:00",
    "new": false
@@ -28783,29 +28758,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192725004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
-   "posted": "2026-09-24T07:11:36-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192729004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -28819,6 +28771,29 @@
    "remote": false,
    "places": [
     "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192725004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
+   "posted": "2026-09-24T07:11:36-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru"
    ],
    "fit": 5,
    "skills": [
