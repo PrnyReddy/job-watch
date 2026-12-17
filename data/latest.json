@@ -1,21 +1,16 @@
 {
- "generated_at": "2026-12-17T13:00:27+00:00",
+ "generated_at": "2026-12-17T14:00:31+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 198,
-  "boards_failed": 60,
+  "boards_ok": 201,
+  "boards_failed": 57,
   "boards_seeded": 0,
-  "jobs_seen": 27747,
-  "matches": 1400,
-  "new_matches": 4,
-  "jobs_in_locations": 11399
+  "jobs_seen": 28119,
+  "matches": 1409,
+  "new_matches": 9,
+  "jobs_in_locations": 11426
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
-  "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
   "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
@@ -28,36 +23,37 @@
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:kla.wd1/Search": "HTTPError: 429",
+  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
   "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
-  "workday:micron.wd1/External": "HTTPError: 429",
+  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "HTTPError: 429",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
+  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:philips.wd3/jobs-and-careers": "HTTPError: 429",
+  "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
+  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
-  "workday:target.wd5/targetcareers": "HTTPError: 429",
-  "workday:thomsonreuters.wd5/External_Career_Site": "HTTPError: 429",
+  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
   "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
-  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
+  "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
   "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
   "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
   "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
   "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
@@ -67,12 +63,202 @@
   "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
   "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
   "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:adobe.wd5/external_experienced:R173681",
+   "company": "Adobe",
+   "title": "Software Development Engineer 3",
+   "location": "Noida; India",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173681",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Noida"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:blackrock.wd1/BlackRock_Professional:R260054",
+   "company": "BlackRock",
+   "title": "Associate, Front-end Developer",
+   "location": "Mumbai, India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Mumbai-India/Associate--Full-Stack-Engineer_R260054",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "keka:gokwik:169736",
+   "company": "GoKwik",
+   "title": "Software Development Engineer- II",
+   "location": "Gurugram; India; Bangalore",
+   "url": "https://gokwik.keka.com/careers/jobdetails/169736",
+   "posted": "2026-12-17T13:41:03.307Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "3 - 5 years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "Gurugram"
+   ],
+   "fit": 2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "lever:hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+   "company": "Hevo Data",
+   "title": "Platform Engineer III",
+   "location": "Bangalore, India; India",
+   "url": "https://jobs.lever.co/hevodata/3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
+   "posted": "2026-12-17T13:08:20+00:00",
+   "updated": null,
+   "source": "lever",
+   "experience": "3-6 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 8,
+   "skills": [
+    "python",
+    "typescript",
+    "react",
+    "kafka",
+    "redis",
+    "docker",
+    "aws"
+   ],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2628247",
+   "company": "Walmart Global Tech",
+   "title": "STAFF, SOFTWARE ENGINEER",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2628247",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2663393-1",
+   "company": "Walmart Global Tech",
+   "title": "Senior, Software Engineer",
+   "location": "IN KA BANGALORE Home Office PTPP1; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2663393-1",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2701331",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2701331",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2701334-1",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2701334-1",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:walmart.wd504/WalmartExternal:R-2701336",
+   "company": "Walmart Global Tech",
+   "title": "Staff, Software Engineer",
+   "location": "IN KA BANGALORE Home Office Building 11; India",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2701336",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Staff",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T14:00:31+00:00",
+   "new": true
+  },
   {
    "id": "workday:ncr.wd1/ext_apac:R0158711",
    "company": "NCR",
@@ -91,7 +277,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T13:00:27+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:nike.wd1/nke:R-99031",
@@ -109,7 +295,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-17T13:00:27+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:nike.wd1/nke:R-95494",
@@ -127,7 +313,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-17T13:00:27+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139151",
@@ -145,7 +331,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-17T13:00:27+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:amat.wd1/External:R2635683-1",
@@ -4561,7 +4747,7 @@
    "title": "AVP, Software Engineering Data Engineer with Python and AWS",
    "location": "Hyderabad; India",
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/AVP--Software-Engineering-NET-C--Python-AWS-Cloud_R-050345",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -9199,7 +9385,7 @@
    "title": "AVP, Software Engineering PL/SQL Developer and AWS",
    "location": "Hyderabad; India",
    "url": "https://lplfinancial.wd1.myworkdayjobs.com/India_Ext/job/Hyderabad/AVP--Software-Engineering-NET-C--Python-AWS-Cloud_R-050117",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -20278,30 +20464,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20324,6 +20486,30 @@
     "mongodb",
     "docker",
     "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
     "aws",
     "azure"
    ],
@@ -26933,7 +27119,7 @@
    "title": "Associate, AI Data Scientist- Private Markets",
    "location": "Bengaluru, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -29144,29 +29330,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -29180,6 +29343,29 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "fit": 5,
    "skills": [
