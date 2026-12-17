@@ -1,25 +1,28 @@
 {
- "generated_at": "2026-12-17T14:00:31+00:00",
+ "generated_at": "2026-12-17T15:00:28+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 201,
-  "boards_failed": 57,
+  "boards_ok": 196,
+  "boards_failed": 62,
   "boards_seeded": 0,
-  "jobs_seen": 28119,
-  "matches": 1409,
-  "new_matches": 9,
-  "jobs_in_locations": 11426
+  "jobs_seen": 27589,
+  "matches": 1411,
+  "new_matches": 4,
+  "jobs_in_locations": 11434
  },
  "failed": {
-  "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
+  "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
+  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cisco.wd5/Cisco_Careers": "HTTPError: 429",
   "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
   "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
   "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
@@ -36,30 +39,32 @@
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
   "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "HTTPError: 429",
-  "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
   "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
   "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
-  "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
+  "workday:statestreet.wd1/Global": "HTTPError: 429",
   "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
   "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
+  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
+  "workday:wf.wd1/WellsFargoJobs": "HTTPError: 429",
+  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
   "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
   "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
+  "workday:cat.wd5/CaterpillarCareers": "HTTPError: 429",
+  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
+  "workday:gartner.wd5/EXT": "HTTPError: 429",
   "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
   "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
   "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
@@ -70,6 +75,94 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:lbg.wd3/Lloyds_Technology_Centre:165202",
+   "company": "Lloyds Technology Centre",
+   "title": "Lead Software Engineer",
+   "location": "Hyderabad Knowledge Park Tower 2; India",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Senior-Software-Engineer_165202",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-17T15:00:28+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:lbg.wd3/Lloyds_Technology_Centre:167442-1",
+   "company": "Lloyds Technology Centre",
+   "title": "Power Platform Developer",
+   "location": "Hyderabad Knowledge Park Tower 2; India",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Power-Platform-Developer_167442-1",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-17T15:00:28+00:00",
+   "new": true
+  },
+  {
+   "id": "workable:weekday-1:62828F74B7",
+   "company": "Weekday (client roles)",
+   "title": "Platform Automation Developer",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/62828F74B7",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript"
+   ],
+   "first_seen": "2026-12-17T15:00:28+00:00",
+   "new": true
+  },
+  {
+   "id": "workable:weekday-1:62828F74B7",
+   "company": "Weekday (client roles)",
+   "title": "Platform Automation Developer",
+   "location": "Hyderabad; Telangana; India",
+   "url": "https://apply.workable.com/j/62828F74B7",
+   "posted": "2026-12-17",
+   "updated": null,
+   "source": "workable",
+   "experience": "4+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript"
+   ],
+   "first_seen": "2026-12-17T15:00:28+00:00",
+   "new": true
+  },
   {
    "id": "workday:adobe.wd5/external_experienced:R173681",
    "company": "Adobe",
@@ -88,7 +181,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:blackrock.wd1/BlackRock_Professional:R260054",
@@ -108,7 +201,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:gokwik:169736",
@@ -129,7 +222,7 @@
    "fit": 2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "lever:hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
@@ -157,7 +250,7 @@
     "aws"
    ],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2628247",
@@ -177,7 +270,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2663393-1",
@@ -197,7 +290,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2701331",
@@ -217,7 +310,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2701334-1",
@@ -237,7 +330,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2701336",
@@ -257,7 +350,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-17T14:00:31+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:ncr.wd1/ext_apac:R0158711",
@@ -1836,7 +1929,7 @@
    "title": "Data & AI Scientist",
    "location": "Hyderabad Knowledge Park Tower 2; India",
    "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Data---AI-Scientist_168280",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -1896,7 +1989,7 @@
    "title": "Lead Data & AI Scientist",
    "location": "Hyderabad Knowledge Park Tower 2; India",
    "url": "https://lbg.wd3.myworkdayjobs.com/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Lead-Data---AI-Scientist_168284",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -7782,7 +7875,7 @@
    "title": "AI Security Engineer",
    "location": "2 Locations; India",
    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Hyderabad-Hi-Tec-City/AI-Security-Engineer_JR1087826",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -7820,7 +7913,7 @@
    "title": "MS SQL Developer",
    "location": "2 Locations; India",
    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Mumbai---Times-Square---Andheri-East/MS-SQL-Developer_JR1088097",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -7838,7 +7931,7 @@
    "title": "Oracle Fusion Developer",
    "location": "2 Locations; India",
    "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Bengaluru-EPIP-Industrial-Area/Oracle-Fusion-Developer_JR1085288-1",
-   "posted": "2026-11-24",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -7994,7 +8087,7 @@
    "title": "Senior Platform Enablement Engineer",
    "location": "IND BNGL FL2-3 TWR 3; India",
    "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/IND-BNGL-FL2-3-TWR-3/Platform-Enablement-Engineer_JR0310656",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -8398,29 +8491,6 @@
    "fit": 4,
    "skills": [
     "node.js",
-    "aws"
-   ],
-   "first_seen": "2026-12-15T21:43:14+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:FE908C5929",
-   "company": "Weekday (client roles)",
-   "title": "AWS Python Developer",
-   "location": "Chennai; Tamil Nadu; India",
-   "url": "https://apply.workable.com/j/FE908C5929",
-   "posted": "2026-12-15",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 7,
-   "skills": [
-    "python",
     "aws"
    ],
    "first_seen": "2026-12-15T21:43:14+00:00",
@@ -17752,7 +17822,7 @@
    "title": "Data Scientist (Python, ML Scientist, Statistical Modelling, End to End Model Development) (3-5 years)",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Data-Scientist--Python--ML-Scientist--Statistical-Modelling--End-to-End-Model-Development---3-5-years-_REF090789W",
-   "posted": "2026-12-16",
+   "posted": "2026-12-15",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -20464,6 +20534,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20486,30 +20580,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -20659,28 +20729,6 @@
    "places": [],
    "fit": 2,
    "skills": [],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:NielsenIQ:744000163409339",
-   "company": "NielsenIQ",
-   "title": "Senior Software Engineer (PL/SQL, python, Unix)",
-   "location": "Chennai, TN, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000163409339",
-   "posted": "2026-11-24T09:00:03.948Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 2,
-   "skills": [
-    "python"
-   ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
@@ -21897,7 +21945,7 @@
    "title": "Software Engineer - Sr. Consultant level (10 - 13 years of exp in Python, strong GenAI solution development, Azure OpenAI, Azure AI Foundry, Azure AI Search)",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24298,7 +24346,7 @@
    "title": "AI Engineer-Cyber Security Transformation",
    "location": "2 Locations; India",
    "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817",
-   "posted": "2026-12-01",
+   "posted": "2026-11-30",
    "updated": null,
    "source": "workday",
    "experience": null,
