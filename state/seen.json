@@ -296,7 +296,6 @@
   "ashby:airwallex:8c0ec957-a9c9-4ac5-94a2-5c49f0c12c35",
   "ashby:airwallex:8c7f2601-c8c6-44e8-855e-699ad8ba3bda",
   "ashby:airwallex:8cd89bf8-22d9-405d-8254-6c0cc4199c52",
-  "ashby:airwallex:8d1db39e-2323-4628-a801-25579fe3124a",
   "ashby:airwallex:8ddc2d28-8c04-46b3-a4fa-30e39ea2f5dc",
   "ashby:airwallex:8e780725-465a-4105-88bd-bae0be2297be",
   "ashby:airwallex:8f5b5c0d-28c9-4181-82e0-92d06597072b",
@@ -1377,12 +1376,10 @@
   "ashby:crusoe:309e1a3f-dceb-4da1-a3c9-747e4c64c469",
   "ashby:crusoe:3122d55e-a586-4af4-adc3-b257e86e4cc2",
   "ashby:crusoe:31f1f691-abf0-4767-9c52-b1de84aea3f0",
-  "ashby:crusoe:329ea24e-7acb-4d84-87e5-d3d160391d69",
   "ashby:crusoe:32eb486f-8784-4f78-8bdf-36e5564fe3fd",
   "ashby:crusoe:33870ebd-423c-4e9b-8830-2ed16bf7f062",
   "ashby:crusoe:3387e288-b852-400d-9b98-cf06d82b5978",
   "ashby:crusoe:34466ae7-a0cc-4db5-a3ca-416477005bd2",
-  "ashby:crusoe:346dcfdd-eb1f-4bed-8f33-98abb97a894e",
   "ashby:crusoe:361a5ead-f053-41f5-b233-428ba80cb17b",
   "ashby:crusoe:36b25aed-0e53-4a38-9dab-b4593f142b23",
   "ashby:crusoe:3853c802-62a8-44c2-8fb7-207bd6fe85c7",
@@ -4245,7 +4242,6 @@
  ],
  "ashby:posthog": [
   "ashby:posthog:1464036f-94d5-4dbd-aef8-fe99246a26d4",
-  "ashby:posthog:1874d678-a9de-4912-a866-9fe42dbecbe3",
   "ashby:posthog:3c592b84-8b34-4ae4-ae23-cadce8f2212d",
   "ashby:posthog:8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3",
   "ashby:posthog:a1639467-d34d-4817-835a-b4b5be320129",
@@ -5552,6 +5548,7 @@
   "greenhouse:adyen:8470396",
   "greenhouse:adyen:8471167",
   "greenhouse:adyen:8471454",
+  "greenhouse:adyen:8474396",
   "greenhouse:adyen:8476636"
  ],
  "greenhouse:agoda": [
@@ -5571,7 +5568,6 @@
   "greenhouse:agoda:6750697",
   "greenhouse:agoda:6774775",
   "greenhouse:agoda:6775382",
-  "greenhouse:agoda:6822823",
   "greenhouse:agoda:6883260",
   "greenhouse:agoda:7009865",
   "greenhouse:agoda:7130135",
@@ -11589,6 +11585,7 @@
   "greenhouse:gleanwork:4619072005",
   "greenhouse:gleanwork:4628714005",
   "greenhouse:gleanwork:4628879005",
+  "greenhouse:gleanwork:4633420005",
   "greenhouse:gleanwork:4637208005",
   "greenhouse:gleanwork:4651950005",
   "greenhouse:gleanwork:4651990005",
@@ -11672,7 +11669,12 @@
   "greenhouse:gleanwork:4762047005",
   "greenhouse:gleanwork:4762637005",
   "greenhouse:gleanwork:4762674005",
-  "greenhouse:gleanwork:4765525005"
+  "greenhouse:gleanwork:4765525005",
+  "greenhouse:gleanwork:4765701005",
+  "greenhouse:gleanwork:4765703005",
+  "greenhouse:gleanwork:4765704005",
+  "greenhouse:gleanwork:4765705005",
+  "greenhouse:gleanwork:4765706005"
  ],
  "greenhouse:grafanalabs": [
   "greenhouse:grafanalabs:5697434004",
@@ -12209,7 +12211,6 @@
   "greenhouse:mongodb:8259884",
   "greenhouse:mongodb:8260947",
   "greenhouse:mongodb:8262052",
-  "greenhouse:mongodb:8262059",
   "greenhouse:mongodb:8262077",
   "greenhouse:mongodb:8263092",
   "greenhouse:mongodb:8264766",
@@ -14909,7 +14910,6 @@
   "greenhouse:scaleai:4735208005",
   "greenhouse:scaleai:4735360005",
   "greenhouse:scaleai:4735665005",
-  "greenhouse:scaleai:4738221005",
   "greenhouse:scaleai:4739727005",
   "greenhouse:scaleai:4739920005",
   "greenhouse:scaleai:4740043005",
@@ -15962,7 +15962,6 @@
   "greenhouse:toast:8301214",
   "greenhouse:toast:8302827",
   "greenhouse:toast:8304318",
-  "greenhouse:toast:8311872",
   "greenhouse:toast:8313894",
   "greenhouse:toast:8317320",
   "greenhouse:toast:8318623",
@@ -16006,6 +16005,7 @@
   "greenhouse:toast:8381043",
   "greenhouse:toast:8382757",
   "greenhouse:toast:8385981",
+  "greenhouse:toast:8392339",
   "greenhouse:toast:8392824",
   "greenhouse:toast:8393481",
   "greenhouse:toast:8394458",
@@ -16624,7 +16624,8 @@
   "greenhouse:zenoti:8202026003",
   "greenhouse:zenoti:8203044003",
   "greenhouse:zenoti:8204626003",
-  "greenhouse:zenoti:8207947003"
+  "greenhouse:zenoti:8207947003",
+  "greenhouse:zenoti:8236942003"
  ],
  "greenhouse:zscaler": [
   "greenhouse:zscaler:4656399007",
@@ -16645,6 +16646,7 @@
   "greenhouse:zscaler:5113112007",
   "greenhouse:zscaler:5119845007",
   "greenhouse:zscaler:5119847007",
+  "greenhouse:zscaler:5122174007",
   "greenhouse:zscaler:5123489007",
   "greenhouse:zscaler:5128580007",
   "greenhouse:zscaler:5129997007",
@@ -17037,7 +17039,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote-6230555112",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-3801140115",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-remot",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-qa-analyst-ai-assisted-qa-remote-5115120271",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mdoc/jobs/ml-engineer-edge-on-device-slm",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:med-metrix/jobs/senior-software-engineer-remote-3883013416",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:microcom/jobs/generative-ai-engineer-llm-rag-python",
@@ -17053,6 +17054,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:motorola-solutions/jobs/sales-cloud-intern",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:motu-novu-llc/jobs/php-developer-flex-time-global",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:nagarro/jobs/associate-principal-engineer-ai-architect",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/ai-ml-architect-1705299674",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/product-manager-agentic-ai-2986121167",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377",
@@ -17090,7 +17092,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthlane-technologies-private-limited/jobs/ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/principal-full-stack-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/ios-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/partner-engineer-certified-integrators",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/sdk-engineer",
@@ -17110,6 +17111,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:vertex-inc/jobs/principal-software-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:vivantify-technology-solutions-india-pvt-ltd/jobs/senior-specialist-software-engineering-net-azure-reactjs-full-stack",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:vivantify-technology-solutions-india-pvt-ltd/jobs/specialist-software-engineering",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:volga-partners/jobs/ai-language-specialist-hindi-l2-expertise",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:walmart-com/jobs/ind-director-software-engineering",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:walmart-com/jobs/ind-distinguished-data-scientist",
@@ -17194,7 +17196,6 @@
   "keka:amantya:90371",
   "keka:amantya:91953",
   "keka:amantya:91954",
-  "keka:amantya:92200",
   "keka:amantya:92446",
   "keka:amantya:93021",
   "keka:amantya:93022",
@@ -22193,7 +22194,6 @@
   "smartrecruiters:BoschGroup:744000164431278",
   "smartrecruiters:BoschGroup:744000164458939",
   "smartrecruiters:BoschGroup:744000164463089",
-  "smartrecruiters:BoschGroup:744000164464779",
   "smartrecruiters:BoschGroup:744000164464904",
   "smartrecruiters:BoschGroup:744000164466159",
   "smartrecruiters:BoschGroup:744000164466569",
@@ -22321,7 +22321,6 @@
   "smartrecruiters:BoschGroup:744000164906169",
   "smartrecruiters:BoschGroup:744000164914089",
   "smartrecruiters:BoschGroup:744000164919199",
-  "smartrecruiters:BoschGroup:744000164942159",
   "smartrecruiters:BoschGroup:744000164946129",
   "smartrecruiters:BoschGroup:744000164946229",
   "smartrecruiters:BoschGroup:744000164946320",
@@ -23428,7 +23427,10 @@
   "smartrecruiters:BoschGroup:744000167796589",
   "smartrecruiters:BoschGroup:744000167798379",
   "smartrecruiters:BoschGroup:744000167798539",
-  "smartrecruiters:BoschGroup:744000167802249"
+  "smartrecruiters:BoschGroup:744000167802249",
+  "smartrecruiters:BoschGroup:744000167802354",
+  "smartrecruiters:BoschGroup:744000167803039",
+  "smartrecruiters:BoschGroup:744000167803139"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -24120,7 +24122,6 @@
   "smartrecruiters:Grab:744000157053260",
   "smartrecruiters:Grab:744000157071258",
   "smartrecruiters:Grab:744000157392390",
-  "smartrecruiters:Grab:744000157399989",
   "smartrecruiters:Grab:744000157402698",
   "smartrecruiters:Grab:744000157403749",
   "smartrecruiters:Grab:744000157710448",
@@ -24369,7 +24370,9 @@
   "smartrecruiters:Grab:744000167797730",
   "smartrecruiters:Grab:744000167798149",
   "smartrecruiters:Grab:744000167799665",
-  "smartrecruiters:Grab:744000167800229"
+  "smartrecruiters:Grab:744000167800229",
+  "smartrecruiters:Grab:744000167804979",
+  "smartrecruiters:Grab:744000167805199"
  ],
  "smartrecruiters:NielsenIQ": [
   "smartrecruiters:NielsenIQ:744000031767145",
@@ -25862,7 +25865,8 @@
   "telegram:itreferral_jobs:11699",
   "telegram:itreferral_jobs:11700",
   "telegram:itreferral_jobs:11701",
-  "telegram:itreferral_jobs:11706"
+  "telegram:itreferral_jobs:11706",
+  "telegram:itreferral_jobs:11708"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
