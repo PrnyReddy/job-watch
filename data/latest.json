@@ -1,89 +1,241 @@
 {
- "generated_at": "2026-12-18T14:06:11+00:00",
+ "generated_at": "2026-12-18T15:00:33+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 187,
-  "boards_failed": 71,
+  "boards_ok": 197,
+  "boards_failed": 61,
   "boards_seeded": 0,
-  "jobs_seen": 27092,
-  "matches": 1393,
-  "new_matches": 0,
-  "jobs_in_locations": 11560
+  "jobs_seen": 27696,
+  "matches": 1390,
+  "new_matches": 8,
+  "jobs_in_locations": 11489
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
-  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
-  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
+  "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
   "greenhouse:coursera": "empty response",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:hp.wd5/ExternalCareerSite": "HTTPError: 429",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
-  "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:kla.wd1/Search": "HTTPError: 429",
-  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
-  "workday:marvell.wd1/MarvellCareers": "HTTPError: 429",
-  "workday:mastercard.wd1/CorporateCareers": "HTTPError: 429",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
-  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
-  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amat.wd1/External": "HTTPError: 429",
-  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
-  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
+  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
+  "workday:intel.wd1/External": "HTTPError: 429",
+  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
+  "workday:lowes.wd5/LWS_External_CS": "HTTPError: 429",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
+  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "HTTPError: 429",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
+  "workday:target.wd5/targetcareers": "HTTPError: 429",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
+  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
+  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
+  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
+  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
+  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
+  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
+  "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:wk.wd3/External": "HTTPError: 429",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
+  "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:jda.wd5/JDA_Careers:262641",
+   "company": "Blue Yonder",
+   "title": "Sr Data Scientist II - Machine Learning,Deep Learning,Python,,Pytorch",
+   "location": "2 Locations; India",
+   "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Bangalore/Staff-Data-Scientist-1---Machine-Learning-Deep-Learning-Python--Pytorch_262641",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [],
+   "fit": 5,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR2032130",
+   "company": "NVIDIA",
+   "title": "System Security Software Engineer",
+   "location": "India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2032130",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0138510-1",
+   "company": "PayPal",
+   "title": "Senior Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0138645-1",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139727-1",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139725",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139384",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Chennai"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139087-1",
+   "company": "PayPal",
+   "title": "Sr Software Engineer, Python",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 2,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-18T15:00:33+00:00",
+   "new": true
+  },
   {
    "id": "greenhouse:canonical:8456286",
    "company": "Canonical",
@@ -1188,54 +1340,6 @@
    "new": false
   },
   {
-   "id": "workable:weekday-1:62828F74B7",
-   "company": "Weekday (client roles)",
-   "title": "Platform Automation Developer",
-   "location": "Bengaluru; Karnataka; India",
-   "url": "https://apply.workable.com/j/62828F74B7",
-   "posted": "2026-12-17",
-   "updated": null,
-   "source": "workable",
-   "experience": "4+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "typescript",
-    "javascript"
-   ],
-   "first_seen": "2026-12-17T15:00:28+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:62828F74B7",
-   "company": "Weekday (client roles)",
-   "title": "Platform Automation Developer",
-   "location": "Hyderabad; Telangana; India",
-   "url": "https://apply.workable.com/j/62828F74B7",
-   "posted": "2026-12-17",
-   "updated": null,
-   "source": "workable",
-   "experience": "4+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "typescript",
-    "javascript"
-   ],
-   "first_seen": "2026-12-17T15:00:28+00:00",
-   "new": false
-  },
-  {
    "id": "workday:blackrock.wd1/BlackRock_Professional:R260054",
    "company": "BlackRock",
    "title": "Associate, Front-end Developer",
@@ -2209,50 +2313,6 @@
    ],
    "fit": -2,
    "skills": [],
-   "first_seen": "2026-12-17T06:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:2083176812",
-   "company": "Weekday (client roles)",
-   "title": "FDE/Forward Deployed Engineer - (Python development + AI +GCP)",
-   "location": "Mumbai; Maharashtra; India",
-   "url": "https://apply.workable.com/j/2083176812",
-   "posted": "2026-12-17",
-   "updated": null,
-   "source": "workable",
-   "experience": "1+ years",
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "fit": 9,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-17T06:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:2083176812",
-   "company": "Weekday (client roles)",
-   "title": "FDE/Forward Deployed Engineer - (Python development + AI +GCP)",
-   "location": "Pune; Maharashtra; India",
-   "url": "https://apply.workable.com/j/2083176812",
-   "posted": "2026-12-17",
-   "updated": null,
-   "source": "workable",
-   "experience": "1+ years",
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Pune"
-   ],
-   "fit": 9,
-   "skills": [
-    "python"
-   ],
    "first_seen": "2026-12-17T06:00:36+00:00",
    "new": false
   },
@@ -4277,28 +4337,6 @@
    "new": false
   },
   {
-   "id": "workable:weekday-1:E73D00C9FB",
-   "company": "Weekday (client roles)",
-   "title": "Machine Learning Engineer",
-   "location": "Bengaluru; Karnataka; India",
-   "url": "https://apply.workable.com/j/E73D00C9FB",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workable",
-   "experience": "2+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 6,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-16T17:00:27+00:00",
-   "new": false
-  },
-  {
    "id": "keka:10decoders:150324",
    "company": "10decoders",
    "title": "OneStream Developer",
@@ -4333,51 +4371,6 @@
    ],
    "fit": 3,
    "skills": [],
-   "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:0E05C51127",
-   "company": "Weekday (client roles)",
-   "title": "Full Stack Developer - Node.js",
-   "location": "Bengaluru; Karnataka; India",
-   "url": "https://apply.workable.com/j/0E05C51127",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workable",
-   "experience": "1+ years",
-   "level": "Entry",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 7,
-   "skills": [
-    "node.js",
-    "react"
-   ],
-   "first_seen": "2026-12-16T16:00:25+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:5E34887923",
-   "company": "Weekday (client roles)",
-   "title": "Infosec Developer",
-   "location": "Mumbai; Maharashtra; India",
-   "url": "https://apply.workable.com/j/5E34887923",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workable",
-   "experience": "2+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "fit": 3,
-   "skills": [
-    "aws"
-   ],
    "first_seen": "2026-12-16T16:00:25+00:00",
    "new": false
   },
@@ -4420,28 +4413,6 @@
     "kubernetes",
     "aws",
     "azure"
-   ],
-   "first_seen": "2026-12-16T15:00:33+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:B864EF736D",
-   "company": "Weekday (client roles)",
-   "title": "Full Stack Frappe Developer",
-   "location": "Mumbai; Maharashtra; India",
-   "url": "https://apply.workable.com/j/B864EF736D",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "fit": 6,
-   "skills": [
-    "react"
    ],
    "first_seen": "2026-12-16T15:00:33+00:00",
    "new": false
@@ -8237,28 +8208,6 @@
    "new": false
   },
   {
-   "id": "workday:jda.wd5/JDA_Careers:263046",
-   "company": "Blue Yonder",
-   "title": "Lead Software Engineer \u2013 Python, AI/Agent",
-   "location": "Hyderabad; India",
-   "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/Lead-Software-Engineer---Python--AI-Agent_263046",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 8,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T21:46:05+00:00",
-   "new": false
-  },
-  {
    "id": "workday:jda.wd5/JDA_Careers:262197",
    "company": "Blue Yonder",
    "title": "Lead Software Engineer \u2013 Workday Finance",
@@ -8338,51 +8287,11 @@
    "title": "Sr Support Engineer - Data Scientist, Machine Learning, Python, NLP, SQL",
    "location": "2 Locations; India",
    "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/IND---Coimbatore-708/Sr-Support-Engineer---Data-Scientist--Machine-Learning--Python--NLP--SQL_263181",
-   "posted": "2026-11-15",
+   "posted": "2026-11-18",
    "updated": null,
    "source": "workday",
    "experience": null,
    "level": "Senior",
-   "remote": false,
-   "places": [],
-   "fit": 5,
-   "skills": [
-    "python"
-   ],
-   "first_seen": "2026-12-15T21:46:05+00:00",
-   "new": false
-  },
-  {
-   "id": "workday:jda.wd5/JDA_Careers:263606",
-   "company": "Blue Yonder",
-   "title": "St Staff Software Engineer",
-   "location": "Hyderabad; India",
-   "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Hyderabad/St-Staff-Software-Engineer_263606",
-   "posted": "2026-12-08",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Staff",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-15T21:46:05+00:00",
-   "new": false
-  },
-  {
-   "id": "workday:jda.wd5/JDA_Careers:263758",
-   "company": "Blue Yonder",
-   "title": "Staff Software Engineer - Python & AI",
-   "location": "2 Locations; India",
-   "url": "https://jda.wd5.myworkdayjobs.com/JDA_Careers/job/Bangalore/Staff-Software-Engineer---Python---AI_263758",
-   "posted": "2026-12-10",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Staff",
    "remote": false,
    "places": [],
    "fit": 5,
@@ -20505,6 +20414,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20527,30 +20460,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -26617,7 +26526,7 @@
    "title": "IT AI and Automation Engineer",
    "location": "India - Haryana - Gurgaon",
    "url": "https://sprinklr.wd1.myworkdayjobs.com/careers/job/India---Haryana---Gurgaon/Senior-Helpdesk-Analyst_112834-JOB-1",
-   "posted": "2026-11-17",
+   "posted": "2026-11-18",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -29032,29 +28941,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -29068,6 +28954,29 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "fit": 5,
    "skills": [
