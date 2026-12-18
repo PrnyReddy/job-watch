@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T05:00:28+00:00",
+ "generated_at": "2026-12-18T06:00:25+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 188,
-  "boards_failed": 70,
+  "boards_ok": 187,
+  "boards_failed": 71,
   "boards_seeded": 0,
-  "jobs_seen": 27144,
+  "jobs_seen": 27139,
   "matches": 1393,
   "new_matches": 1,
-  "jobs_in_locations": 11400
+  "jobs_in_locations": 11391
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "HTTPError: 429",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
   "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:athenahealth.wd1/External": "HTTPError: 429",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
-  "workday:blackrock.wd1/BlackRock_Professional": "HTTPError: 429",
-  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "HTTPError: 429",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
@@ -35,7 +35,7 @@
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:micron.wd1/External": "HTTPError: 429",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
   "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
@@ -44,6 +44,7 @@
   "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
   "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
@@ -55,7 +56,7 @@
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
   "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "HTTPError: 429",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
@@ -66,23 +67,45 @@
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "HTTPError: 429",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "HTTPError: 429",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ncr.wd1/ext_apac": "HTTPError: 429",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
   "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workable:shield-1:FCCB49B2CF",
+   "company": "SHIELD",
+   "title": "Software Engineer (Backend)",
+   "location": "Bengaluru; Karnataka; India",
+   "url": "https://apply.workable.com/j/FCCB49B2CF",
+   "posted": "2026-12-18",
+   "updated": null,
+   "source": "workable",
+   "experience": "1+ years",
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 6,
+   "skills": [
+    "mongodb"
+   ],
+   "first_seen": "2026-12-18T06:00:25+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
    "company": "Volga Partners",
@@ -100,7 +123,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-18T05:00:28+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:gehc.wd5/GEHC_ExternalSite:R4050983-1",
@@ -5646,30 +5669,6 @@
    "places": [],
    "fit": 0,
    "skills": [],
-   "first_seen": "2026-12-16T08:00:24+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:E71D04BB95",
-   "company": "Weekday (client roles)",
-   "title": "Senior software engineer",
-   "location": "India; Remote",
-   "url": "https://apply.workable.com/j/E71D04BB95",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workable",
-   "experience": "4+ years",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
-   "fit": 7,
-   "skills": [
-    "kafka",
-    "docker",
-    "kubernetes",
-    "aws",
-    "azure"
-   ],
    "first_seen": "2026-12-16T08:00:24+00:00",
    "new": false
   },
@@ -27869,7 +27868,7 @@
   {
    "id": "ashby:composio:a4046674-59ee-41fd-9045-2a7058a467e1",
    "company": "Composio",
-   "title": "Member Technical Staff - Applied AI Engineer (US Timing)",
+   "title": "Member of Technical Staff - Applied AI Engineer (US Timing)",
    "location": "Bangalore; India",
    "url": "https://jobs.ashbyhq.com/composio/a4046674-59ee-41fd-9045-2a7058a467e1",
    "posted": "2026-09-07T16:17:36.658+00:00",
