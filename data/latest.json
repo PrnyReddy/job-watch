@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T12:00:29+00:00",
+ "generated_at": "2026-12-18T13:00:32+00:00",
  "stats": {
   "boards": 258,
   "boards_ok": 187,
   "boards_failed": 71,
   "boards_seeded": 0,
-  "jobs_seen": 27107,
-  "matches": 1399,
-  "new_matches": 1,
-  "jobs_in_locations": 11561
+  "jobs_seen": 27104,
+  "matches": 1391,
+  "new_matches": 0,
+  "jobs_in_locations": 11556
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -17,7 +17,7 @@
   "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -50,36 +50,36 @@
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "HTTPError: 429",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
-  "workday:wf.wd1/WellsFargoJobs": "HTTPError: 429",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:chevron.wd5/jobs": "HTTPError: 429",
+  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gartner.wd5/EXT": "HTTPError: 429",
   "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fis.wd5/SearchJobs": "HTTPError: 429",
-  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "HTTPError: 429",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
-  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:allegion.wd5/careers": "HTTPError: 429",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
@@ -111,7 +111,7 @@
     "azure"
    ],
    "first_seen": "2026-12-18T12:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/ai-engineer",
@@ -197,26 +197,6 @@
     "Bengaluru"
    ],
    "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-18T09:00:27+00:00",
-   "new": false
-  },
-  {
-   "id": "smartrecruiters:NielsenIQ:744000167821139",
-   "company": "NielsenIQ",
-   "title": "Software Engineer",
-   "location": "Chennai, TN, India",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167821139",
-   "posted": "2026-12-18T08:09:25.781Z",
-   "updated": null,
-   "source": "smartrecruiters",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 0,
    "skills": [],
    "first_seen": "2026-12-18T09:00:27+00:00",
    "new": false
@@ -702,25 +682,6 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-18T08:00:29+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
-   "company": "Volga Partners",
-   "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
-   "location": "Remote; India and 49 other countries",
-   "url": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia?utm_source=api",
-   "posted": "2026-12-18T02:05:33+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
-   "level": "Senior",
-   "remote": true,
-   "places": [],
-   "fit": 1,
-   "skills": [],
-   "first_seen": "2026-12-18T07:00:27+00:00",
    "new": false
   },
   {
@@ -17812,118 +17773,6 @@
    "new": false
   },
   {
-   "id": "telegram:dot_aware:15413",
-   "company": "Inspira Education",
-   "title": "Full Stack Software Engineer - Cloud & SaaS",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "posted": "2026-12-15T09:18:11+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccInspira Education is hiring for Full Stack Software Engineer - Cloud & SaaS\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
-   "post": "https://t.me/dot_aware/15413",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 5,
-   "skills": [],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15418",
-   "company": "Inspira Education",
-   "title": "React Native Developer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "posted": "2026-12-15T09:18:41+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccInspira Education is hiring for React Native Developer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
-   "post": "https://t.me/dot_aware/15418",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 3,
-   "skills": [
-    "react"
-   ],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15415",
-   "company": "Inspira Education",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "posted": "2026-12-15T09:18:25+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
-   "post": "https://t.me/dot_aware/15415",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15417",
-   "company": "Inspira Education",
-   "title": "Software Engineer",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "posted": "2026-12-15T09:18:38+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
-   "post": "https://t.me/dot_aware/15417",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15416",
-   "company": "Inspira Education",
-   "title": "Software Engineer, CX",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4502288839",
-   "posted": "2026-12-15T09:18:31+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": "1-3 years",
-   "channel": "dot_aware",
-   "text": "\ud83d\udcccInspira Education is hiring for Software Engineer, CX\nExperience: 1-3 years\nSalary: 14-18 LPA\nApply here: https://www.linkedin.com/jobs/view/4502288839",
-   "post": "https://t.me/dot_aware/15416",
-   "board": null,
-   "level": "Entry",
-   "remote": false,
-   "places": [],
-   "fit": 2,
-   "skills": [],
-   "first_seen": "2026-12-15T10:00:27+00:00",
-   "new": false
-  },
-  {
    "id": "workday:visa.wd5/Visa:REF090789W",
    "company": "Visa",
    "title": "Data Scientist (Python, ML Scientist, Statistical Modelling, End to End Model Development) (3-5 years)",
@@ -20617,6 +20466,30 @@
    "new": false
   },
   {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-09T09:44:14-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:mongodb:8208074",
    "company": "MongoDB",
    "title": "Software Engineer 3",
@@ -20639,30 +20512,6 @@
     "mongodb",
     "docker",
     "kubernetes",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
     "aws",
     "azure"
    ],
@@ -20698,28 +20547,6 @@
     "aws",
     "azure"
    ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:dot_aware:15411",
-   "company": "MountBlue",
-   "title": "Software Development Engineer",
-   "location": "",
-   "url": "https://go.acciojob.com/tLKbw4",
-   "posted": "2026-12-14T10:56:03+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "dot_aware",
-   "text": "\ud83d\ude80 MountBlue Hiring Freshers, Apply Now!!\n\n\ud83d\udcbc Role: Software Development Engineer\n\ud83c\udf93 Education: Any Graduate / Post Graduate\n\ud83d\udcb0 Salary: INR 4,20,000 Per Annum\n\n\ud83d\udd17 Apply Link: https://go.acciojob.com/tLKbw4\n\n\u2764\ufe0f\ud83d\udc6c Share this opportunity with your friends! \ud83d\udc6b\u2728",
-   "post": "https://t.me/dot_aware/15411",
-   "board": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
-   "fit": 0,
-   "skills": [],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
   },
@@ -29166,29 +28993,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:turing:6192729004",
-   "company": "Turing",
-   "title": "Forward-Deployed AI Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
-   "posted": "2026-09-24T07:11:38-04:00",
-   "updated": "2026-11-03T17:51:25-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 5,
-   "skills": [
-    "python",
-    "rag"
-   ],
-   "first_seen": "2026-12-14T04:33:05+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:turing:6192725004",
    "company": "Turing",
    "title": "Forward-Deployed AI Engineer",
@@ -29202,6 +29006,29 @@
    "remote": false,
    "places": [
     "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-14T04:33:05+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:turing:6192729004",
+   "company": "Turing",
+   "title": "Forward-Deployed AI Engineer",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://job-boards.greenhouse.io/turing/jobs/6192729004",
+   "posted": "2026-09-24T07:11:38-04:00",
+   "updated": "2026-11-03T17:51:25-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Hyderabad"
    ],
    "fit": 5,
    "skills": [
