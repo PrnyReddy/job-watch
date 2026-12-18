@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T11:00:25+00:00",
+ "generated_at": "2026-12-18T12:00:29+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 192,
-  "boards_failed": 66,
+  "boards_ok": 187,
+  "boards_failed": 71,
   "boards_seeded": 0,
-  "jobs_seen": 27464,
+  "jobs_seen": 27107,
   "matches": 1399,
   "new_matches": 1,
-  "jobs_in_locations": 11558
+  "jobs_in_locations": 11561
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
@@ -19,12 +19,13 @@
   "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cisco.wd5/Cisco_Careers": "HTTPError: 429",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "greenhouse:coursera": "empty response",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
   "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
@@ -49,26 +50,30 @@
   "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
-  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "HTTPError: 429",
   "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "HTTPError: 429",
   "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:chevron.wd5/jobs": "HTTPError: 429",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bristolmyerssquibb.wd5/BMS": "HTTPError: 429",
+  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fiserv.wd5/EXT": "HTTPError: 429",
+  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "HTTPError: 429",
   "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
@@ -79,6 +84,35 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "greenhouse:purestorage:8440467",
+   "company": "Pure Storage",
+   "title": "Senior Analytics Platform Engineer (React)",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8440467",
+   "posted": "2026-12-18T06:16:19-05:00",
+   "updated": "2026-12-18T06:17:50-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 4,
+   "skills": [
+    "typescript",
+    "node.js",
+    "react",
+    "openai",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-18T12:00:29+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:tensorpass/jobs/ai-engineer",
    "company": "TensorPass",
@@ -101,7 +135,7 @@
     "openai"
    ],
    "first_seen": "2026-12-18T11:00:25+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:itreferral_jobs:11721",
@@ -1861,30 +1895,6 @@
     "Bengaluru"
    ],
    "fit": -2,
-   "skills": [],
-   "first_seen": "2026-12-17T12:00:26+00:00",
-   "new": false
-  },
-  {
-   "id": "telegram:itreferral_jobs:11686",
-   "company": "Deloitte",
-   "title": "Full Stack Engineer",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4496420847/",
-   "posted": "2026-12-17T11:31:00+00:00",
-   "updated": null,
-   "source": "telegram",
-   "experience": null,
-   "channel": "itreferral_jobs",
-   "text": "\u2b50 Top MNC Hiring\n\n\ud83d\udea8 New Job Alert\n\n\ud83d\udcbc Position: Full Stack Engineer\n\ud83c\udfe2 Company: Deloitte\n\ud83d\udccd Location: Bengaluru\n\nReady to drive progress? Join Deloitte's innovative team and build scalable solutions that empower global leaders! \ud83d\ude80\n\n\ud83d\udc49 Apply here: https://www.linkedin.com/jobs/view/4496420847/\n\n#FullStackDeveloper #ITJobs #TechJobs #Hiring #Bengaluru #Deloitte #WebDevelopment #JobAlert\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\ud83d\udd0d Find Your Next IT Job on Foundit!\n\ud83d\udc49 Apply: https://cutt.ly/VySAugx2",
-   "post": "https://t.me/itreferral_jobs/11686",
-   "board": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 3,
    "skills": [],
    "first_seen": "2026-12-17T12:00:26+00:00",
    "new": false
@@ -19953,6 +19963,29 @@
    "new": false
   },
   {
+   "id": "greenhouse:fivetran:7787913003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
+   "posted": "2026-10-07T06:48:18-04:00",
+   "updated": "2026-12-09T20:00:58-05:00",
+   "source": "greenhouse",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "APAC"
+   ],
+   "fit": -1,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
    "id": "greenhouse:fivetran:8215115003",
    "company": "Fivetran",
    "title": "Senior Software Engineer",
@@ -19973,29 +20006,6 @@
     "docker",
     "kubernetes",
     "aws"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
-   "id": "greenhouse:fivetran:7787913003",
-   "company": "Fivetran",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, Karnataka, India, APAC",
-   "url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
-   "posted": "2026-10-07T06:48:18-04:00",
-   "updated": "2026-12-09T20:00:58-05:00",
-   "source": "greenhouse",
-   "experience": null,
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Bengaluru",
-    "APAC"
-   ],
-   "fit": -1,
-   "skills": [
-    "python"
    ],
    "first_seen": "2026-12-15T02:58:54+00:00",
    "new": false
