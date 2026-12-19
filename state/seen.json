@@ -1392,6 +1392,7 @@
   "ashby:crusoe:4e417407-be28-41ed-b462-004e7f759ac7",
   "ashby:crusoe:4fb2d1b1-8fe6-40b1-b399-49e5d89b1abc",
   "ashby:crusoe:53979e8e-8b23-49ff-a891-57400c3c6423",
+  "ashby:crusoe:55a3db11-bfce-4595-b94a-5ff46b5b1618",
   "ashby:crusoe:562ee44a-169d-4959-bc6c-16eda76bf547",
   "ashby:crusoe:5635688b-3bfa-4232-9c67-1a789e513dee",
   "ashby:crusoe:564be4e5-5528-495d-aaee-bae4e69d8833",
@@ -6738,7 +6739,8 @@
   "greenhouse:anthropic:5514560008",
   "greenhouse:anthropic:5515203008",
   "greenhouse:anthropic:5515271008",
-  "greenhouse:anthropic:5515668008"
+  "greenhouse:anthropic:5515668008",
+  "greenhouse:anthropic:5515771008"
  ],
  "greenhouse:aptoslabs": [
   "greenhouse:aptoslabs:4645494005",
