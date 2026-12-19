@@ -17332,7 +17332,6 @@
   "keka:gdtc:144931",
   "keka:gdtc:147562",
   "keka:gdtc:147914",
-  "keka:gdtc:148715",
   "keka:gdtc:148777",
   "keka:gdtc:148984",
   "keka:gdtc:149691",
@@ -25811,7 +25810,8 @@
   "telegram:itreferral_jobs:11762",
   "telegram:itreferral_jobs:11765",
   "telegram:itreferral_jobs:11766",
-  "telegram:itreferral_jobs:11767"
+  "telegram:itreferral_jobs:11767",
+  "telegram:itreferral_jobs:11768"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
