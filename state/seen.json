@@ -621,14 +621,12 @@
   "ashby:bureau:6bcfe19a-9a1b-4a92-a979-f7e4823ad099",
   "ashby:bureau:8cfe9f9d-a037-417b-a1a0-1092faffad9f",
   "ashby:bureau:9a42b5fc-04bf-40eb-8d45-d60baf4a228b",
-  "ashby:bureau:9dd1d722-f4cd-4611-aff5-e95c0c44af5f",
   "ashby:bureau:a0a110d0-efce-4058-908a-f02b3e24f8a9",
   "ashby:bureau:a2b4133f-6974-4353-9fcd-476c8734dc48",
   "ashby:bureau:b78f1e7a-a964-4d1b-a595-bcc21fe35190",
   "ashby:bureau:bc97c429-c6d2-46d5-a5a8-addc8d6e7576",
   "ashby:bureau:c7e22c94-8d94-4397-b686-efcc6cc73dd2",
-  "ashby:bureau:fbb139a4-6cf1-42d9-99d6-1efafedebefd",
-  "ashby:bureau:ff1dd2e0-ac5b-4efa-b27a-6cd49aefca0e"
+  "ashby:bureau:fbb139a4-6cf1-42d9-99d6-1efafedebefd"
  ],
  "ashby:cerebras": [
   "ashby:cerebras:022da778-f070-4f97-9c6b-b2622ef8b7b7",
@@ -3642,7 +3640,6 @@
   "ashby:openai:98bffd0e-05cf-4748-93f1-b115c84e37b4",
   "ashby:openai:98cdff28-940d-48e8-b1d7-a0df38dd16d8",
   "ashby:openai:98df5ca2-a026-409e-aa00-b23e147580ee",
-  "ashby:openai:98f65aa5-0f19-4942-9296-63382883dc55",
   "ashby:openai:990397de-c00c-4577-b093-d8c82b4e9145",
   "ashby:openai:9909555b-3dc4-4ba2-859e-43eae7c97a34",
   "ashby:openai:991948b7-0305-4125-bb9a-625f5bc24189",
@@ -11660,12 +11657,6 @@
   "greenhouse:grafanalabs:6230160004",
   "greenhouse:grafanalabs:6230241004",
   "greenhouse:grafanalabs:6231148004",
-  "greenhouse:grafanalabs:6233315004",
-  "greenhouse:grafanalabs:6233317004",
-  "greenhouse:grafanalabs:6233333004",
-  "greenhouse:grafanalabs:6233334004",
-  "greenhouse:grafanalabs:6233335004",
-  "greenhouse:grafanalabs:6233339004",
   "greenhouse:grafanalabs:6233350004",
   "greenhouse:grafanalabs:6233351004",
   "greenhouse:grafanalabs:6233353004",
@@ -16939,6 +16930,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:eplus-inc/jobs/agentic-ai-engineering-manager-req-1513",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:eton-technologies-private-limited/jobs/ai-focused-engineering-roles",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:evs-inc/jobs/ai-solutions-engineer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:first-advantage/jobs/customer-success-solution-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:flexcar/jobs/senior-ruby-on-rails-developer-sdeiii",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:flexq/jobs/contract-full-stack-engineer-electron-typescript",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:forbes/jobs/data-engineer_level-3",
@@ -25788,7 +25780,6 @@
   "telegram:gocareers:11849"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11744",
   "telegram:itreferral_jobs:11745",
   "telegram:itreferral_jobs:11749",
   "telegram:itreferral_jobs:11750",
@@ -25808,7 +25799,8 @@
   "telegram:itreferral_jobs:11779",
   "telegram:itreferral_jobs:11781",
   "telegram:itreferral_jobs:11782",
-  "telegram:itreferral_jobs:11783"
+  "telegram:itreferral_jobs:11783",
+  "telegram:itreferral_jobs:11784"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
