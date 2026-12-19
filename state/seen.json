@@ -5373,7 +5373,6 @@
   "greenhouse:adyen:8047684",
   "greenhouse:adyen:8049101",
   "greenhouse:adyen:8050072",
-  "greenhouse:adyen:8065735",
   "greenhouse:adyen:8065770",
   "greenhouse:adyen:8069118",
   "greenhouse:adyen:8080994",
@@ -6741,7 +6740,7 @@
   "greenhouse:anthropic:5514347008",
   "greenhouse:anthropic:5514362008",
   "greenhouse:anthropic:5514376008",
-  "greenhouse:anthropic:5514565008",
+  "greenhouse:anthropic:5514560008",
   "greenhouse:anthropic:5515203008",
   "greenhouse:anthropic:5515271008",
   "greenhouse:anthropic:5515668008"
@@ -25759,7 +25758,6 @@
   "telegram:getjobss:8452"
  ],
  "telegram:gocareers": [
-  "telegram:gocareers:11808",
   "telegram:gocareers:11809",
   "telegram:gocareers:11810",
   "telegram:gocareers:11811",
@@ -25797,13 +25795,10 @@
   "telegram:gocareers:11844",
   "telegram:gocareers:11845",
   "telegram:gocareers:11846",
-  "telegram:gocareers:11847"
+  "telegram:gocareers:11847",
+  "telegram:gocareers:11848"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11706",
-  "telegram:itreferral_jobs:11708",
-  "telegram:itreferral_jobs:11709",
-  "telegram:itreferral_jobs:11710",
   "telegram:itreferral_jobs:11713",
   "telegram:itreferral_jobs:11716",
   "telegram:itreferral_jobs:11717",
@@ -25823,7 +25818,10 @@
   "telegram:itreferral_jobs:11742",
   "telegram:itreferral_jobs:11743",
   "telegram:itreferral_jobs:11744",
-  "telegram:itreferral_jobs:11745"
+  "telegram:itreferral_jobs:11745",
+  "telegram:itreferral_jobs:11749",
+  "telegram:itreferral_jobs:11750",
+  "telegram:itreferral_jobs:11751"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
