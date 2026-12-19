@@ -2496,7 +2496,6 @@
   "ashby:lambda:d96f72bd-d78e-4a2b-9d9f-faa10b9ec883",
   "ashby:lambda:d9e9d02a-4d75-4132-a111-db490f124d6b",
   "ashby:lambda:dbc33fe9-3461-4ab1-897f-6d01abbb5f5e",
-  "ashby:lambda:dc50b738-be98-4f38-b32e-4df9a340f9ff",
   "ashby:lambda:dfd5e33b-da53-4a9e-a0e3-307d5efbd307",
   "ashby:lambda:e3bf45bc-c78f-435c-922e-e24831d59670",
   "ashby:lambda:e5e78c83-e0c8-465d-8d5b-cc92b7c0ecf8",
@@ -25435,7 +25434,6 @@
   "smartrecruiters:Wise:744000165374159",
   "smartrecruiters:Wise:744000165626796",
   "smartrecruiters:Wise:744000165670999",
-  "smartrecruiters:Wise:744000165718234",
   "smartrecruiters:Wise:744000165729979",
   "smartrecruiters:Wise:744000165756410",
   "smartrecruiters:Wise:744000165756644",
@@ -25793,9 +25791,6 @@
   "telegram:gocareers:11848"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11713",
-  "telegram:itreferral_jobs:11716",
-  "telegram:itreferral_jobs:11717",
   "telegram:itreferral_jobs:11719",
   "telegram:itreferral_jobs:11720",
   "telegram:itreferral_jobs:11721",
@@ -25816,7 +25811,9 @@
   "telegram:itreferral_jobs:11749",
   "telegram:itreferral_jobs:11750",
   "telegram:itreferral_jobs:11751",
-  "telegram:itreferral_jobs:11752"
+  "telegram:itreferral_jobs:11752",
+  "telegram:itreferral_jobs:11757",
+  "telegram:itreferral_jobs:11758"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
