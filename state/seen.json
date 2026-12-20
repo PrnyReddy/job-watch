@@ -6660,8 +6660,6 @@
   "greenhouse:anthropic:5505985008",
   "greenhouse:anthropic:5506000008",
   "greenhouse:anthropic:5506181008",
-  "greenhouse:anthropic:5506255008",
-  "greenhouse:anthropic:5506257008",
   "greenhouse:anthropic:5506332008",
   "greenhouse:anthropic:5506389008",
   "greenhouse:anthropic:5506393008",
@@ -7643,7 +7641,6 @@
   "greenhouse:bybit:4928053101",
   "greenhouse:bybit:4931693101",
   "greenhouse:bybit:4936076101",
-  "greenhouse:bybit:4941216101",
   "greenhouse:bybit:4941220101",
   "greenhouse:bybit:4941261101",
   "greenhouse:bybit:4942112101",
@@ -12722,7 +12719,6 @@
   "greenhouse:nebius:5079279101",
   "greenhouse:nebius:5079282101",
   "greenhouse:nebius:5079457101",
-  "greenhouse:nebius:5080508101",
   "greenhouse:nebius:5081479101",
   "greenhouse:nebius:5081932101",
   "greenhouse:nebius:5082009101",
@@ -24263,7 +24259,8 @@
   "smartrecruiters:Grab:744000167846979",
   "smartrecruiters:Grab:744000167847719",
   "smartrecruiters:Grab:744000167851924",
-  "smartrecruiters:Grab:744000168036539"
+  "smartrecruiters:Grab:744000168036539",
+  "smartrecruiters:Grab:744000168039009"
  ],
  "smartrecruiters:NielsenIQ": [
   "smartrecruiters:NielsenIQ:744000031767145",
@@ -25569,10 +25566,6 @@
   "telegram:AiIndiaJobs:5046"
  ],
  "telegram:PLACEMENTLELO": [
-  "telegram:PLACEMENTLELO:871",
-  "telegram:PLACEMENTLELO:872",
-  "telegram:PLACEMENTLELO:873",
-  "telegram:PLACEMENTLELO:874",
   "telegram:PLACEMENTLELO:875",
   "telegram:PLACEMENTLELO:876",
   "telegram:PLACEMENTLELO:877",
@@ -25608,7 +25601,11 @@
   "telegram:PLACEMENTLELO:908",
   "telegram:PLACEMENTLELO:909",
   "telegram:PLACEMENTLELO:910",
-  "telegram:PLACEMENTLELO:912"
+  "telegram:PLACEMENTLELO:912",
+  "telegram:PLACEMENTLELO:914",
+  "telegram:PLACEMENTLELO:915",
+  "telegram:PLACEMENTLELO:916",
+  "telegram:PLACEMENTLELO:917"
  ],
  "telegram:campusdrivejobs": [
   "telegram:campusdrivejobs:10071",
@@ -25777,7 +25774,6 @@
   "telegram:gocareers:11850"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11768",
   "telegram:itreferral_jobs:11773",
   "telegram:itreferral_jobs:11774",
   "telegram:itreferral_jobs:11779",
@@ -25796,7 +25792,8 @@
   "telegram:itreferral_jobs:11800",
   "telegram:itreferral_jobs:11801",
   "telegram:itreferral_jobs:11802",
-  "telegram:itreferral_jobs:11807"
+  "telegram:itreferral_jobs:11807",
+  "telegram:itreferral_jobs:11808"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
