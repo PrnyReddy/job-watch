@@ -14571,6 +14571,7 @@
   "greenhouse:samsara:8304572",
   "greenhouse:samsara:8304611",
   "greenhouse:samsara:8304638",
+  "greenhouse:samsara:8305824",
   "greenhouse:samsara:8306612",
   "greenhouse:samsara:8311584",
   "greenhouse:samsara:8315122",
@@ -15750,7 +15751,8 @@
   "greenhouse:stripe:8498667",
   "greenhouse:stripe:8499408",
   "greenhouse:stripe:8501360",
-  "greenhouse:stripe:8501550"
+  "greenhouse:stripe:8501550",
+  "greenhouse:stripe:8502393"
  ],
  "greenhouse:sumologic": [
   "greenhouse:sumologic:8089130",
@@ -16899,6 +16901,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bpm-llp/jobs/full-stack-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:capgemini-technology-services/jobs/fbs-agile-dev-team-member-iv-optimizely-cms-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:centurylink/jobs/sr-ai-engineer-consultant-i-india-home-in-560094",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:chainguard/jobs/gsi-partner-sales-engineer-india",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:colablosangeles/jobs/full-stack-developer-shopify-php-wordpress",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:cspring/jobs/ai-architect",
@@ -16953,7 +16956,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:motive/jobs/salesforce-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:motu-novu-llc/jobs/php-developer-flex-time-global",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:nagarro/jobs/associate-principal-engineer-ai-architect",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:nagarro/jobs/associate-staff-engineer-microsoft-power-automate",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/product-manager-agentic-ai-2986121167",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:newrocket/jobs/servicenow-solution-architect-agentic-ai-5932148377",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:nextgen-healthcare/jobs/sr-engineer-ii-enterprise-ai-platform",
@@ -16967,7 +16969,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:owow/jobs/hindi-linguistic-specialist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:pairsoft/jobs/senior-software-engineer-net-full-stack-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:parexel/jobs/executive-director-health-economics",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:pearson/jobs/senior-quality-assurance-engineer-5075179395",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:platinumlist/jobs/lead-ai-engineer-full-stack",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:proximity-works/jobs/principal-engineer-applied-ai-data",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:remote-people/jobs/full-stack-engineer-china",
@@ -17008,6 +17009,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ubq-group/jobs/python-finance-developer-100-remote-7779478351",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:unison-group/jobs/senior-java-backend-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:velocix-solutions-usa-inc/jobs/ai-research-specialist",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:velocix-solutions-usa-inc/jobs/qa-automation-engineer-7422070892",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-data-scientist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/principal-machine-learning-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:veralto/jobs/senior-data-scientist",
@@ -17530,6 +17532,7 @@
   "keka:signzy:137935",
   "keka:signzy:138783",
   "keka:signzy:144693",
+  "keka:signzy:145022",
   "keka:signzy:146387",
   "keka:signzy:146406",
   "keka:signzy:147173",
@@ -17537,8 +17540,9 @@
   "keka:signzy:148030",
   "keka:signzy:149936",
   "keka:signzy:150279",
-  "keka:signzy:60978",
-  "keka:signzy:69770"
+  "keka:signzy:69770",
+  "keka:signzy:75900",
+  "keka:signzy:79418"
  ],
  "keka:spyneai": [
   "keka:spyneai:134371",
