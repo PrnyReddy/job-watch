@@ -7788,7 +7788,8 @@
   "greenhouse:bybit:5083488101",
   "greenhouse:bybit:5084233101",
   "greenhouse:bybit:5084234101",
-  "greenhouse:bybit:5084235101"
+  "greenhouse:bybit:5084235101",
+  "greenhouse:bybit:5085157101"
  ],
  "greenhouse:canonical": [
   "greenhouse:canonical:1747487",
@@ -16921,6 +16922,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ensemble-health-partners/jobs/senior-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:eplus-inc/jobs/agentic-ai-developer-req-1512",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:eplus-inc/jobs/agentic-ai-engineering-manager-req-1513",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:eric-robotics/jobs/freelancer-talent-panel",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:eton-technologies-private-limited/jobs/ai-focused-engineering-roles",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:evs-inc/jobs/ai-solutions-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:first-advantage/jobs/customer-success-solution-engineer",
@@ -16976,7 +16978,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:owow/jobs/hindi-linguistic-specialist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:pairsoft/jobs/senior-software-engineer-net-full-stack-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:parexel/jobs/executive-director-health-economics",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:pavago/jobs/senior-full-stack-software-engineer-2441308353",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:pearson/jobs/senior-quality-assurance-engineer-5075179395",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:platinumlist/jobs/lead-ai-engineer-full-stack",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:proximity-works/jobs/principal-engineer-applied-ai-data",
@@ -16988,6 +16989,8 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/gen-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/node-js-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/react-full-stack-developer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sai-group-ltd/jobs/ai-engineer-computer-vision",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:sai-group-ltd/jobs/data-annotator-quality",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:scopic/jobs/remote-machine-learning-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/fullstack-developer-ii-software-c-react",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sherweb/jobs/senior-developer-software",
@@ -17034,8 +17037,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-global-remote-contract",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:zscaler/jobs/manager-internal-audit-risk-management-investigations"
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241"
  ],
  "keka:10decoders": [
   "keka:10decoders:122793",
@@ -24683,7 +24685,8 @@
   "smartrecruiters:NielsenIQ:744000167976930",
   "smartrecruiters:NielsenIQ:744000167977209",
   "smartrecruiters:NielsenIQ:744000167977249",
-  "smartrecruiters:NielsenIQ:744000167999229"
+  "smartrecruiters:NielsenIQ:744000167999229",
+  "smartrecruiters:NielsenIQ:744000168035369"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001292097",
@@ -31969,7 +31972,6 @@
  ],
  "workday:salesforce.wd12/External_Career_Site": [
   "workday:salesforce.wd12/External_Career_Site:JR323967",
-  "workday:salesforce.wd12/External_Career_Site:JR327156",
   "workday:salesforce.wd12/External_Career_Site:JR327393",
   "workday:salesforce.wd12/External_Career_Site:JR327810",
   "workday:salesforce.wd12/External_Career_Site:JR328379",
