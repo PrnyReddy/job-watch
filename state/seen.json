@@ -7789,6 +7789,8 @@
   "greenhouse:bybit:5084233101",
   "greenhouse:bybit:5084234101",
   "greenhouse:bybit:5084235101",
+  "greenhouse:bybit:5085155101",
+  "greenhouse:bybit:5085156101",
   "greenhouse:bybit:5085157101"
  ],
  "greenhouse:canonical": [
@@ -25773,9 +25775,6 @@
   "telegram:gocareers:11850"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11757",
-  "telegram:itreferral_jobs:11758",
-  "telegram:itreferral_jobs:11759",
   "telegram:itreferral_jobs:11761",
   "telegram:itreferral_jobs:11762",
   "telegram:itreferral_jobs:11765",
@@ -25794,7 +25793,10 @@
   "telegram:itreferral_jobs:11787",
   "telegram:itreferral_jobs:11792",
   "telegram:itreferral_jobs:11793",
-  "telegram:itreferral_jobs:11794"
+  "telegram:itreferral_jobs:11794",
+  "telegram:itreferral_jobs:11797",
+  "telegram:itreferral_jobs:11799",
+  "telegram:itreferral_jobs:11800"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
