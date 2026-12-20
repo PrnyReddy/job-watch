@@ -25780,7 +25780,6 @@
   "telegram:gocareers:11851"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11782",
   "telegram:itreferral_jobs:11783",
   "telegram:itreferral_jobs:11784",
   "telegram:itreferral_jobs:11785",
@@ -25801,7 +25800,8 @@
   "telegram:itreferral_jobs:11817",
   "telegram:itreferral_jobs:11819",
   "telegram:itreferral_jobs:11820",
-  "telegram:itreferral_jobs:11821"
+  "telegram:itreferral_jobs:11821",
+  "telegram:itreferral_jobs:11822"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
