@@ -14131,6 +14131,7 @@
   "greenhouse:purestorage:8487943",
   "greenhouse:purestorage:8487970",
   "greenhouse:purestorage:8488164",
+  "greenhouse:purestorage:8492523",
   "greenhouse:purestorage:8496198",
   "greenhouse:purestorage:8496591",
   "greenhouse:purestorage:8497757",
@@ -14642,8 +14643,6 @@
   "greenhouse:samsara:8358996",
   "greenhouse:samsara:8359068",
   "greenhouse:samsara:8359152",
-  "greenhouse:samsara:8359153",
-  "greenhouse:samsara:8359154",
   "greenhouse:samsara:8359847",
   "greenhouse:samsara:8359855",
   "greenhouse:samsara:8359860",
@@ -23328,7 +23327,12 @@
   "smartrecruiters:BoschGroup:744000168042998",
   "smartrecruiters:BoschGroup:744000168043038",
   "smartrecruiters:BoschGroup:744000168043178",
-  "smartrecruiters:BoschGroup:744000168043328"
+  "smartrecruiters:BoschGroup:744000168043328",
+  "smartrecruiters:BoschGroup:744000168043448",
+  "smartrecruiters:BoschGroup:744000168044628",
+  "smartrecruiters:BoschGroup:744000168044668",
+  "smartrecruiters:BoschGroup:744000168044698",
+  "smartrecruiters:BoschGroup:744000168044768"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -25775,7 +25779,6 @@
   "telegram:gocareers:11851"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11781",
   "telegram:itreferral_jobs:11782",
   "telegram:itreferral_jobs:11783",
   "telegram:itreferral_jobs:11784",
@@ -25795,7 +25798,9 @@
   "telegram:itreferral_jobs:11811",
   "telegram:itreferral_jobs:11813",
   "telegram:itreferral_jobs:11817",
-  "telegram:itreferral_jobs:11819"
+  "telegram:itreferral_jobs:11819",
+  "telegram:itreferral_jobs:11820",
+  "telegram:itreferral_jobs:11821"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -32078,6 +32083,7 @@
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204719",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204760",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204786-1",
+  "workday:thomsonreuters.wd5/External_Career_Site:JREQ205076",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ205243-1",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ205696",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ205729",
