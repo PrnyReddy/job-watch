@@ -24823,7 +24823,8 @@
   "smartrecruiters:Swiggy:6000000001662731",
   "smartrecruiters:Swiggy:6000000001662737",
   "smartrecruiters:Swiggy:6000000001662744",
-  "smartrecruiters:Swiggy:6000000001663041"
+  "smartrecruiters:Swiggy:6000000001663041",
+  "smartrecruiters:Swiggy:6000000001663205"
  ],
  "smartrecruiters:WesternDigital": [
   "smartrecruiters:WesternDigital:744000120610097",
@@ -25772,7 +25773,6 @@
   "telegram:gocareers:11851"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11779",
   "telegram:itreferral_jobs:11781",
   "telegram:itreferral_jobs:11782",
   "telegram:itreferral_jobs:11783",
@@ -25792,7 +25792,8 @@
   "telegram:itreferral_jobs:11808",
   "telegram:itreferral_jobs:11811",
   "telegram:itreferral_jobs:11813",
-  "telegram:itreferral_jobs:11817"
+  "telegram:itreferral_jobs:11817",
+  "telegram:itreferral_jobs:11819"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -27291,6 +27292,7 @@
   "workday:amgen.wd1/Careers:R-262221",
   "workday:amgen.wd1/Careers:R-262263",
   "workday:amgen.wd1/Careers:R-262268",
+  "workday:amgen.wd1/Careers:R-262269",
   "workday:amgen.wd1/Careers:R-262272",
   "workday:amgen.wd1/Careers:R-262274",
   "workday:amgen.wd1/Careers:R-262279",
