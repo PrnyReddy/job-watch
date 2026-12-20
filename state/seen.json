@@ -6007,7 +6007,8 @@
   "greenhouse:airbnb:8501812",
   "greenhouse:airbnb:8501993",
   "greenhouse:airbnb:8502033",
-  "greenhouse:airbnb:8502065"
+  "greenhouse:airbnb:8502065",
+  "greenhouse:airbnb:8505589"
  ],
  "greenhouse:anthropic": [
   "greenhouse:anthropic:4017331008",
@@ -15779,7 +15780,6 @@
   "greenhouse:sumologic:8416329",
   "greenhouse:sumologic:8418201",
   "greenhouse:sumologic:8431087",
-  "greenhouse:sumologic:8437563",
   "greenhouse:sumologic:8442733",
   "greenhouse:sumologic:8467692",
   "greenhouse:sumologic:8484691",
@@ -25774,7 +25774,6 @@
   "telegram:gocareers:11850"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11773",
   "telegram:itreferral_jobs:11774",
   "telegram:itreferral_jobs:11779",
   "telegram:itreferral_jobs:11781",
@@ -25793,7 +25792,9 @@
   "telegram:itreferral_jobs:11801",
   "telegram:itreferral_jobs:11802",
   "telegram:itreferral_jobs:11807",
-  "telegram:itreferral_jobs:11808"
+  "telegram:itreferral_jobs:11808",
+  "telegram:itreferral_jobs:11811",
+  "telegram:itreferral_jobs:11813"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
