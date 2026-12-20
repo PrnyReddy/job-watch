@@ -25731,7 +25731,6 @@
   "telegram:getjobss:8458"
  ],
  "telegram:gocareers": [
-  "telegram:gocareers:11811",
   "telegram:gocareers:11812",
   "telegram:gocareers:11813",
   "telegram:gocareers:11814",
@@ -25769,7 +25768,8 @@
   "telegram:gocareers:11847",
   "telegram:gocareers:11848",
   "telegram:gocareers:11849",
-  "telegram:gocareers:11850"
+  "telegram:gocareers:11850",
+  "telegram:gocareers:11851"
  ],
  "telegram:itreferral_jobs": [
   "telegram:itreferral_jobs:11779",
