@@ -14641,8 +14641,6 @@
   "greenhouse:samsara:8358704",
   "greenhouse:samsara:8358996",
   "greenhouse:samsara:8359068",
-  "greenhouse:samsara:8359070",
-  "greenhouse:samsara:8359087",
   "greenhouse:samsara:8359152",
   "greenhouse:samsara:8359153",
   "greenhouse:samsara:8359154",
@@ -23326,7 +23324,11 @@
   "smartrecruiters:BoschGroup:744000167956679",
   "smartrecruiters:BoschGroup:744000167957069",
   "smartrecruiters:BoschGroup:744000167960469",
-  "smartrecruiters:BoschGroup:744000168030299"
+  "smartrecruiters:BoschGroup:744000168030299",
+  "smartrecruiters:BoschGroup:744000168042998",
+  "smartrecruiters:BoschGroup:744000168043038",
+  "smartrecruiters:BoschGroup:744000168043178",
+  "smartrecruiters:BoschGroup:744000168043328"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -26899,6 +26901,7 @@
   "workday:adobe.wd5/external_experienced:R173745-1",
   "workday:adobe.wd5/external_experienced:R173771",
   "workday:adobe.wd5/external_experienced:R173775-1",
+  "workday:adobe.wd5/external_experienced:R173822",
   "workday:adobe.wd5/external_experienced:R173828-1",
   "workday:adobe.wd5/external_experienced:R173883",
   "workday:adobe.wd5/external_experienced:R173909",
