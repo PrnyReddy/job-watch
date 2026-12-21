@@ -2035,7 +2035,6 @@
   "ashby:harvey:758d43a5-eb76-4ca6-b79c-6607415a7e86",
   "ashby:harvey:77255e27-8439-4a3a-8338-b02fa929a617",
   "ashby:harvey:7797d468-fabc-4bda-b861-726db7171f23",
-  "ashby:harvey:77d6a3d7-8704-4cd6-8d00-cdb269575c34",
   "ashby:harvey:787fe815-2f6d-4a9a-8c1e-6205bd105389",
   "ashby:harvey:78a901c0-e6be-4b02-aea6-093b701a84cf",
   "ashby:harvey:78d412a6-d63a-4475-802b-934aa0e12ccb",
@@ -4381,6 +4380,7 @@
   "ashby:sarvam:7d2faba2-21a1-4a8a-aff5-f708a6959195",
   "ashby:sarvam:86ae80f8-b7eb-43a4-afde-fef58e77e23e",
   "ashby:sarvam:87d5a5af-ea7d-4b94-a0fa-81dc64e54907",
+  "ashby:sarvam:8b30dcf1-cfa4-46a8-b6be-eb67c314c094",
   "ashby:sarvam:98a3eeee-68b8-4555-bdc6-3dd683980343",
   "ashby:sarvam:9d8a0c6b-c391-46bf-960d-1b733f999863",
   "ashby:sarvam:9f15eec1-96c9-440f-8baf-dcb8b3d55568",
@@ -4964,7 +4964,6 @@
   "ashby:snowflake:bdfa43b2-c989-4e7b-a0f6-7481ae9271ba",
   "ashby:snowflake:be406932-652d-4967-aa7d-47e74cf583dd",
   "ashby:snowflake:be98e986-1fef-4ea9-8921-442137354ed8",
-  "ashby:snowflake:bf4bfa34-8f2b-4af4-b94e-5fb70d99ec15",
   "ashby:snowflake:c0b3a0bb-f3bd-4df2-863e-5abe846ba1c0",
   "ashby:snowflake:c20bc648-8623-4f88-b644-5862a974dfd3",
   "ashby:snowflake:c25ed96e-b4cb-4394-a8a0-f613e9ade710",
@@ -5870,7 +5869,6 @@
   "greenhouse:airbnb:8325603",
   "greenhouse:airbnb:8325753",
   "greenhouse:airbnb:8325761",
-  "greenhouse:airbnb:8327049",
   "greenhouse:airbnb:8327789",
   "greenhouse:airbnb:8330153",
   "greenhouse:airbnb:8334880",
@@ -5968,7 +5966,6 @@
   "greenhouse:airbnb:8485956",
   "greenhouse:airbnb:8486645",
   "greenhouse:airbnb:8490917",
-  "greenhouse:airbnb:8491842",
   "greenhouse:airbnb:8493919",
   "greenhouse:airbnb:8495284",
   "greenhouse:airbnb:8495429",
@@ -6202,7 +6199,6 @@
   "greenhouse:anthropic:5390890008",
   "greenhouse:anthropic:5390960008",
   "greenhouse:anthropic:5390966008",
-  "greenhouse:anthropic:5390992008",
   "greenhouse:anthropic:5391004008",
   "greenhouse:anthropic:5391016008",
   "greenhouse:anthropic:5391021008",
@@ -6667,6 +6663,7 @@
   "greenhouse:anthropic:5508496008",
   "greenhouse:anthropic:5508534008",
   "greenhouse:anthropic:5508615008",
+  "greenhouse:anthropic:5508620008",
   "greenhouse:anthropic:5508906008",
   "greenhouse:anthropic:5509049008",
   "greenhouse:anthropic:5509053008",
@@ -6687,6 +6684,7 @@
   "greenhouse:anthropic:5510792008",
   "greenhouse:anthropic:5510796008",
   "greenhouse:anthropic:5510980008",
+  "greenhouse:anthropic:5511175008",
   "greenhouse:anthropic:5511457008",
   "greenhouse:anthropic:5511483008",
   "greenhouse:anthropic:5511571008",
@@ -7626,7 +7624,6 @@
   "greenhouse:bybit:4942186101",
   "greenhouse:bybit:4944123101",
   "greenhouse:bybit:4944372101",
-  "greenhouse:bybit:4944374101",
   "greenhouse:bybit:4944488101",
   "greenhouse:bybit:4945349101",
   "greenhouse:bybit:4947308101",
@@ -8531,7 +8528,6 @@
   "greenhouse:cloudflare:8413992",
   "greenhouse:cloudflare:8414004",
   "greenhouse:cloudflare:8414193",
-  "greenhouse:cloudflare:8414208",
   "greenhouse:cloudflare:8414218",
   "greenhouse:cloudflare:8414617",
   "greenhouse:cloudflare:8414868",
@@ -9530,7 +9526,7 @@
   "greenhouse:databricks:8569483002",
   "greenhouse:databricks:8569498002",
   "greenhouse:databricks:8569510002",
-  "greenhouse:databricks:8569528002",
+  "greenhouse:databricks:8569531002",
   "greenhouse:databricks:8569533002",
   "greenhouse:databricks:8569535002",
   "greenhouse:databricks:8569554002",
@@ -10779,7 +10775,6 @@
   "greenhouse:elastic:8433032",
   "greenhouse:elastic:8433057",
   "greenhouse:elastic:8435426",
-  "greenhouse:elastic:8435432",
   "greenhouse:elastic:8438482",
   "greenhouse:elastic:8438485",
   "greenhouse:elastic:8438486",
@@ -11463,7 +11458,8 @@
   "greenhouse:gitlab:8992216002",
   "greenhouse:gitlab:8992233002",
   "greenhouse:gitlab:8992239002",
-  "greenhouse:gitlab:8992489002"
+  "greenhouse:gitlab:8992489002",
+  "greenhouse:gitlab:8992693002"
  ],
  "greenhouse:glance": [
   "greenhouse:glance:7213752",
@@ -12114,7 +12110,6 @@
   "greenhouse:mongodb:8259884",
   "greenhouse:mongodb:8260947",
   "greenhouse:mongodb:8262052",
-  "greenhouse:mongodb:8262077",
   "greenhouse:mongodb:8263092",
   "greenhouse:mongodb:8264766",
   "greenhouse:mongodb:8266850",
@@ -12383,7 +12378,8 @@
   "greenhouse:mongodb:8491171",
   "greenhouse:mongodb:8495000",
   "greenhouse:mongodb:8499562",
-  "greenhouse:mongodb:8500222"
+  "greenhouse:mongodb:8500222",
+  "greenhouse:mongodb:8500534"
  ],
  "greenhouse:nebius": [
   "greenhouse:nebius:4376374101",
@@ -12702,7 +12698,8 @@
   "greenhouse:nebius:5082009101",
   "greenhouse:nebius:5084154101",
   "greenhouse:nebius:5084378101",
-  "greenhouse:nebius:5084571101"
+  "greenhouse:nebius:5084571101",
+  "greenhouse:nebius:5084767101"
  ],
  "greenhouse:netskope": [
   "greenhouse:netskope:215718",
@@ -14146,7 +14143,8 @@
   "greenhouse:razorpaysoftwareprivatelimited:4759912005",
   "greenhouse:razorpaysoftwareprivatelimited:4761661005",
   "greenhouse:razorpaysoftwareprivatelimited:4762396005",
-  "greenhouse:razorpaysoftwareprivatelimited:4762418005"
+  "greenhouse:razorpaysoftwareprivatelimited:4762418005",
+  "greenhouse:razorpaysoftwareprivatelimited:4765710005"
  ],
  "greenhouse:rubrik": [
   "greenhouse:rubrik:2146030",
@@ -15755,7 +15753,8 @@
   "greenhouse:sumologic:8467692",
   "greenhouse:sumologic:8484691",
   "greenhouse:sumologic:8487390",
-  "greenhouse:sumologic:8505833"
+  "greenhouse:sumologic:8505833",
+  "greenhouse:sumologic:8505840"
  ],
  "greenhouse:toast": [
   "greenhouse:toast:6909101",
@@ -16899,6 +16898,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gusti-leder-gmbh/jobs/integration-automation-developer-ai-remote-india",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:highlevel/jobs/sr-sde-forward-deployment-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:highscale/jobs/software-engineer-9134741014",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:hypeon-ai/jobs/ai-engineer-intern-india",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ixigo/jobs/executive-customer-experience",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:jeeves/jobs/senior-backend-engineer-5457876368",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:jumpcloud/jobs/staff-software-engineer-identity-ai-platform-india",
@@ -16909,7 +16909,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:marrina-decisions/jobs/remote-india-backend-engineer-saas-platform-2747446828",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mashreq/jobs/senior-dev-engineer-back-end-mashreq-gold-plus-casa-team",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:matrix-global/jobs/java-backend-developer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:matrix-global/jobs/senior-data-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:maxfate-private-limited/jobs/fractional-product-manager-retention-10-years",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote-6230555112",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-3801140115",
@@ -16969,7 +16968,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthesized/jobs/senior-sap-engineer-ai-integrations",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthlane-technologies-private-limited/jobs/ai-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/principal-full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/senior-product-security-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/staff-full-stack-engineer",
@@ -17293,6 +17291,7 @@
  ],
  "keka:gokwik": [
   "keka:gokwik:129201",
+  "keka:gokwik:158435",
   "keka:gokwik:162747",
   "keka:gokwik:163248",
   "keka:gokwik:163755",
@@ -17310,9 +17309,11 @@
   "keka:gokwik:174080",
   "keka:gokwik:174083",
   "keka:gokwik:174154",
+  "keka:gokwik:174490",
   "keka:gokwik:174495",
   "keka:gokwik:174680",
-  "keka:gokwik:174870"
+  "keka:gokwik:174870",
+  "keka:gokwik:174948"
  ],
  "keka:identixweb": [
   "keka:identixweb:101241",
@@ -17778,7 +17779,6 @@
   "lever:cred:7fb37860-3138-4ea7-9a16-06ab8aabd498",
   "lever:cred:8b535f0b-1c68-4982-95b0-91f9edb5945e",
   "lever:cred:913a6616-78c9-4ca3-8c92-67ddea8a80df",
-  "lever:cred:91a5f0f1-b11f-412a-a816-ffc8b08a5617",
   "lever:cred:af4cc539-ea8b-4405-8067-2d7d729c9759",
   "lever:cred:d2c9fa0b-b0c2-455c-97fe-36b7c1918716",
   "lever:cred:d35908c1-4a6f-409b-9312-75acb103d83d",
@@ -18401,7 +18401,6 @@
   "smartrecruiters:BoschGroup:743999986526273",
   "smartrecruiters:BoschGroup:743999987078809",
   "smartrecruiters:BoschGroup:743999988936464",
-  "smartrecruiters:BoschGroup:743999989850933",
   "smartrecruiters:BoschGroup:743999992008345",
   "smartrecruiters:BoschGroup:743999993095405",
   "smartrecruiters:BoschGroup:743999996082361",
@@ -20040,7 +20039,6 @@
   "smartrecruiters:BoschGroup:744000150323119",
   "smartrecruiters:BoschGroup:744000150340229",
   "smartrecruiters:BoschGroup:744000150355372",
-  "smartrecruiters:BoschGroup:744000150362694",
   "smartrecruiters:BoschGroup:744000150366879",
   "smartrecruiters:BoschGroup:744000150371149",
   "smartrecruiters:BoschGroup:744000150372168",
@@ -20390,7 +20388,6 @@
   "smartrecruiters:BoschGroup:744000154911489",
   "smartrecruiters:BoschGroup:744000154912179",
   "smartrecruiters:BoschGroup:744000154914789",
-  "smartrecruiters:BoschGroup:744000154921219",
   "smartrecruiters:BoschGroup:744000154923848",
   "smartrecruiters:BoschGroup:744000154925145",
   "smartrecruiters:BoschGroup:744000154931267",
@@ -21092,7 +21089,6 @@
   "smartrecruiters:BoschGroup:744000160185500",
   "smartrecruiters:BoschGroup:744000160186319",
   "smartrecruiters:BoschGroup:744000160195200",
-  "smartrecruiters:BoschGroup:744000160198265",
   "smartrecruiters:BoschGroup:744000160209700",
   "smartrecruiters:BoschGroup:744000160220467",
   "smartrecruiters:BoschGroup:744000160223439",
@@ -22179,7 +22175,6 @@
   "smartrecruiters:BoschGroup:744000165068149",
   "smartrecruiters:BoschGroup:744000165069734",
   "smartrecruiters:BoschGroup:744000165069859",
-  "smartrecruiters:BoschGroup:744000165070169",
   "smartrecruiters:BoschGroup:744000165072330",
   "smartrecruiters:BoschGroup:744000165081219",
   "smartrecruiters:BoschGroup:744000165090054",
@@ -22979,7 +22974,6 @@
   "smartrecruiters:BoschGroup:744000167407159",
   "smartrecruiters:BoschGroup:744000167407830",
   "smartrecruiters:BoschGroup:744000167411591",
-  "smartrecruiters:BoschGroup:744000167411665",
   "smartrecruiters:BoschGroup:744000167412474",
   "smartrecruiters:BoschGroup:744000167412528",
   "smartrecruiters:BoschGroup:744000167412589",
@@ -23084,7 +23078,6 @@
   "smartrecruiters:BoschGroup:744000167671403",
   "smartrecruiters:BoschGroup:744000167671479",
   "smartrecruiters:BoschGroup:744000167671789",
-  "smartrecruiters:BoschGroup:744000167675515",
   "smartrecruiters:BoschGroup:744000167676259",
   "smartrecruiters:BoschGroup:744000167676497",
   "smartrecruiters:BoschGroup:744000167677260",
@@ -23108,7 +23101,6 @@
   "smartrecruiters:BoschGroup:744000167703224",
   "smartrecruiters:BoschGroup:744000167703940",
   "smartrecruiters:BoschGroup:744000167703949",
-  "smartrecruiters:BoschGroup:744000167703980",
   "smartrecruiters:BoschGroup:744000167706429",
   "smartrecruiters:BoschGroup:744000167706909",
   "smartrecruiters:BoschGroup:744000167707669",
@@ -23279,7 +23271,6 @@
   "smartrecruiters:BoschGroup:744000168174154",
   "smartrecruiters:BoschGroup:744000168178398",
   "smartrecruiters:BoschGroup:744000168178445",
-  "smartrecruiters:BoschGroup:744000168179379",
   "smartrecruiters:BoschGroup:744000168179679",
   "smartrecruiters:BoschGroup:744000168180039",
   "smartrecruiters:BoschGroup:744000168180779",
@@ -23296,7 +23287,20 @@
   "smartrecruiters:BoschGroup:744000168192469",
   "smartrecruiters:BoschGroup:744000168193564",
   "smartrecruiters:BoschGroup:744000168193939",
-  "smartrecruiters:BoschGroup:744000168196559"
+  "smartrecruiters:BoschGroup:744000168196559",
+  "smartrecruiters:BoschGroup:744000168196793",
+  "smartrecruiters:BoschGroup:744000168196900",
+  "smartrecruiters:BoschGroup:744000168197530",
+  "smartrecruiters:BoschGroup:744000168198849",
+  "smartrecruiters:BoschGroup:744000168200370",
+  "smartrecruiters:BoschGroup:744000168200450",
+  "smartrecruiters:BoschGroup:744000168200619",
+  "smartrecruiters:BoschGroup:744000168202340",
+  "smartrecruiters:BoschGroup:744000168203229",
+  "smartrecruiters:BoschGroup:744000168203838",
+  "smartrecruiters:BoschGroup:744000168203939",
+  "smartrecruiters:BoschGroup:744000168204449",
+  "smartrecruiters:BoschGroup:744000168207018"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -24415,7 +24419,6 @@
   "smartrecruiters:NielsenIQ:744000164404409",
   "smartrecruiters:NielsenIQ:744000164448157",
   "smartrecruiters:NielsenIQ:744000164461177",
-  "smartrecruiters:NielsenIQ:744000164472794",
   "smartrecruiters:NielsenIQ:744000164500579",
   "smartrecruiters:NielsenIQ:744000164501553",
   "smartrecruiters:NielsenIQ:744000164506698",
@@ -24467,7 +24470,6 @@
   "smartrecruiters:NielsenIQ:744000165709976",
   "smartrecruiters:NielsenIQ:744000165737119",
   "smartrecruiters:NielsenIQ:744000165800583",
-  "smartrecruiters:NielsenIQ:744000165801743",
   "smartrecruiters:NielsenIQ:744000165806124",
   "smartrecruiters:NielsenIQ:744000165833759",
   "smartrecruiters:NielsenIQ:744000165841279",
@@ -24781,8 +24783,9 @@
   "smartrecruiters:Swiggy:6000000001664882",
   "smartrecruiters:Swiggy:6000000001665086",
   "smartrecruiters:Swiggy:6000000001665299",
-  "smartrecruiters:Swiggy:6000000001665418",
-  "smartrecruiters:Swiggy:6000000001665564"
+  "smartrecruiters:Swiggy:6000000001665564",
+  "smartrecruiters:Swiggy:6000000001665639",
+  "smartrecruiters:Swiggy:6000000001665749"
  ],
  "smartrecruiters:WesternDigital": [
   "smartrecruiters:WesternDigital:744000120610097",
@@ -25086,7 +25089,6 @@
   "smartrecruiters:WesternDigital:744000166746394",
   "smartrecruiters:WesternDigital:744000166809988",
   "smartrecruiters:WesternDigital:744000166813359",
-  "smartrecruiters:WesternDigital:744000166813409",
   "smartrecruiters:WesternDigital:744000166813459",
   "smartrecruiters:WesternDigital:744000166867729",
   "smartrecruiters:WesternDigital:744000166876019",
@@ -25121,7 +25123,6 @@
   "smartrecruiters:WesternDigital:744000167610598",
   "smartrecruiters:WesternDigital:744000167610998",
   "smartrecruiters:WesternDigital:744000167611568",
-  "smartrecruiters:WesternDigital:744000167613698",
   "smartrecruiters:WesternDigital:744000167614449",
   "smartrecruiters:WesternDigital:744000167615329",
   "smartrecruiters:WesternDigital:744000167618869",
@@ -25153,7 +25154,8 @@
   "smartrecruiters:WesternDigital:744000168162669",
   "smartrecruiters:WesternDigital:744000168164665",
   "smartrecruiters:WesternDigital:744000168168479",
-  "smartrecruiters:WesternDigital:744000168182319"
+  "smartrecruiters:WesternDigital:744000168182319",
+  "smartrecruiters:WesternDigital:744000168201039"
  ],
  "smartrecruiters:Wise": [
   "smartrecruiters:Wise:744000113454827",
@@ -25266,7 +25268,6 @@
   "smartrecruiters:Wise:744000159836319",
   "smartrecruiters:Wise:744000159910079",
   "smartrecruiters:Wise:744000160019260",
-  "smartrecruiters:Wise:744000160151269",
   "smartrecruiters:Wise:744000160166089",
   "smartrecruiters:Wise:744000160166785",
   "smartrecruiters:Wise:744000160196549",
@@ -25467,7 +25468,8 @@
   "smartrecruiters:Wise:744000167914450",
   "smartrecruiters:Wise:744000168038149",
   "smartrecruiters:Wise:744000168106046",
-  "smartrecruiters:Wise:744000168162989"
+  "smartrecruiters:Wise:744000168162989",
+  "smartrecruiters:Wise:744000168199559"
  ],
  "smartrecruiters:unacademy": [
   "smartrecruiters:unacademy:743999672726735",
@@ -25741,7 +25743,8 @@
   "telegram:itreferral_jobs:11839",
   "telegram:itreferral_jobs:11840",
   "telegram:itreferral_jobs:11842",
-  "telegram:itreferral_jobs:11845"
+  "telegram:itreferral_jobs:11845",
+  "telegram:itreferral_jobs:11846"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -26283,6 +26286,7 @@
   "workable:weekday-1:6C43966F37",
   "workable:weekday-1:6C53960D19",
   "workable:weekday-1:6C55AB9E38",
+  "workable:weekday-1:6CA0FAC946",
   "workable:weekday-1:6D0BB350DB",
   "workable:weekday-1:6D13B51CFE",
   "workable:weekday-1:6D1CCE4102",
@@ -30264,7 +30268,8 @@
   "workday:marvell.wd1/MarvellCareers:2605455",
   "workday:marvell.wd1/MarvellCareers:2605609",
   "workday:marvell.wd1/MarvellCareers:2605694",
-  "workday:marvell.wd1/MarvellCareers:2605726"
+  "workday:marvell.wd1/MarvellCareers:2605726",
+  "workday:marvell.wd1/MarvellCareers:2605749"
  ],
  "workday:mastercard.wd1/CorporateCareers": [
   "workday:mastercard.wd1/CorporateCareers:R-208485",
