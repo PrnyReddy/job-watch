@@ -982,7 +982,6 @@
   "ashby:cognition:0b94c2c2-1fc6-4a5a-9570-c492d5c50546",
   "ashby:cognition:0d066b04-88d9-4564-92ed-4d93401cd983",
   "ashby:cognition:0d4833fe-43b9-41db-9e4b-1e4b14c65d29",
-  "ashby:cognition:118ac51d-3d39-4587-9054-ab4cd5844765",
   "ashby:cognition:11c029df-2412-49c0-b44d-f0ca8566cd39",
   "ashby:cognition:12250aa8-c371-440c-8189-04872fd43eeb",
   "ashby:cognition:13fdacf7-b4dc-4b9a-ac43-addc87de79ec",
@@ -9304,6 +9303,7 @@
   "greenhouse:coreweave:4737125006",
   "greenhouse:coreweave:4737274006",
   "greenhouse:coreweave:4737356006",
+  "greenhouse:coreweave:4737359006",
   "greenhouse:coreweave:4737391006",
   "greenhouse:coreweave:4737566006"
  ],
@@ -15879,7 +15879,6 @@
   "greenhouse:toast:8288609",
   "greenhouse:toast:8289201",
   "greenhouse:toast:8302827",
-  "greenhouse:toast:8304318",
   "greenhouse:toast:8313894",
   "greenhouse:toast:8317320",
   "greenhouse:toast:8318623",
@@ -16090,7 +16089,9 @@
   "greenhouse:toast:8502121",
   "greenhouse:toast:8502301",
   "greenhouse:toast:8502453",
-  "greenhouse:toast:8502622"
+  "greenhouse:toast:8502622",
+  "greenhouse:toast:8505662",
+  "greenhouse:toast:8505663"
  ],
  "greenhouse:togetherai": [
   "greenhouse:togetherai:4188119007",
@@ -16607,7 +16608,6 @@
   "greenhouse:zscaler:5211686007",
   "greenhouse:zscaler:5212224007",
   "greenhouse:zscaler:5212682007",
-  "greenhouse:zscaler:5215890007",
   "greenhouse:zscaler:5216531007",
   "greenhouse:zscaler:5216928007",
   "greenhouse:zscaler:5217011007",
@@ -19355,7 +19355,6 @@
   "smartrecruiters:BoschGroup:744000135423939",
   "smartrecruiters:BoschGroup:744000135432199",
   "smartrecruiters:BoschGroup:744000135434369",
-  "smartrecruiters:BoschGroup:744000135445814",
   "smartrecruiters:BoschGroup:744000135452260",
   "smartrecruiters:BoschGroup:744000135639089",
   "smartrecruiters:BoschGroup:744000135640479",
@@ -24696,7 +24695,8 @@
   "smartrecruiters:NielsenIQ:744000167977249",
   "smartrecruiters:NielsenIQ:744000167999229",
   "smartrecruiters:NielsenIQ:744000168035369",
-  "smartrecruiters:NielsenIQ:744000168041639"
+  "smartrecruiters:NielsenIQ:744000168041639",
+  "smartrecruiters:NielsenIQ:744000168049310"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001292097",
@@ -24923,7 +24923,6 @@
   "smartrecruiters:WesternDigital:744000157962749",
   "smartrecruiters:WesternDigital:744000157985276",
   "smartrecruiters:WesternDigital:744000158200379",
-  "smartrecruiters:WesternDigital:744000158206009",
   "smartrecruiters:WesternDigital:744000158216014",
   "smartrecruiters:WesternDigital:744000158217259",
   "smartrecruiters:WesternDigital:744000158436264",
@@ -25208,7 +25207,9 @@
   "smartrecruiters:WesternDigital:744000167918105",
   "smartrecruiters:WesternDigital:744000167945329",
   "smartrecruiters:WesternDigital:744000167950861",
-  "smartrecruiters:WesternDigital:744000167956770"
+  "smartrecruiters:WesternDigital:744000167956770",
+  "smartrecruiters:WesternDigital:744000168050599",
+  "smartrecruiters:WesternDigital:744000168050689"
  ],
  "smartrecruiters:Wise": [
   "smartrecruiters:Wise:744000113454827",
@@ -25781,7 +25782,6 @@
   "telegram:gocareers:11851"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11785",
   "telegram:itreferral_jobs:11786",
   "telegram:itreferral_jobs:11787",
   "telegram:itreferral_jobs:11792",
@@ -25802,7 +25802,8 @@
   "telegram:itreferral_jobs:11821",
   "telegram:itreferral_jobs:11822",
   "telegram:itreferral_jobs:11823",
-  "telegram:itreferral_jobs:11824"
+  "telegram:itreferral_jobs:11824",
+  "telegram:itreferral_jobs:11825"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -27160,7 +27161,6 @@
   "workday:amgen.wd1/Careers:R-245664",
   "workday:amgen.wd1/Careers:R-247074",
   "workday:amgen.wd1/Careers:R-247293",
-  "workday:amgen.wd1/Careers:R-248192",
   "workday:amgen.wd1/Careers:R-248215",
   "workday:amgen.wd1/Careers:R-248301",
   "workday:amgen.wd1/Careers:R-248302",
@@ -27394,7 +27394,6 @@
   "workday:analogdevices.wd1/External:R268706",
   "workday:analogdevices.wd1/External:R268707",
   "workday:analogdevices.wd1/External:R269117",
-  "workday:analogdevices.wd1/External:R269128",
   "workday:analogdevices.wd1/External:R269525",
   "workday:analogdevices.wd1/External:R269643",
   "workday:analogdevices.wd1/External:R269645",
@@ -27646,6 +27645,7 @@
   "workday:cadence.wd1/External_Careers:R45706",
   "workday:cadence.wd1/External_Careers:R45755",
   "workday:cadence.wd1/External_Careers:R45986",
+  "workday:cadence.wd1/External_Careers:R46047",
   "workday:cadence.wd1/External_Careers:R46228",
   "workday:cadence.wd1/External_Careers:R46243",
   "workday:cadence.wd1/External_Careers:R46508",
@@ -27716,7 +27716,6 @@
   "workday:cadence.wd1/External_Careers:R53227",
   "workday:cadence.wd1/External_Careers:R53284",
   "workday:cadence.wd1/External_Careers:R53296",
-  "workday:cadence.wd1/External_Careers:R53370",
   "workday:cadence.wd1/External_Careers:R53641",
   "workday:cadence.wd1/External_Careers:R53756",
   "workday:cadence.wd1/External_Careers:R53783",
@@ -28073,7 +28072,6 @@
   "workday:cisco.wd5/Cisco_Careers:2030565",
   "workday:cisco.wd5/Cisco_Careers:2030618",
   "workday:cisco.wd5/Cisco_Careers:2030672-1",
-  "workday:cisco.wd5/Cisco_Careers:2030683-1",
   "workday:cisco.wd5/Cisco_Careers:2030789",
   "workday:cisco.wd5/Cisco_Careers:2030795-1",
   "workday:cisco.wd5/Cisco_Careers:2030800-1",
@@ -28108,7 +28106,6 @@
   "workday:cisco.wd5/Cisco_Careers:2031303-1",
   "workday:cisco.wd5/Cisco_Careers:2031305-1",
   "workday:cisco.wd5/Cisco_Careers:2031307-1",
-  "workday:cisco.wd5/Cisco_Careers:2031308",
   "workday:cisco.wd5/Cisco_Careers:2031313",
   "workday:cisco.wd5/Cisco_Careers:2031321",
   "workday:cisco.wd5/Cisco_Careers:2031322",
@@ -28140,7 +28137,6 @@
   "workday:cisco.wd5/Cisco_Careers:2032086",
   "workday:cisco.wd5/Cisco_Careers:2032100",
   "workday:cisco.wd5/Cisco_Careers:2032209",
-  "workday:cisco.wd5/Cisco_Careers:2032226",
   "workday:cisco.wd5/Cisco_Careers:2032285",
   "workday:cisco.wd5/Cisco_Careers:2032293",
   "workday:cisco.wd5/Cisco_Careers:2032439-1",
@@ -29479,7 +29475,6 @@
   "workday:ghr.wd1/lateral-ba_continuum:26040845-1",
   "workday:ghr.wd1/lateral-ba_continuum:26041643",
   "workday:ghr.wd1/lateral-ba_continuum:26041649",
-  "workday:ghr.wd1/lateral-ba_continuum:26041871",
   "workday:ghr.wd1/lateral-ba_continuum:26042388",
   "workday:ghr.wd1/lateral-ba_continuum:26042391",
   "workday:ghr.wd1/lateral-ba_continuum:26042514",
@@ -29503,7 +29498,6 @@
   "workday:ghr.wd1/lateral-ba_continuum:26044875",
   "workday:ghr.wd1/lateral-ba_continuum:26045172",
   "workday:ghr.wd1/lateral-ba_continuum:26045561",
-  "workday:ghr.wd1/lateral-ba_continuum:26045985",
   "workday:ghr.wd1/lateral-ba_continuum:26046242",
   "workday:ghr.wd1/lateral-ba_continuum:26046245"
  ],
@@ -29614,6 +29608,7 @@
   "workday:hpe.wd5/Jobsathpe:1209935",
   "workday:hpe.wd5/Jobsathpe:1210035",
   "workday:hpe.wd5/Jobsathpe:1210591",
+  "workday:hpe.wd5/Jobsathpe:1210640-3",
   "workday:hpe.wd5/Jobsathpe:1210705",
   "workday:hpe.wd5/Jobsathpe:1210785-2",
   "workday:hpe.wd5/Jobsathpe:1211173-2",
@@ -29636,7 +29631,6 @@
   "workday:hpe.wd5/Jobsathpe:1214869-2",
   "workday:hpe.wd5/Jobsathpe:1215261-2",
   "workday:hpe.wd5/Jobsathpe:1215298-2",
-  "workday:hpe.wd5/Jobsathpe:1215487-1",
   "workday:hpe.wd5/Jobsathpe:1215521-2",
   "workday:hpe.wd5/Jobsathpe:1215672-2",
   "workday:hpe.wd5/Jobsathpe:1215738-3",
