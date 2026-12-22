@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-22T11:00:29+00:00",
+ "generated_at": "2026-12-22T12:00:30+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 192,
-  "boards_failed": 66,
+  "boards_ok": 189,
+  "boards_failed": 69,
   "boards_seeded": 0,
-  "jobs_seen": 27210,
-  "matches": 1327,
-  "new_matches": 6,
-  "jobs_in_locations": 10040
+  "jobs_seen": 26923,
+  "matches": 1328,
+  "new_matches": 1,
+  "jobs_in_locations": 10047
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "HTTPError: 429",
-  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "HTTPError: 429",
   "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
   "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
@@ -33,43 +33,46 @@
   "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:mastercard.wd1/CorporateCareers": "HTTPError: 429",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:nasdaq.wd1/Global_External_Site": "HTTPError: 429",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "HTTPError: 429",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "HTTPError: 429",
   "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "HTTPError: 429",
-  "workday:redhat.wd5/jobs": "HTTPError: 429",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
   "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:statestreet.wd1/Global": "HTTPError: 429",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
   "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:thomsonreuters.wd5/External_Career_Site": "HTTPError: 429",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
   "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
-  "workday:workday.wd5/Workday": "HTTPError: 429",
-  "workday:wf.wd1/WellsFargoJobs": "HTTPError: 429",
-  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "HTTPError: 429",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
   "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
   "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
-  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amat.wd1/External": "HTTPError: 429",
+  "workday:chevron.wd5/jobs": "HTTPError: 429",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
   "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
-  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
   "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
   "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
   "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
-  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "HTTPError: 429",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
   "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
@@ -79,6 +82,30 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations",
+   "company": "GitLab",
+   "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations?utm_source=api",
+   "posted": "2026-12-22T11:31:08+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations",
+   "level": "Senior",
+   "remote": true,
+   "places": [],
+   "fit": 8,
+   "skills": [
+    "python",
+    "javascript",
+    "langchain",
+    "langgraph"
+   ],
+   "first_seen": "2026-12-22T12:00:30+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations",
    "company": "GitLab",
@@ -101,7 +128,7 @@
     "langgraph"
    ],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:salesforce.wd12/External_Career_Site:JR339999",
@@ -121,7 +148,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:sutherland/jobs/ai-developer",
@@ -148,7 +175,7 @@
     "azure"
    ],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2648870",
@@ -168,7 +195,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2632794-1",
@@ -188,7 +215,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2656780",
@@ -208,7 +235,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:ncr.wd1/ext_apac:R0159272",
@@ -487,7 +514,7 @@
    "title": "Lead Software Engineer, Workday Time Tracking & Absence",
    "location": "Hyderabad - TS - IN; India",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Hyderabad---TS---IN/Lead-Software-Engineer--Workday-Time-Tracking---Absence_R1608276",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -20366,30 +20393,6 @@
    "new": false
   },
   {
-   "id": "greenhouse:mongodb:8415284",
-   "company": "MongoDB",
-   "title": "Software Engineer 3",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
-   "posted": "2026-12-09T09:44:14-05:00",
-   "updated": "2026-12-09T09:44:14-05:00",
-   "source": "greenhouse",
-   "experience": "3 years",
-   "level": "Senior",
-   "remote": false,
-   "places": [
-    "Gurugram"
-   ],
-   "fit": 5,
-   "skills": [
-    "mongodb",
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-15T02:58:54+00:00",
-   "new": false
-  },
-  {
    "id": "greenhouse:mongodb:8221290",
    "company": "MongoDB",
    "title": "Software Engineer 3 - Enterprise Architecture",
@@ -20415,6 +20418,30 @@
     "rag",
     "mongodb",
     "kubernetes",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-15T02:58:54+00:00",
+   "new": false
+  },
+  {
+   "id": "greenhouse:mongodb:8415284",
+   "company": "MongoDB",
+   "title": "Software Engineer 3- Atlas Clusters",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09T09:44:14-05:00",
+   "updated": "2026-12-22T06:53:33-05:00",
+   "source": "greenhouse",
+   "experience": "3 years",
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 5,
+   "skills": [
+    "mongodb",
     "aws",
     "azure"
    ],
