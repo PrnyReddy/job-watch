@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-23T15:00:32+00:00",
+ "generated_at": "2026-12-23T16:00:32+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 199,
-  "boards_failed": 59,
+  "boards_ok": 198,
+  "boards_failed": 60,
   "boards_seeded": 0,
-  "jobs_seen": 27612,
-  "matches": 1329,
-  "new_matches": 9,
-  "jobs_in_locations": 9947
+  "jobs_seen": 27201,
+  "matches": 1325,
+  "new_matches": 2,
+  "jobs_in_locations": 9980
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
   "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
   "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
@@ -22,56 +21,105 @@
   "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
   "greenhouse:coursera": "empty response",
   "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
+  "workday:db.wd3/DBWebsite": "HTTPError: 429",
   "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
   "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
   "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
   "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
+  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:philips.wd3/jobs-and-careers": "HTTPError: 429",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
   "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
+  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
+  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
   "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
   "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
   "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
   "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "HTTPError: 429",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "HTTPError: 429",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
+  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
   "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
+  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
   "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
-  "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:lseg.wd3/Careers": "HTTPError: 429",
   "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
-  "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
   "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "workday:gartner.wd5/EXT:116490-1",
+   "company": "Gartner",
+   "title": "Sr Software Engineer (Python + Agentic AI, 4 to 6yrs)",
+   "location": "Gurgaon; India",
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Sr-Software-Engineer--Python---Agentic-AI--4-to-6yrs-_116490-1",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Gurugram"
+   ],
+   "fit": 8,
+   "skills": [
+    "python"
+   ],
+   "first_seen": "2026-12-23T16:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "workable:weekday-1:D6236F53B4",
+   "company": "Weekday (client roles)",
+   "title": "AI Engineer",
+   "location": "Mumbai; Maharashtra; India",
+   "url": "https://apply.workable.com/j/D6236F53B4",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workable",
+   "experience": "3+ years",
+   "level": "Mid",
+   "remote": false,
+   "places": [
+    "Mumbai"
+   ],
+   "fit": 9,
+   "skills": [
+    "python",
+    "openai",
+    "aws",
+    "azure"
+   ],
+   "first_seen": "2026-12-23T16:00:32+00:00",
+   "new": true
+  },
   {
    "id": "smartrecruiters:Grab:744000168758931",
    "company": "Grab",
@@ -90,7 +138,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:getjobss:8463",
@@ -114,7 +162,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:getjobss:8464",
@@ -139,7 +187,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:NielsenIQ:744000168760009",
@@ -162,7 +210,7 @@
     "azure"
    ],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139602",
@@ -180,7 +228,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139641-1",
@@ -198,7 +246,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139596",
@@ -216,7 +264,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:paypal.wd1/jobs:R0139717-1",
@@ -236,7 +284,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:toddle:87832",
@@ -256,7 +304,7 @@
    "fit": 5,
    "skills": [],
    "first_seen": "2026-12-23T15:00:32+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:intel.wd1/External:JR0290379",
@@ -705,7 +753,7 @@
    "title": "Algo Engineer (Software Engineer), Municipals (PMG), Analyst",
    "location": "Gurugram, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Algo-Engineer--Software-Engineer---Municipals--PMG---Analyst_R267637",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -725,7 +773,7 @@
    "title": "Platform Engineer (Software Engineer), Municipals, Analyst",
    "location": "Gurugram, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Platform-Engineer--Software-Engineer---Municipals---Analyst_R267635",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -1000,24 +1048,6 @@
    "new": false
   },
   {
-   "id": "workday:salesforce.wd12/External_Career_Site:JR338174",
-   "company": "Salesforce",
-   "title": "Software Engineering LMTS - Backend Distributed Systems",
-   "location": "2 Locations; India",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
-   "posted": "2026-12-22",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-22T16:59:58+00:00",
-   "new": false
-  },
-  {
    "id": "telegram:campusdrivejobs:10112",
    "company": "PayPal",
    "title": "Software Engineer, Back End",
@@ -1140,26 +1170,6 @@
     "langchain",
     "langgraph"
    ],
-   "first_seen": "2026-12-22T11:00:29+00:00",
-   "new": false
-  },
-  {
-   "id": "workday:salesforce.wd12/External_Career_Site:JR339999",
-   "company": "Salesforce",
-   "title": "PMTS, Software Engineering",
-   "location": "India - Bangalore",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
-   "posted": "2026-12-23",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 0,
-   "skills": [],
    "first_seen": "2026-12-22T11:00:29+00:00",
    "new": false
   },
@@ -2346,7 +2356,7 @@
    "title": "Software Engineer (Workday- XML, XSLT, Custom Reports, EIB, Studio, PECI OR Picof reqd)",
    "location": "Gurgaon; India",
    "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Software-Engineer--Workday--XML--XSLT--Custom-Reports--EIB--Studio--PECI-OR-Picof-reqd-_116082-1",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -2424,26 +2434,6 @@
     "kubernetes",
     "aws"
    ],
-   "first_seen": "2026-12-21T09:00:26+00:00",
-   "new": false
-  },
-  {
-   "id": "workday:salesforce.wd12/External_Career_Site:JR366273",
-   "company": "Salesforce",
-   "title": "Software Engineering MTS",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273",
-   "posted": "2026-12-21",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Hyderabad"
-   ],
-   "fit": 0,
-   "skills": [],
    "first_seen": "2026-12-21T09:00:26+00:00",
    "new": false
   },
@@ -4554,7 +4544,7 @@
    "title": "Associate, Front-end Developer",
    "location": "Mumbai, India",
    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Mumbai-India/Associate--Full-Stack-Engineer_R260054",
-   "posted": "2026-12-18",
+   "posted": "2026-12-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -6405,46 +6395,6 @@
    "new": false
   },
   {
-   "id": "workday:motorolasolutions.wd5/Careers:R71772",
-   "company": "Motorola Solutions",
-   "title": "Full Stack Developer (IT)",
-   "location": "Bangalore, India",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Full-Stack-Developer--IT-_R71772",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-16T19:00:21+00:00",
-   "new": false
-  },
-  {
-   "id": "workday:motorolasolutions.wd5/Careers:R71769",
-   "company": "Motorola Solutions",
-   "title": "IT - Full Stack Developer",
-   "location": "Bangalore, India",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/IT---Full-Stack-Developer_R71769",
-   "posted": "2026-12-16",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-16T19:00:21+00:00",
-   "new": false
-  },
-  {
    "id": "workday:ncr.wd1/ext_apac:R0158809-2",
    "company": "NCR",
    "title": "Senior Software Engineer",
@@ -7309,7 +7259,7 @@
    "title": "Full Stack Engineer",
    "location": "Bangalore; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14039,7 +13989,7 @@
    "title": "Computer Scientist-I (Python)",
    "location": "Noida; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173668",
-   "posted": "2026-11-24",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14061,7 +14011,7 @@
    "title": "Computer Scientist-I (Python)",
    "location": "Noida; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist-I--Python-_R173660",
-   "posted": "2026-11-22",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -14103,7 +14053,7 @@
    "title": "Software Development Engineer 3",
    "location": "Noida; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173715",
-   "posted": "2026-11-27",
+   "posted": "2026-11-26",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -16048,7 +15998,7 @@
    "title": "Software Engineer - IT Enterprise Applications",
    "location": "Hyderabad - Phoenix Aquila, India",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Software-Engineer---IT-Enterprise-Applications_JR112270",
-   "posted": "2026-11-21",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -16068,7 +16018,7 @@
    "title": "Senior software Engineer(C, C++, Python, Node, C#, SIP/RTP/RTCP)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Senior-software-Engineer-C--C----Python--Node--C---SIP-RTP-RTCP-_R68233",
-   "posted": "2026-11-22",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -16091,7 +16041,7 @@
    "title": "Senior software Engineer(C, C++, Python, Node, C#, SIP/RTP/RTCP)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Senior-software-Engineer_R67214",
-   "posted": "2026-11-22",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -16134,7 +16084,7 @@
    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer---Site-Reliability-Engineering---Cloud-Platform-and-Services_R70889",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -16160,7 +16110,7 @@
    "title": "Software Engineer(Go/Python, AWS/GCP/Azure/ Bigquery,Kubernetes , Docker CI/CD)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -23284,7 +23234,7 @@
    "title": "Sr. Specialist, Data & AI Forward Deployed Engineer",
    "location": "India - Bangalore - Karnataka",
    "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/India---Bangalore---Karnataka/Sr-Specialist--Data---AI-Forward-Deployed-Engineer_R0027389",
-   "posted": "2026-12-11",
+   "posted": "2026-12-10",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24774,7 +24724,7 @@
    "title": "Engineer, IT, AI Enablement",
    "location": "Hyderabad - Phoenix Aquila, India",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Engineer--IT--AI-Enablement_JR115271",
-   "posted": "2026-11-21",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24794,7 +24744,7 @@
    "title": "Principle  Supply Chain Engineer - SCM Systems - Blue Yonder Platform",
    "location": "Hyderabad - Phoenix Aquila, India",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Principle--Supply-Chain-Engineer---SCM-Systems---Blue-Yonder-Platform_JR115807",
-   "posted": "2026-11-21",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24852,7 +24802,7 @@
    "title": "Senior/Staff Data Scientist - AI in Silicon Design",
    "location": "Hyderabad - Phoenix Aquila, India",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Senior-Staff-Data-Scientist---AI-in-Silicon-Design_JR117099",
-   "posted": "2026-11-21",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24892,7 +24842,7 @@
    "title": "Staff Full-Stack AI Engineer",
    "location": "Hyderabad - Phoenix Aquila, India",
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Staff-Full-Stack-Engineer_JR113654",
-   "posted": "2026-11-21",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24927,32 +24877,12 @@
    "new": false
   },
   {
-   "id": "workday:motorolasolutions.wd5/Careers:R70746",
-   "company": "Motorola Solutions",
-   "title": "Full Stack Developer",
-   "location": "Bangalore, India (ZIN114)",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746",
-   "posted": "2026-11-23",
-   "updated": null,
-   "source": "workday",
-   "experience": null,
-   "level": "Not stated",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-14T18:00:13+00:00",
-   "new": false
-  },
-  {
    "id": "workday:motorolasolutions.wd5/Careers:R67833",
    "company": "Motorola Solutions",
    "title": "Principle AI Research Engineer",
    "location": "Bangalore, India (ZIN122)",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN122/Senior-AI-Research-Engineer_R67833",
-   "posted": "2026-11-22",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24992,7 +24922,7 @@
    "title": "Senior Platform Engineer(Automation, Linux, Ansible, Python/shell/bash)",
    "location": "Bangalore, India",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Sr-Software-Engineer_R67114",
-   "posted": "2026-11-22",
+   "posted": "2026-11-23",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -25039,7 +24969,7 @@
    "title": "Staff Research Engineer - 3D Vision & Embodied AI",
    "location": "Bangalore, India (ZIN122)",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN122/Staff-Research-Engineer---3D-Vision---Embodied-AI_R71202",
-   "posted": "2026-12-09",
+   "posted": "2026-12-08",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -25836,7 +25766,7 @@
    "title": "Data Engineer 3 -  PySpark, Databricks (Data & AI Governance)",
    "location": "Noida; India",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
-   "posted": "2026-11-25",
+   "posted": "2026-11-24",
    "updated": null,
    "source": "workday",
    "experience": null,
