@@ -1,51 +1,48 @@
 {
- "generated_at": "2026-12-23T14:00:43+00:00",
+ "generated_at": "2026-12-23T15:00:32+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 193,
-  "boards_failed": 65,
+  "boards_ok": 199,
+  "boards_failed": 59,
   "boards_seeded": 0,
-  "jobs_seen": 26889,
-  "matches": 1324,
+  "jobs_seen": 27612,
+  "matches": 1329,
   "new_matches": 9,
-  "jobs_in_locations": 10058
+  "jobs_in_locations": 9947
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
   "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
   "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
   "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:cisco.wd5/Cisco_Careers": "HTTPError: 429",
-  "workday:citi.wd5/2": "HTTPError: 429",
+  "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
   "greenhouse:coursera": "empty response",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
   "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
-  "workday:equinix.wd1/External": "HTTPError: 429",
+  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
-  "workday:hp.wd5/ExternalCareerSite": "HTTPError: 429",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
-  "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
+  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
+  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
   "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
   "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
   "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
   "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
   "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
   "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
-  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
   "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
   "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
   "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
@@ -53,24 +50,21 @@
   "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
   "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
-  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:amat.wd1/External": "HTTPError: 429",
-  "workday:chevron.wd5/jobs": "HTTPError: 429",
+  "workday:lplfinancial.wd1/India_Ext": "HTTPError: 429",
+  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
-  "workday:cat.wd5/CaterpillarCareers": "HTTPError: 429",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
   "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
   "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
   "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
   "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:wk.wd3/External": "HTTPError: 429",
+  "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
   "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
   "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
@@ -78,6 +72,192 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "smartrecruiters:Grab:744000168758931",
+   "company": "Grab",
+   "title": "Lead Software Engineer, Backend",
+   "location": "Bangalore, India",
+   "url": "https://jobs.smartrecruiters.com/Grab/744000168758931",
+   "posted": "2026-12-23T14:39:58.067Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Lead+",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:getjobss:8463",
+   "company": "Jobs (getjobss)",
+   "title": "Associate AI Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone&sq=Associate%20AI%20Engineer&lq=India&pl=ChIJkbeSa_BfYzARphNChaFPjNc&country=in&city=hyderabad&referralToken=3Ca_dG0QUECoxnkOLFcN_A",
+   "posted": "2026-12-23T14:16:04+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "getjobss",
+   "text": "Cornerstone\nPosition: Associate AI Engineer\nQualification: Bachelor\u2019s Degree\nExperienc\ufeffe: 0-2 (Years)\nLocation: Hyderabad, India\n\n\ud83d\udcccApply Now: https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11998?c=cornerstone&sq=Associate%20AI%20Engineer&lq=India&pl=ChIJkbeSa_BfYzARphNChaFPjNc&country=in&city=hyderabad&referralToken=3Ca_dG0QUECoxnkOLFcN_A\n\n\ud83d\udc49WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n\ud83d\udc49Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities \u2764\ufe0f",
+   "post": "https://t.me/getjobss/8463",
+   "board": null,
+   "level": "Entry",
+   "remote": false,
+   "places": [
+    "Hyderabad"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "telegram:getjobss:8464",
+   "company": "Jobs (getjobss)",
+   "title": "Software Engineer, Back End",
+   "location": "Bangalore/ Chennai",
+   "url": "https://paypal.eightfold.ai/careers/job/274924114594?domain=paypal.com&hl=en",
+   "posted": "2026-12-23T14:16:05+00:00",
+   "updated": null,
+   "source": "telegram",
+   "experience": null,
+   "channel": "getjobss",
+   "text": "PayPal\nPosition: Software Engineer, Back End\nQualification: Bachelor's Degree\nExperienc\ufeffe: 1+ (Year)\nLocation: Bangalore/ Chennai\n\n\ud83d\udcccApply Link: https://paypal.eightfold.ai/careers/job/274924114594?domain=paypal.com&hl=en\n\n\ud83d\udc49WhatsApp Channel: https://whatsapp.com/channel/0029VaI5CV93AzNUiZ5Tt226\n\n\ud83d\udc49Telegram Link: https://t.me/addlist/4q2PYC0pH_VjZDk5\n\nLike for more job opportunities \u2764\ufe0f",
+   "post": "https://t.me/getjobss/8464",
+   "board": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Bengaluru",
+    "Chennai"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "smartrecruiters:NielsenIQ:744000168760009",
+   "company": "NielsenIQ",
+   "title": "Data Engineer (Azure, SQL, PYTHON, POWER BI, POWER QUERY)",
+   "location": "Pune, MH, India",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168760009",
+   "posted": "2026-12-23T14:35:43.998Z",
+   "updated": null,
+   "source": "smartrecruiters",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [
+    "Pune"
+   ],
+   "fit": 5,
+   "skills": [
+    "python",
+    "azure"
+   ],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139602",
+   "company": "PayPal",
+   "title": "Senior Software Engineer -  Backend",
+   "location": "2 Locations; India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer----Backend_R0139602",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [],
+   "fit": 1,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139641-1",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "2 Locations; India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "fit": 0,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139596",
+   "company": "PayPal",
+   "title": "Software Engineer, Back End",
+   "location": "2 Locations; India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer--Back-End_R0139596",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Not stated",
+   "remote": false,
+   "places": [],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "workday:paypal.wd1/jobs:R0139717-1",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139717-1",
+   "posted": "2026-12-23",
+   "updated": null,
+   "source": "workday",
+   "experience": null,
+   "level": "Senior",
+   "remote": false,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": -2,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
+  {
+   "id": "keka:toddle:87832",
+   "company": "Toddle",
+   "title": "Senior Software Engineer, Backend",
+   "location": "Bangalore; India; Bengaluru; Remote; United States",
+   "url": "https://toddle.keka.com/careers/jobdetails/87832",
+   "posted": "2026-12-23T14:33:42.457Z",
+   "updated": null,
+   "source": "keka",
+   "experience": "4 - 6 years",
+   "level": "Senior",
+   "remote": true,
+   "places": [
+    "Bengaluru"
+   ],
+   "fit": 5,
+   "skills": [],
+   "first_seen": "2026-12-23T15:00:32+00:00",
+   "new": true
+  },
   {
    "id": "workday:intel.wd1/External:JR0290379",
    "company": "Intel",
@@ -96,7 +276,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:intel.wd1/External:JR0290322",
@@ -116,7 +296,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:lowes.wd5/LWS_External_CS:JR-02593479",
@@ -136,7 +316,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:maropost/jobs/senior-software-engineer-machine-learning-4715906404",
@@ -161,7 +341,7 @@
     "kubernetes"
    ],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "smartrecruiters:NielsenIQ:744000168747549",
@@ -181,7 +361,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:spgi.wd5/SPGI_Careers:333283-1",
@@ -201,7 +381,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:spgi.wd5/SPGI_Careers:333340-1",
@@ -221,7 +401,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:spgi.wd5/SPGI_Careers:332960-1",
@@ -241,7 +421,7 @@
    "fit": 4,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:spgi.wd5/SPGI_Careers:333716-2",
@@ -259,7 +439,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-23T14:00:43+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "keka:10decoders:150975",
@@ -425,7 +605,7 @@
    "title": "Job Profile Sr. SW Engineer; Software Engineering -Devops",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -565,7 +745,7 @@
    "title": "Full Stack AI Engineer  - eCommerce",
    "location": "Bengaluru; India",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Full-Stack-AI-Engineer----eCommerce_R4051395-1",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -585,7 +765,7 @@
    "title": "Senior Software Engineer",
    "location": "IND19-01-Bengaluru-EPIP 122 (Phase II); India",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Senior-Software-Engineer_R4051314-1",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -605,7 +785,7 @@
    "title": "Staff Software Engineer",
    "location": "IND19-01-Bengaluru-EPIP 122 (Phase II); India",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Staff-Software-Engineer_R4051313-1",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -911,26 +1091,6 @@
    "remote": false,
    "places": [],
    "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-22T15:00:29+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:1B3A632586",
-   "company": "Weekday (client roles)",
-   "title": "Machine Learning Engineer",
-   "location": "Bengaluru; Karnataka; India",
-   "url": "https://apply.workable.com/j/1B3A632586",
-   "posted": "2026-12-22",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Bengaluru"
-   ],
-   "fit": 5,
    "skills": [],
    "first_seen": "2026-12-22T15:00:29+00:00",
    "new": false
@@ -1805,75 +1965,6 @@
     "python"
    ],
    "first_seen": "2026-12-21T19:17:29+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:A8117872C5",
-   "company": "Weekday (client roles)",
-   "title": "Enterprise AI Solution Architect",
-   "location": "Mumbai; Maharashtra; India",
-   "url": "https://apply.workable.com/j/A8117872C5",
-   "posted": "2026-12-21",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Lead+",
-   "remote": false,
-   "places": [
-    "Mumbai"
-   ],
-   "fit": 7,
-   "skills": [
-    "aws",
-    "azure"
-   ],
-   "first_seen": "2026-12-21T17:00:29+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:471FBD7429",
-   "company": "Weekday (client roles)",
-   "title": "Python AWS Developer",
-   "location": "Chennai; Tamil Nadu; India",
-   "url": "https://apply.workable.com/j/471FBD7429",
-   "posted": "2026-12-21",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 7,
-   "skills": [
-    "python",
-    "aws"
-   ],
-   "first_seen": "2026-12-21T17:00:29+00:00",
-   "new": false
-  },
-  {
-   "id": "workable:weekday-1:3F1952FBAF",
-   "company": "Weekday (client roles)",
-   "title": "Angular Developer",
-   "location": "Chennai; Tamil Nadu; India",
-   "url": "https://apply.workable.com/j/3F1952FBAF",
-   "posted": "2026-12-21",
-   "updated": null,
-   "source": "workable",
-   "experience": "3+ years",
-   "level": "Mid",
-   "remote": false,
-   "places": [
-    "Chennai"
-   ],
-   "fit": 4,
-   "skills": [
-    "python",
-    "aws"
-   ],
-   "first_seen": "2026-12-21T16:00:27+00:00",
    "new": false
   },
   {
@@ -3260,7 +3351,7 @@
    "title": "Senior Software Engineer",
    "location": "IND19-01-Bengaluru-EPIP 122 (Phase II); India",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Senior-Software-Engineer_R4051142-1",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -3303,7 +3394,7 @@
    "title": "Lead Software Engineer",
    "location": "IN - Bengaluru, India",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -4403,7 +4494,7 @@
    "title": "Associate IT Developer - LLM Engineer",
    "location": "Nanakramguda, Hyderabad, India",
    "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Associate-IT-Developer---LLM-Engineer_R83835-1",
-   "posted": "2026-12-18",
+   "posted": "2026-12-17",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -7464,7 +7555,7 @@
    "title": "Senior Software Engineer",
    "location": "IND19-01-Bengaluru-EPIP 122 (Phase II); India",
    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Senion-Software-Engineer_R4050810-1",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -24500,7 +24591,7 @@
    "title": "AI Engineer",
    "location": "Chennai, India",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Chennai-India/AI-Engineer_2644376-1",
-   "posted": "2026-12-15",
+   "posted": "2026-12-14",
    "updated": null,
    "source": "workday",
    "experience": null,
