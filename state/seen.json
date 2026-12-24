@@ -11012,7 +11012,6 @@
   "greenhouse:fivetran:7771684003",
   "greenhouse:fivetran:7772283003",
   "greenhouse:fivetran:7778979003",
-  "greenhouse:fivetran:7780075003",
   "greenhouse:fivetran:7786318003",
   "greenhouse:fivetran:7787913003",
   "greenhouse:fivetran:7790852003",
@@ -16251,7 +16250,8 @@
   "greenhouse:twilio:8501531",
   "greenhouse:twilio:8506509",
   "greenhouse:twilio:8507111",
-  "greenhouse:twilio:8508409"
+  "greenhouse:twilio:8508409",
+  "greenhouse:twilio:8511690"
  ],
  "greenhouse:vercel": [
   "greenhouse:vercel:5039945004",
@@ -16761,12 +16761,12 @@
  ],
  "himalayas:machine learning, AI engineer, LLM, backend, full stack": [
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aapkapainter/jobs/software-intern",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:acclaro/jobs/lead-product-manager-community-back-office",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:akamai-technologies/jobs/cloud-support-engineer-night-shift",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:akamai-technologies/jobs/senior-ii-systems-support-engineer-lead-7164400715",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:akamai-technologies/jobs/senior-systems-support-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:alignerr/jobs/principal-python-engineer-ml-infrastructure",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:alphasense/jobs/staff-engineer-software",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:altimate-ai/jobs/staff-software-engineer-india",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aqilea/jobs/ai-driven-creative-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:arting-digital/jobs/full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ascendion/jobs/python-ai-engineer",
@@ -21658,7 +21658,6 @@
   "smartrecruiters:BoschGroup:744000166070129",
   "smartrecruiters:BoschGroup:744000166109525",
   "smartrecruiters:BoschGroup:744000166116298",
-  "smartrecruiters:BoschGroup:744000166120339",
   "smartrecruiters:BoschGroup:744000166121769",
   "smartrecruiters:BoschGroup:744000166122818",
   "smartrecruiters:BoschGroup:744000166129934",
@@ -21938,7 +21937,6 @@
   "smartrecruiters:BoschGroup:744000166966798",
   "smartrecruiters:BoschGroup:744000166968449",
   "smartrecruiters:BoschGroup:744000166970006",
-  "smartrecruiters:BoschGroup:744000166980450",
   "smartrecruiters:BoschGroup:744000166987054",
   "smartrecruiters:BoschGroup:744000166988109",
   "smartrecruiters:BoschGroup:744000167002784",
@@ -22685,7 +22683,8 @@
   "smartrecruiters:BoschGroup:744000168874520",
   "smartrecruiters:BoschGroup:744000168874842",
   "smartrecruiters:BoschGroup:744000168875129",
-  "smartrecruiters:BoschGroup:744000168876720"
+  "smartrecruiters:BoschGroup:744000168876720",
+  "smartrecruiters:BoschGroup:744000168889779"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -23799,7 +23798,6 @@
   "smartrecruiters:NielsenIQ:744000165195534",
   "smartrecruiters:NielsenIQ:744000165207078",
   "smartrecruiters:NielsenIQ:744000165211705",
-  "smartrecruiters:NielsenIQ:744000165214959",
   "smartrecruiters:NielsenIQ:744000165220914",
   "smartrecruiters:NielsenIQ:744000165259015",
   "smartrecruiters:NielsenIQ:744000165261235",
@@ -24005,7 +24003,6 @@
   "smartrecruiters:NielsenIQ:744000168752430",
   "smartrecruiters:NielsenIQ:744000168763241",
   "smartrecruiters:NielsenIQ:744000168768079",
-  "smartrecruiters:NielsenIQ:744000168770178",
   "smartrecruiters:NielsenIQ:744000168779209",
   "smartrecruiters:NielsenIQ:744000168796089",
   "smartrecruiters:NielsenIQ:744000168797609",
@@ -25032,7 +25029,6 @@
   "telegram:gocareers:11853"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11929",
   "telegram:itreferral_jobs:11930",
   "telegram:itreferral_jobs:11937",
   "telegram:itreferral_jobs:11938",
@@ -25044,7 +25040,8 @@
   "telegram:itreferral_jobs:11949",
   "telegram:itreferral_jobs:11950",
   "telegram:itreferral_jobs:11951",
-  "telegram:itreferral_jobs:11957"
+  "telegram:itreferral_jobs:11957",
+  "telegram:itreferral_jobs:11969"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -29256,6 +29253,7 @@
   "workday:jda.wd5/JDA_Careers:263944",
   "workday:jda.wd5/JDA_Careers:263947",
   "workday:jda.wd5/JDA_Careers:264083",
+  "workday:jda.wd5/JDA_Careers:264099",
   "workday:jda.wd5/JDA_Careers:264115",
   "workday:jda.wd5/JDA_Careers:264122"
  ],
@@ -30998,19 +30996,18 @@
   "workday:spgi.wd5/SPGI_Careers:333657-1",
   "workday:spgi.wd5/SPGI_Careers:333706-1",
   "workday:spgi.wd5/SPGI_Careers:333716-2",
-  "workday:spgi.wd5/SPGI_Careers:333804-1"
+  "workday:spgi.wd5/SPGI_Careers:333804-1",
+  "workday:spgi.wd5/SPGI_Careers:333898-2"
  ],
  "workday:sprinklr.wd1/careers": [
   "workday:sprinklr.wd1/careers:111806-JOB-1",
   "workday:sprinklr.wd1/careers:112834-JOB-1",
   "workday:sprinklr.wd1/careers:113089-JOB",
   "workday:sprinklr.wd1/careers:113091-JOB",
-  "workday:sprinklr.wd1/careers:113160-JOB",
   "workday:sprinklr.wd1/careers:113324-JOB",
   "workday:sprinklr.wd1/careers:113430-JOB",
   "workday:sprinklr.wd1/careers:113444-JOB",
   "workday:sprinklr.wd1/careers:113492-JOB",
-  "workday:sprinklr.wd1/careers:113621-JOB",
   "workday:sprinklr.wd1/careers:113631-JOB",
   "workday:sprinklr.wd1/careers:113632-JOB",
   "workday:sprinklr.wd1/careers:113674-JOB",
