@@ -2469,7 +2469,6 @@
   "ashby:lambda:9644bc3d-966a-4a5e-85ef-3afbe080a7a6",
   "ashby:lambda:9a8b0df2-63e0-4641-9503-59f56fbe195e",
   "ashby:lambda:9df88885-9d0c-4f7e-be18-1c13cd6b5493",
-  "ashby:lambda:9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
   "ashby:lambda:9f779da5-c06d-484b-ad3a-be423f010b6d",
   "ashby:lambda:a4fca50d-e189-41e4-89be-d86d6c8747ca",
   "ashby:lambda:a55429d0-baeb-4ce2-af9f-22cc6bd52318",
@@ -9210,7 +9209,6 @@
   "greenhouse:coreweave:4735607006",
   "greenhouse:coreweave:4735688006",
   "greenhouse:coreweave:4735691006",
-  "greenhouse:coreweave:4735698006",
   "greenhouse:coreweave:4735716006",
   "greenhouse:coreweave:4735802006",
   "greenhouse:coreweave:4735857006",
@@ -14551,6 +14549,11 @@
   "greenhouse:samsara:8412863",
   "greenhouse:samsara:8414804",
   "greenhouse:samsara:8415782",
+  "greenhouse:samsara:8417005",
+  "greenhouse:samsara:8417008",
+  "greenhouse:samsara:8417295",
+  "greenhouse:samsara:8417297",
+  "greenhouse:samsara:8417306",
   "greenhouse:samsara:8417647",
   "greenhouse:samsara:8429945",
   "greenhouse:samsara:8430045",
@@ -14568,7 +14571,6 @@
   "greenhouse:samsara:8439071",
   "greenhouse:samsara:8439397",
   "greenhouse:samsara:8439709",
-  "greenhouse:samsara:8443384",
   "greenhouse:samsara:8456052",
   "greenhouse:samsara:8456509",
   "greenhouse:samsara:8464987",
@@ -24340,10 +24342,6 @@
   "smartrecruiters:Wise:744000168734458",
   "smartrecruiters:Wise:744000168768299",
   "smartrecruiters:Wise:744000168817199",
-  "smartrecruiters:Wise:744000168830858",
-  "smartrecruiters:Wise:744000168832172",
-  "smartrecruiters:Wise:744000168850408",
-  "smartrecruiters:Wise:744000168851628",
   "smartrecruiters:Wise:744000168861749",
   "smartrecruiters:Wise:744000168876195"
  ],
@@ -24598,7 +24596,6 @@
   "telegram:gocareers:11857"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:11984",
   "telegram:itreferral_jobs:11985",
   "telegram:itreferral_jobs:11986",
   "telegram:itreferral_jobs:11992",
@@ -24616,7 +24613,8 @@
   "telegram:itreferral_jobs:12016",
   "telegram:itreferral_jobs:12021",
   "telegram:itreferral_jobs:12022",
-  "telegram:itreferral_jobs:12024"
+  "telegram:itreferral_jobs:12024",
+  "telegram:itreferral_jobs:12025"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
