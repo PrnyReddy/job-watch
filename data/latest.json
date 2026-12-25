@@ -1,80 +1,194 @@
 {
- "generated_at": "2026-12-25T06:33:29+00:00",
+ "generated_at": "2026-12-25T07:00:26+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 196,
-  "boards_failed": 62,
-  "boards_seeded": 1,
-  "jobs_seen": 26824,
-  "matches": 1334,
-  "new_matches": 19,
+  "boards_ok": 187,
+  "boards_failed": 71,
+  "boards_seeded": 0,
+  "jobs_seen": 25880,
+  "matches": 1338,
+  "new_matches": 5,
   "jobs_in_locations": 10089
  },
  "failed": {
-  "workday:analogdevices.wd1/External": "HTTPError: 429",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
-  "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "HTTPError: 429",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cisco.wd5/Cisco_Careers": "HTTPError: 429",
+  "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "greenhouse:coursera": "HTTPError: 404",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
-  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
-  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:medtronic.wd1/MedtronicCareers": "HTTPError: 429",
-  "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
-  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:sprinklr.wd1/careers": "HTTPError: 429",
-  "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
-  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
-  "workday:thomsonreuters.wd5/External_Career_Site": "HTTPError: 429",
-  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
-  "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
-  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
-  "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
-  "workday:ncr.wd1/ext_apac": "HTTPError: 429",
-  "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
-  "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
-  "workday:ghr.wd1/lateral-ba_continuum": "HTTPError: 429",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:motorolasolutions.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amgen.wd1/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:spgi.wd5/SPGI_Careers": "HTTPError: 429",
+  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:jda.wd5/JDA_Careers": "HTTPError: 429",
+  "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "skipped: Workday rate limit or time budget reached this run",
+  "workday:allegion.wd5/careers": "HTTPError: 429",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T03:10:05+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T07:00:26+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T03:12:55+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T07:00:26+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Medical Devices (AI Task Creation)",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T03:17:32+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T07:00:26+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-physics-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Physics (AI Task Creation)",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T02:53:50+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T07:00:26+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
+   "company": "G2i Inc.",
+   "title": "Software Engineer, Quantum Computing (AI Task Creation)",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation?utm_source=api",
+   "posted": "2026-12-25T03:01:18+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T07:00:26+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
    "company": "G2i Inc.",
@@ -94,7 +208,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation",
@@ -115,7 +229,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation",
@@ -136,7 +250,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
@@ -157,7 +271,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
@@ -178,7 +292,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation",
@@ -199,7 +313,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
@@ -220,7 +334,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
@@ -241,7 +355,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
@@ -262,7 +376,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
@@ -283,7 +397,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:gp-strategies-corporation/jobs/application-integration-developer",
@@ -310,7 +424,7 @@
     "azure"
    ],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:leads-icon/jobs/senior-backend-engineer-laravel",
@@ -331,7 +445,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:lbg.wd3/Lloyds_Technology_Centre:159702",
@@ -351,7 +465,7 @@
    "fit": 1,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:lbg.wd3/Lloyds_Technology_Centre:168553",
@@ -371,7 +485,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:lseg.wd3/Careers:R0125212-1",
@@ -838,7 +952,7 @@
     "azure"
    ],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:netomi/jobs/sde-ii-backend",
@@ -865,7 +979,7 @@
     "aws"
    ],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:pwc.wd3/Global_Experienced_Careers:011946-1",
@@ -885,7 +999,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:vertex-inc/jobs/ai-security-engineer-information-security",
@@ -906,7 +1020,7 @@
     "python"
    ],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:walmart.wd504/WalmartExternal:R-2745959",
@@ -926,7 +1040,7 @@
    "fit": -2,
    "skills": [],
    "first_seen": "2026-12-25T06:33:29+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "telegram:itreferral_jobs:11993",
@@ -1484,25 +1598,6 @@
     "python",
     "rag"
    ],
-   "first_seen": "2026-12-24T01:00:26+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/backend-developer-496816498",
-   "company": "Bjak",
-   "title": "Backend Developer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498?utm_source=api",
-   "posted": "2026-12-04T03:03:47+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "fit": 3,
-   "skills": [],
    "first_seen": "2026-12-24T01:00:26+00:00",
    "new": false
   },
