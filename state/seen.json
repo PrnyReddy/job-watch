@@ -14567,7 +14567,6 @@
   "greenhouse:samsara:8433718",
   "greenhouse:samsara:8435201",
   "greenhouse:samsara:8435457",
-  "greenhouse:samsara:8438511",
   "greenhouse:samsara:8438515",
   "greenhouse:samsara:8439071",
   "greenhouse:samsara:8439397",
@@ -24614,7 +24613,8 @@
   "telegram:itreferral_jobs:12022",
   "telegram:itreferral_jobs:12024",
   "telegram:itreferral_jobs:12025",
-  "telegram:itreferral_jobs:12026"
+  "telegram:itreferral_jobs:12026",
+  "telegram:itreferral_jobs:12028"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -29831,7 +29831,8 @@
   "workday:nike.wd1/nke:R-99144",
   "workday:nike.wd1/nke:R-99192",
   "workday:nike.wd1/nke:R-99242",
-  "workday:nike.wd1/nke:R-99243"
+  "workday:nike.wd1/nke:R-99243",
+  "workday:nike.wd1/nke:R-99300"
  ],
  "workday:nvidia.wd5/NVIDIAExternalCareerSite": [
   "workday:nvidia.wd5/NVIDIAExternalCareerSite:JR1998093",
