@@ -1,73 +1,77 @@
 {
- "generated_at": "2026-12-25T09:00:36+00:00",
+ "generated_at": "2026-12-25T10:00:25+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 196,
-  "boards_failed": 62,
+  "boards_ok": 192,
+  "boards_failed": 66,
   "boards_seeded": 0,
-  "jobs_seen": 26035,
-  "matches": 1333,
-  "new_matches": 20,
-  "jobs_in_locations": 10060
+  "jobs_seen": 26097,
+  "matches": 1334,
+  "new_matches": 1,
+  "jobs_in_locations": 10063
  },
  "failed": {
   "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
   "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
   "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday's turn comes in a later run",
   "workday:broadcom.wd1/External_Career": "skipped: Workday's turn comes in a later run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:cadence.wd1/External_Careers": "HTTPError: 429",
   "workday:ciena.wd5/Careers": "skipped: Workday's turn comes in a later run",
   "workday:cisco.wd5/Cisco_Careers": "skipped: Workday's turn comes in a later run",
   "workday:citi.wd5/2": "skipped: Workday's turn comes in a later run",
   "greenhouse:coursera": "HTTPError: 404",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
-  "workday:db.wd3/DBWebsite": "HTTPError: 429",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "HTTPError: 429",
+  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
+  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
   "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:hpe.wd5/Jobsathpe": "HTTPError: 429",
-  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
+  "workday:hp.wd5/ExternalCareerSite": "HTTPError: 429",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
+  "workday:intel.wd1/External": "HTTPError: 429",
   "workday:kla.wd1/Search": "skipped: Workday's turn comes in a later run",
   "workday:lowes.wd5/LWS_External_CS": "skipped: Workday's turn comes in a later run",
   "workday:marvell.wd1/MarvellCareers": "skipped: Workday's turn comes in a later run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
+  "workday:mastercard.wd1/CorporateCareers": "HTTPError: 429",
   "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday's turn comes in a later run",
   "workday:micron.wd1/External": "skipped: Workday's turn comes in a later run",
   "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
   "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
   "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "HTTPError: 429",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
   "workday:paypal.wd1/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
   "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
   "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
   "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
   "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
   "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
   "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:visa.wd5/Visa": "HTTPError: 429",
+  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
   "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
   "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
   "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
   "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
   "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "HTTPError: 429",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
   "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:novartis.wd3/Novartis_Careers": "HTTPError: 429",
+  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
+  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
   "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
   "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
+  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "HTTPError: 429",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "HTTPError: 429",
   "workday:spgi.wd5/SPGI_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
+  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:broadridge.wd5/Careers": "HTTPError: 429",
   "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
+  "workday:cardinalhealth.wd1/EXT": "HTTPError: 429",
   "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
   "workday:jda.wd5/JDA_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
+  "workday:wk.wd3/External": "HTTPError: 429",
   "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
   "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
   "workday:allegion.wd5/careers": "skipped: Workday's turn comes in a later run",
@@ -75,6 +79,25 @@
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/backend-developer-496816498",
+   "company": "Bjak",
+   "title": "Backend Developer",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498?utm_source=api",
+   "posted": "2026-12-04T03:03:47+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498",
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T10:00:25+00:00",
+   "new": true
+  },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
    "company": "G2i Inc.",
@@ -94,7 +117,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
@@ -115,7 +138,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation",
@@ -136,7 +159,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
@@ -157,7 +180,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation",
@@ -178,7 +201,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
@@ -199,7 +222,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
@@ -220,7 +243,7 @@
    "fit": 6,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
@@ -241,7 +264,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation",
@@ -262,7 +285,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
@@ -283,7 +306,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-physics-ai-task-creation",
@@ -304,7 +327,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
@@ -325,7 +348,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
@@ -346,7 +369,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
@@ -367,7 +390,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
@@ -388,7 +411,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:gp-strategies-corporation/jobs/application-integration-developer",
@@ -415,7 +438,7 @@
     "azure"
    ],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-developer-remote",
@@ -441,7 +464,7 @@
     "azure"
    ],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:philips.wd3/jobs-and-careers:597228-1",
@@ -461,7 +484,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:philips.wd3/jobs-and-careers:597227",
@@ -481,7 +504,7 @@
    "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:vertex-inc/jobs/ai-security-engineer-information-security",
@@ -502,7 +525,7 @@
     "python"
    ],
    "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:citi.wd5/2:261010601",
@@ -3688,7 +3711,7 @@
    "title": "Senior Lead AI Solutions Engineer (12+ years)",
    "location": "2 Locations; India",
    "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/IND-PUNE-FL7/AI-and-Automation-Engineer--Lead_JR0310817",
-   "posted": "2026-12-22",
+   "posted": "2026-12-21",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -5070,7 +5093,7 @@
    "title": "ETL Lead Developer\u00a0(6-10 Years) \u2013 Pune",
    "location": "IND PUNE FL7; India",
    "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -5090,7 +5113,7 @@
    "title": "Lansa Developer",
    "location": "IND BNGL FL2-3 TWR 3; India",
    "url": "https://fis.wd5.myworkdayjobs.com/SearchJobs/job/IND-BNGL-FL2-3-TWR-3/Lansa-Developer_JR0311785",
-   "posted": "2026-12-19",
+   "posted": "2026-12-18",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -8782,7 +8805,7 @@
    "title": "Software Engineer Level 2",
    "location": "Bengaluru, India",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Software-Engineer-Level-2_JR104311-1",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -8802,7 +8825,7 @@
    "title": "Software Engineer Level 2",
    "location": "Bengaluru, India",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Software-Engineer-Level-2_JR104310",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -26028,7 +26051,7 @@
    "title": "Lead Member of Technical Staff- Full Stack",
    "location": "Bangalore - Whitefield India",
    "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Lead-Member-of-Technical-Staff--Full-Stack_R15746",
-   "posted": "2026-12-12",
+   "posted": "2026-12-11",
    "updated": null,
    "source": "workday",
    "experience": null,
@@ -26068,7 +26091,7 @@
    "title": "Senior Member of Technical Staff- Back End",
    "location": "Bangalore - Whitefield India",
    "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Bangalore---Whitefield-India/Senior-Member-of-Technical-Staff--Back-End_R15749",
-   "posted": "2026-12-17",
+   "posted": "2026-12-16",
    "updated": null,
    "source": "workday",
    "experience": null,
