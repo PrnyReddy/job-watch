@@ -1,75 +1,249 @@
 {
- "generated_at": "2026-12-25T12:00:26+00:00",
+ "generated_at": "2026-12-25T13:00:29+00:00",
  "stats": {
   "boards": 258,
-  "boards_ok": 201,
-  "boards_failed": 57,
+  "boards_ok": 189,
+  "boards_failed": 69,
   "boards_seeded": 0,
-  "jobs_seen": 26830,
-  "matches": 1320,
-  "new_matches": 10,
-  "jobs_in_locations": 10022
+  "jobs_seen": 25976,
+  "matches": 1312,
+  "new_matches": 7,
+  "jobs_in_locations": 10020
  },
  "failed": {
-  "workday:adobe.wd5/external_experienced": "skipped: Workday's turn comes in a later run",
-  "workday:analogdevices.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:athenahealth.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:autodesk.wd1/Ext": "skipped: Workday's turn comes in a later run",
-  "workday:cadence.wd1/External_Careers": "skipped: Workday's turn comes in a later run",
+  "workday:adobe.wd5/external_experienced": "skipped: Workday rate limit or time budget reached this run",
+  "workday:analogdevices.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:athenahealth.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:autodesk.wd1/Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:blackrock.wd1/BlackRock_Professional": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadcom.wd1/External_Career": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cadence.wd1/External_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ciena.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cisco.wd5/Cisco_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:citi.wd5/2": "skipped: Workday rate limit or time budget reached this run",
   "greenhouse:coursera": "HTTPError: 404",
-  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday's turn comes in a later run",
-  "workday:db.wd3/DBWebsite": "skipped: Workday's turn comes in a later run",
-  "workday:equinix.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:expedia.wd108/search": "skipped: Workday's turn comes in a later run",
-  "workday:ffive.wd5/f5jobs": "skipped: Workday's turn comes in a later run",
-  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:hpe.wd5/Jobsathpe": "skipped: Workday's turn comes in a later run",
-  "workday:intel.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday's turn comes in a later run",
-  "workday:medtronic.wd1/MedtronicCareers": "HTTPError: 429",
-  "workday:motorolasolutions.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday's turn comes in a later run",
-  "workday:nike.wd1/nke": "skipped: Workday's turn comes in a later run",
-  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "skipped: Workday's turn comes in a later run",
-  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday's turn comes in a later run",
-  "workday:philips.wd3/jobs-and-careers": "skipped: Workday's turn comes in a later run",
-  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:redhat.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:salesforce.wd12/External_Career_Site": "skipped: Workday's turn comes in a later run",
-  "workday:sprinklr.wd1/careers": "skipped: Workday's turn comes in a later run",
-  "workday:statestreet.wd1/Global": "skipped: Workday's turn comes in a later run",
-  "workday:target.wd5/targetcareers": "skipped: Workday's turn comes in a later run",
-  "workday:visa.wd5/Visa": "skipped: Workday's turn comes in a later run",
-  "workday:workday.wd5/Workday": "skipped: Workday's turn comes in a later run",
-  "workday:zebra.wd501/Zebra_careers": "skipped: Workday's turn comes in a later run",
-  "workday:postman.wd108/careers": "skipped: Workday's turn comes in a later run",
-  "workday:walmart.wd504/WalmartExternal": "skipped: Workday's turn comes in a later run",
-  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday's turn comes in a later run",
-  "workday:ms.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday's turn comes in a later run",
-  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday's turn comes in a later run",
-  "workday:amgen.wd1/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:amat.wd1/External": "skipped: Workday's turn comes in a later run",
-  "workday:chevron.wd5/jobs": "skipped: Workday's turn comes in a later run",
-  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday's turn comes in a later run",
-  "workday:bristolmyerssquibb.wd5/BMS": "skipped: Workday's turn comes in a later run",
-  "workday:cat.wd5/CaterpillarCareers": "skipped: Workday's turn comes in a later run",
-  "workday:fiserv.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday's turn comes in a later run",
-  "workday:gartner.wd5/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:broadridge.wd5/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:fis.wd5/SearchJobs": "skipped: Workday's turn comes in a later run",
-  "workday:equifax.wd5/External": "skipped: Workday's turn comes in a later run",
-  "workday:cardinalhealth.wd1/EXT": "skipped: Workday's turn comes in a later run",
-  "workday:lseg.wd3/Careers": "skipped: Workday's turn comes in a later run",
-  "workday:wk.wd3/External": "skipped: Workday's turn comes in a later run",
-  "workday:ncr.wd1/ext_apac": "skipped: Workday's turn comes in a later run",
-  "workday:bentleysystems.wd5/bentley": "skipped: Workday's turn comes in a later run",
-  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday's turn comes in a later run",
+  "workday:crowdstrike.wd5/crowdstrikecareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:db.wd3/DBWebsite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equinix.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:expedia.wd108/search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ffive.wd5/f5jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hp.wd5/ExternalCareerSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:hpe.wd5/Jobsathpe": "skipped: Workday rate limit or time budget reached this run",
+  "workday:intel.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:kla.wd1/Search": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lowes.wd5/LWS_External_CS": "skipped: Workday rate limit or time budget reached this run",
+  "workday:marvell.wd1/MarvellCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:mastercard.wd1/CorporateCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:medtronic.wd1/MedtronicCareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:micron.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:motorolasolutions.wd5/Careers": "HTTPError: 429",
+  "workday:nasdaq.wd1/Global_External_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nike.wd1/nke": "skipped: Workday rate limit or time budget reached this run",
+  "workday:nvidia.wd5/NVIDIAExternalCareerSite": "HTTPError: 429",
+  "workday:paloaltonetworks.wd5/panwexternalcareers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:paypal.wd1/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:philips.wd3/jobs-and-careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:pwc.wd3/Global_Experienced_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:redhat.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:sprinklr.wd1/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:statestreet.wd1/Global": "skipped: Workday rate limit or time budget reached this run",
+  "workday:target.wd5/targetcareers": "HTTPError: 429",
+  "workday:thomsonreuters.wd5/External_Career_Site": "skipped: Workday rate limit or time budget reached this run",
+  "workday:visa.wd5/Visa": "skipped: Workday rate limit or time budget reached this run",
+  "workday:workday.wd5/Workday": "skipped: Workday rate limit or time budget reached this run",
+  "workday:zebra.wd501/Zebra_careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:postman.wd108/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:walmart.wd504/WalmartExternal": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wf.wd1/WellsFargoJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ms.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lbg.wd3/Lloyds_Technology_Centre": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lplfinancial.wd1/India_Ext": "skipped: Workday rate limit or time budget reached this run",
+  "workday:amat.wd1/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:chevron.wd5/jobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:novartis.wd3/Novartis_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bristolmyerssquibb.wd5/BMS": "HTTPError: 429",
+  "workday:cat.wd5/CaterpillarCareers": "HTTPError: 429",
+  "workday:fiserv.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gehc.wd5/GEHC_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gevernova.wd5/Vernova_ExternalSite": "skipped: Workday rate limit or time budget reached this run",
+  "workday:spgi.wd5/SPGI_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:gartner.wd5/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:broadridge.wd5/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:fis.wd5/SearchJobs": "skipped: Workday rate limit or time budget reached this run",
+  "workday:equifax.wd5/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:cardinalhealth.wd1/EXT": "skipped: Workday rate limit or time budget reached this run",
+  "workday:lseg.wd3/Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:jda.wd5/JDA_Careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:wk.wd3/External": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ncr.wd1/ext_apac": "skipped: Workday rate limit or time budget reached this run",
+  "workday:bentleysystems.wd5/bentley": "HTTPError: 429",
+  "workday:allegion.wd5/careers": "skipped: Workday rate limit or time budget reached this run",
+  "workday:ghr.wd1/lateral-ba_continuum": "skipped: Workday rate limit or time budget reached this run",
   "ashby:cursor": "HTTPError: 404"
  },
  "matches": [
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:aarvexa/jobs/backend-developer",
+   "company": "Aarvexa",
+   "title": "Backend Developer",
+   "location": "Remote; India; United States",
+   "url": "https://himalayas.app/companies/aarvexa/jobs/backend-developer?utm_source=api",
+   "posted": "2026-12-05T19:27:17+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": "3+ years",
+   "via": "https://himalayas.app/companies/aarvexa/jobs/backend-developer",
+   "level": "Mid",
+   "remote": true,
+   "places": [],
+   "fit": 9,
+   "skills": [
+    "typescript",
+    "node.js",
+    "next.js",
+    "postgresql"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242",
+   "company": "Bjak",
+   "title": "Applied AI Engineer - AI Finance Agent",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242?utm_source=api",
+   "posted": "2026-12-04T03:34:48+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242",
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 8,
+   "skills": [
+    "python",
+    "rag"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/backend-developer-496816498",
+   "company": "Bjak",
+   "title": "Backend Developer",
+   "location": "Remote; India",
+   "url": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498?utm_source=api",
+   "posted": "2026-12-04T03:03:47+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/bjak/jobs/backend-developer-496816498",
+   "level": "Not stated",
+   "remote": true,
+   "places": [],
+   "fit": 3,
+   "skills": [],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:ge-vernova/jobs/software-architect",
+   "company": "GE Vernova",
+   "title": "Software Architect",
+   "location": "Remote; India and 3 other countries",
+   "url": "https://himalayas.app/companies/ge-vernova/jobs/software-architect?utm_source=api",
+   "posted": "2026-12-12T15:50:29+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/ge-vernova/jobs/software-architect",
+   "level": "Lead+",
+   "remote": true,
+   "places": [],
+   "fit": 0,
+   "skills": [
+    "python",
+    "node.js"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289",
+   "company": "Spotter Labs",
+   "title": "Remote FullStack Engineer \u2013 React + Django \u2013 AI Systems",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289?utm_source=api",
+   "posted": "2026-12-03T01:21:42+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289",
+   "level": "Not stated",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 11,
+   "skills": [
+    "python",
+    "react",
+    "redis",
+    "docker",
+    "kubernetes"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation",
+   "company": "Turing",
+   "title": "Senior Software Engineer \u2013 Ruby (LLM Evaluation & Repository Validation)",
+   "location": "Remote; India and 8 other countries",
+   "url": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation?utm_source=api",
+   "posted": "2026-12-04T22:00:21+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": "3+ years",
+   "via": "https://himalayas.app/companies/turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation",
+   "level": "Senior",
+   "remote": true,
+   "places": [],
+   "fit": 6,
+   "skills": [
+    "docker"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
+  {
+   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
+   "company": "Xperteez Technology",
+   "title": "Sr. Full-Stack Software Engineer, Remote- Contract",
+   "location": "Remote; Worldwide",
+   "url": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902?utm_source=api",
+   "posted": "2026-12-05T01:51:55+00:00",
+   "updated": null,
+   "source": "himalayas",
+   "experience": null,
+   "via": "https://himalayas.app/companies/xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
+   "level": "Senior",
+   "remote": true,
+   "places": [
+    "Worldwide"
+   ],
+   "fit": 6,
+   "skills": [
+    "python",
+    "typescript",
+    "javascript",
+    "node.js",
+    "react"
+   ],
+   "first_seen": "2026-12-25T13:00:29+00:00",
+   "new": true
+  },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2034303",
    "company": "Cisco",
@@ -89,7 +263,7 @@
     "aws"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030683-1",
@@ -111,7 +285,7 @@
     "python"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2034337",
@@ -133,7 +307,7 @@
     "aws"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2015029",
@@ -153,7 +327,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2034672-1",
@@ -173,7 +347,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2030616-1",
@@ -193,7 +367,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2034667-1",
@@ -213,7 +387,7 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2026953",
@@ -235,7 +409,7 @@
     "python"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029280-1",
@@ -258,7 +432,7 @@
     "rag"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
+   "new": false
   },
   {
    "id": "workday:cisco.wd5/Cisco_Careers:2029278-1",
@@ -280,132 +454,6 @@
     "python"
    ],
    "first_seen": "2026-12-25T12:00:26+00:00",
-   "new": true
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Aerospace (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T01:51:21+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Bioinformatics (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T03:10:05+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T00:41:02+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T03:12:55+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Electronic Design Automation (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T01:30:43+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T00:45:41+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
    "new": false
   },
   {
@@ -425,27 +473,6 @@
     "Worldwide"
    ],
    "fit": 6,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Medical Devices (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T03:17:32+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
    "skills": [],
    "first_seen": "2026-12-25T09:00:36+00:00",
    "new": false
@@ -493,48 +520,6 @@
    "new": false
   },
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-physics-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Physics (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T02:53:50+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Quantum Computing (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T03:01:18+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
    "company": "G2i Inc.",
    "title": "Software Engineer, Robotics and Manufacturing (AI Task Creation)",
@@ -545,48 +530,6 @@
    "source": "himalayas",
    "experience": null,
    "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T01:31:06+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
-   "level": "Not stated",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 3,
-   "skills": [],
-   "first_seen": "2026-12-25T09:00:36+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
-   "company": "G2i Inc.",
-   "title": "Software Engineer, Weather and Climate (AI Task Creation)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation?utm_source=api",
-   "posted": "2026-12-25T01:00:39+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
    "level": "Not stated",
    "remote": true,
    "places": [
@@ -2022,33 +1965,6 @@
    "new": false
   },
   {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/full-stack-developer-3177419367",
-   "company": "micro1",
-   "title": "Full Stack Developer",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api",
-   "posted": "2026-12-22T05:20:14+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": "1+ years",
-   "via": "https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367",
-   "level": "Entry",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 10,
-   "skills": [
-    "python",
-    "typescript",
-    "javascript",
-    "node.js",
-    "react"
-   ],
-   "first_seen": "2026-12-24T01:00:26+00:00",
-   "new": false
-  },
-  {
    "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/software-engineer-web-marketing-4311641571",
    "company": "micro1",
    "title": "Software Engineer, Web & Marketing",
@@ -2327,31 +2243,6 @@
    "fit": 6,
    "skills": [
     "docker"
-   ],
-   "first_seen": "2026-12-24T01:00:26+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:vcluster-labs/jobs/senior-software-engineer-backend-7744902482",
-   "company": "vCluster Labs",
-   "title": "Senior Software Engineer (Backend)",
-   "location": "Remote; Worldwide",
-   "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482?utm_source=api",
-   "posted": "2026-12-16T03:32:16+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482",
-   "level": "Senior",
-   "remote": true,
-   "places": [
-    "Worldwide"
-   ],
-   "fit": 4,
-   "skills": [
-    "node.js",
-    "openai",
-    "kubernetes"
    ],
    "first_seen": "2026-12-24T01:00:26+00:00",
    "new": false
@@ -8039,54 +7930,6 @@
    "fit": 0,
    "skills": [],
    "first_seen": "2026-12-17T01:28:29+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:highscale/jobs/software-engineer-9134741014",
-   "company": "HIGHSCALE",
-   "title": "Software Engineer",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/highscale/jobs/software-engineer-9134741014?utm_source=api",
-   "posted": "2026-12-16T18:09:07+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": "2-3 years",
-   "via": "https://himalayas.app/companies/highscale/jobs/software-engineer-9134741014",
-   "level": "Mid",
-   "remote": true,
-   "places": [],
-   "fit": 5,
-   "skills": [
-    "python",
-    "typescript",
-    "javascript"
-   ],
-   "first_seen": "2026-12-17T01:00:28+00:00",
-   "new": false
-  },
-  {
-   "id": "himalayas:machine learning, AI engineer, LLM, backend, full stack:ubq-group/jobs/python-finance-developer-100-remote-7779478351",
-   "company": "UBQ Group",
-   "title": "Python Finance Developer (100% Remote)",
-   "location": "Remote; India",
-   "url": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-7779478351?utm_source=api",
-   "posted": "2026-12-16T20:51:07+00:00",
-   "updated": null,
-   "source": "himalayas",
-   "experience": null,
-   "via": "https://himalayas.app/companies/ubq-group/jobs/python-finance-developer-100-remote-7779478351",
-   "level": "Not stated",
-   "remote": true,
-   "places": [],
-   "fit": 8,
-   "skills": [
-    "python",
-    "typescript",
-    "fastapi",
-    "react",
-    "redis"
-   ],
-   "first_seen": "2026-12-17T01:00:28+00:00",
    "new": false
   },
   {
