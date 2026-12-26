@@ -6690,6 +6690,7 @@
   "greenhouse:anthropic:5518785008",
   "greenhouse:anthropic:5519123008",
   "greenhouse:anthropic:5519125008",
+  "greenhouse:anthropic:5519901008",
   "greenhouse:anthropic:5519906008",
   "greenhouse:anthropic:5519911008"
  ],
@@ -16714,6 +16715,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/full-stack-engineer-945107784",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:blink-charging-inc/jobs/senior-software-engineer-ai",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bpm-llp/jobs/full-stack-developer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:cai-io/jobs/devops-engineer-ai-platform-operations-integration",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:capgemini-technology-services/jobs/fbs-agile-dev-team-member-iv-optimizely-cms-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
@@ -30500,8 +30502,7 @@
   "workday:salesforce.wd12/External_Career_Site:JR372195",
   "workday:salesforce.wd12/External_Career_Site:JR372339",
   "workday:salesforce.wd12/External_Career_Site:JR372520",
-  "workday:salesforce.wd12/External_Career_Site:JR373440-1",
-  "workday:salesforce.wd12/External_Career_Site:JR373781"
+  "workday:salesforce.wd12/External_Career_Site:JR373440-1"
  ],
  "workday:spgi.wd5/SPGI_Careers": [
   "workday:spgi.wd5/SPGI_Careers:323133",
