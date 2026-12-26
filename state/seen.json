@@ -22177,7 +22177,13 @@
   "smartrecruiters:BoschGroup:744000169002129",
   "smartrecruiters:BoschGroup:744000169002269",
   "smartrecruiters:BoschGroup:744000169002499",
-  "smartrecruiters:BoschGroup:744000169002539"
+  "smartrecruiters:BoschGroup:744000169002539",
+  "smartrecruiters:BoschGroup:744000169002579",
+  "smartrecruiters:BoschGroup:744000169002659",
+  "smartrecruiters:BoschGroup:744000169002689",
+  "smartrecruiters:BoschGroup:744000169002729",
+  "smartrecruiters:BoschGroup:744000169002769",
+  "smartrecruiters:BoschGroup:744000169003099"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -24508,8 +24514,6 @@
   "telegram:gocareers:11857"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12004",
-  "telegram:itreferral_jobs:12005",
   "telegram:itreferral_jobs:12006",
   "telegram:itreferral_jobs:12009",
   "telegram:itreferral_jobs:12010",
@@ -24531,7 +24535,8 @@
   "telegram:itreferral_jobs:12042",
   "telegram:itreferral_jobs:12043",
   "telegram:itreferral_jobs:12044",
-  "telegram:itreferral_jobs:12045"
+  "telegram:itreferral_jobs:12045",
+  "telegram:itreferral_jobs:12046"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
