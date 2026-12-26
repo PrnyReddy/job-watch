@@ -16707,12 +16707,12 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aapkapainter/jobs/software-intern",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:acclaro/jobs/lead-product-manager-community-back-office",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:akamai-technologies/jobs/cloud-support-engineer-night-shift",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:alignerr/jobs/principal-python-engineer-ml-infrastructure",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:alphasense/jobs/staff-engineer-software",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aqilea/jobs/ai-driven-creative-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:arting-digital/jobs/full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ascendion/jobs/python-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:birg/jobs/ai-builder-in-residence-rthmc-contractor",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/backend-software-engineer-ai-finance-agent-630278728",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/full-stack-engineer-945107784",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:blink-charging-inc/jobs/senior-software-engineer-ai",
@@ -16779,6 +16779,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/audio-engineer-fully-remote-ai-trainer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/formal-mathematician-fully-remote-up-to-110-hr-part-time-1485007881",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/go-engineer-codebase-expert-1020904080",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/backend-engineer-6781189251",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-manager-ai-platforms",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/frontend-engineer-2112035209",
@@ -16855,7 +16856,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:wonderbotz/jobs/senior-ai-engineer-generative-ai-agentic-systems",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:xfactor-talent/jobs/automation-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-2758136902",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:xperteez-technology/jobs/sr-full-stack-software-engineer-remote-contract-4000701241"
  ],
  "keka:10decoders": [
@@ -22127,7 +22127,6 @@
   "smartrecruiters:BoschGroup:744000168869530",
   "smartrecruiters:BoschGroup:744000168870409",
   "smartrecruiters:BoschGroup:744000168872549",
-  "smartrecruiters:BoschGroup:744000168874059",
   "smartrecruiters:BoschGroup:744000168875129",
   "smartrecruiters:BoschGroup:744000168876720",
   "smartrecruiters:BoschGroup:744000168889779",
@@ -24590,7 +24589,8 @@
   "telegram:itreferral_jobs:12031",
   "telegram:itreferral_jobs:12032",
   "telegram:itreferral_jobs:12036",
-  "telegram:itreferral_jobs:12037"
+  "telegram:itreferral_jobs:12037",
+  "telegram:itreferral_jobs:12038"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
