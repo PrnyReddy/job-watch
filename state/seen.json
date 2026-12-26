@@ -6303,7 +6303,6 @@
   "greenhouse:anthropic:5444778008",
   "greenhouse:anthropic:5445316008",
   "greenhouse:anthropic:5445410008",
-  "greenhouse:anthropic:5445577008",
   "greenhouse:anthropic:5445625008",
   "greenhouse:anthropic:5445806008",
   "greenhouse:anthropic:5445989008",
@@ -6692,7 +6691,8 @@
   "greenhouse:anthropic:5518785008",
   "greenhouse:anthropic:5519123008",
   "greenhouse:anthropic:5519125008",
-  "greenhouse:anthropic:5519906008"
+  "greenhouse:anthropic:5519906008",
+  "greenhouse:anthropic:5519911008"
  ],
  "greenhouse:aptoslabs": [
   "greenhouse:aptoslabs:4645494005",
@@ -14559,6 +14559,7 @@
   "greenhouse:samsara:8433718",
   "greenhouse:samsara:8435201",
   "greenhouse:samsara:8435457",
+  "greenhouse:samsara:8438511",
   "greenhouse:samsara:8438515",
   "greenhouse:samsara:8439071",
   "greenhouse:samsara:8439397",
@@ -15765,6 +15766,7 @@
   "greenhouse:toast:8431257",
   "greenhouse:toast:8433664",
   "greenhouse:toast:8433816",
+  "greenhouse:toast:8433890",
   "greenhouse:toast:8437988",
   "greenhouse:toast:8438510",
   "greenhouse:toast:8438700",
@@ -16702,7 +16704,6 @@
  "himalayas:machine learning, AI engineer, LLM, backend, full stack": [
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aapkapainter/jobs/software-intern",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:acclaro/jobs/lead-product-manager-community-back-office",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:akamai-technologies/jobs/cloud-support-engineer-night-shift",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:alphasense/jobs/staff-engineer-software",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aqilea/jobs/ai-driven-creative-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:arting-digital/jobs/full-stack-engineer",
