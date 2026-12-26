@@ -6691,7 +6691,8 @@
   "greenhouse:anthropic:5518026008",
   "greenhouse:anthropic:5518785008",
   "greenhouse:anthropic:5519123008",
-  "greenhouse:anthropic:5519125008"
+  "greenhouse:anthropic:5519125008",
+  "greenhouse:anthropic:5519906008"
  ],
  "greenhouse:aptoslabs": [
   "greenhouse:aptoslabs:4645494005",
@@ -28347,6 +28348,7 @@
   "workday:hpe.wd5/Jobsathpe:1215261-2",
   "workday:hpe.wd5/Jobsathpe:1215298-2",
   "workday:hpe.wd5/Jobsathpe:1215521-2",
+  "workday:hpe.wd5/Jobsathpe:1215608-1",
   "workday:hpe.wd5/Jobsathpe:1215672-2",
   "workday:hpe.wd5/Jobsathpe:1215738-3",
   "workday:hpe.wd5/Jobsathpe:1215796-3",
@@ -30861,7 +30863,6 @@
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204719",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204760",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ204786-1",
-  "workday:thomsonreuters.wd5/External_Career_Site:JREQ205076",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ205729",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ205749",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206221-1",
@@ -30869,8 +30870,6 @@
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206424",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206432",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206541",
-  "workday:thomsonreuters.wd5/External_Career_Site:JREQ206589",
-  "workday:thomsonreuters.wd5/External_Career_Site:JREQ206615",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206627-1",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ206731",
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ207096"
