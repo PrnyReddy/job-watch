@@ -906,6 +906,7 @@
   "ashby:clickhouse:bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd",
   "ashby:clickhouse:bb8248a9-1beb-4a80-b7ec-8f270493702d",
   "ashby:clickhouse:bb889838-df22-41da-a66c-40b070ba598b",
+  "ashby:clickhouse:bce68475-1f05-4e12-93b9-913bc16fc74d",
   "ashby:clickhouse:bdb81a3b-dd72-4785-a908-9fd394025f73",
   "ashby:clickhouse:bf41aec7-162d-4e97-bcbe-44e4febb877e",
   "ashby:clickhouse:bf739683-ec10-4a25-b891-6fb005683302",
@@ -9475,7 +9476,6 @@
   "greenhouse:databricks:8567989002",
   "greenhouse:databricks:8567993002",
   "greenhouse:databricks:8568015002",
-  "greenhouse:databricks:8568023002",
   "greenhouse:databricks:8569392002",
   "greenhouse:databricks:8569403002",
   "greenhouse:databricks:8569416002",
@@ -24538,7 +24538,6 @@
   "telegram:gocareers:11858"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12067",
   "telegram:itreferral_jobs:12068",
   "telegram:itreferral_jobs:12069",
   "telegram:itreferral_jobs:12071",
@@ -24560,7 +24559,9 @@
   "telegram:itreferral_jobs:12101",
   "telegram:itreferral_jobs:12102",
   "telegram:itreferral_jobs:12104",
-  "telegram:itreferral_jobs:12105"
+  "telegram:itreferral_jobs:12105",
+  "telegram:itreferral_jobs:12106",
+  "telegram:itreferral_jobs:12107"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
