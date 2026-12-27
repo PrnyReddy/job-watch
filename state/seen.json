@@ -16768,6 +16768,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:ge-vernova/jobs/principal-ai-ml-architect",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:genpact/jobs/sr-tech-lead-cybersecurity-4d",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations",
@@ -17487,7 +17488,13 @@
   "keka:techdome:173821",
   "keka:techdome:174624",
   "keka:techdome:174956",
-  "keka:techdome:175345"
+  "keka:techdome:175345",
+  "keka:techdome:175590",
+  "keka:techdome:175591",
+  "keka:techdome:175592",
+  "keka:techdome:175593",
+  "keka:techdome:175594",
+  "keka:techdome:175595"
  ],
  "keka:toddle": [
   "keka:toddle:100483",
@@ -22195,7 +22202,8 @@
   "smartrecruiters:BoschGroup:744000169036089",
   "smartrecruiters:BoschGroup:744000169036539",
   "smartrecruiters:BoschGroup:744000169036939",
-  "smartrecruiters:BoschGroup:744000169037209"
+  "smartrecruiters:BoschGroup:744000169037209",
+  "smartrecruiters:BoschGroup:744000169039978"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -24526,7 +24534,6 @@
   "telegram:gocareers:11858"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12046",
   "telegram:itreferral_jobs:12048",
   "telegram:itreferral_jobs:12049",
   "telegram:itreferral_jobs:12050",
@@ -24543,7 +24550,8 @@
   "telegram:itreferral_jobs:12078",
   "telegram:itreferral_jobs:12079",
   "telegram:itreferral_jobs:12080",
-  "telegram:itreferral_jobs:12085"
+  "telegram:itreferral_jobs:12085",
+  "telegram:itreferral_jobs:12086"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
