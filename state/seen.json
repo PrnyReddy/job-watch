@@ -12533,7 +12533,6 @@
   "greenhouse:nebius:5028371101",
   "greenhouse:nebius:5028951101",
   "greenhouse:nebius:5029394101",
-  "greenhouse:nebius:5029513101",
   "greenhouse:nebius:5031379101",
   "greenhouse:nebius:5031401101",
   "greenhouse:nebius:5031920101",
@@ -16733,6 +16732,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:capgemini-technology-services/jobs/fbs-data-engineer-sql-and-snowflake",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clanx/jobs/senior-ai-engineer-llm-inference-fine-tuning",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clear-demand/jobs/machine-learning-engineer-i",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:clear-demand/jobs/machine-learning-engineer-internship",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/founding-harness-engineer-1864797819",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/senior-backend-engineer-real-time-data-4937303504",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/senior-front-end-engineer",
@@ -16769,6 +16769,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:ge-vernova/jobs/principal-ai-ml-architect",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:genpact/jobs/sr-tech-lead-cybersecurity-4d",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/senior-software-engineer-ai-engineering-agent-foundations",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations",
@@ -16852,7 +16853,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/staff-full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tether-operations-limited/jobs/ai-researcher-100-remote-worldwide",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:trusted-media-brands/jobs/director-data-science-ai-1119236679",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/mle-bench-data-analyst",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-8368715911",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-go-llm-evaluation-repository-validation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
@@ -23534,7 +23534,9 @@
   "smartrecruiters:NielsenIQ:744000168893410",
   "smartrecruiters:NielsenIQ:744000168972459",
   "smartrecruiters:NielsenIQ:744000168972689",
-  "smartrecruiters:NielsenIQ:744000169006388"
+  "smartrecruiters:NielsenIQ:744000169006388",
+  "smartrecruiters:NielsenIQ:744000169041659",
+  "smartrecruiters:NielsenIQ:744000169041939"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001295490",
