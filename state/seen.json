@@ -5512,6 +5512,7 @@
   "greenhouse:agoda:8131828",
   "greenhouse:agoda:8131995",
   "greenhouse:agoda:8138698",
+  "greenhouse:agoda:8152509",
   "greenhouse:agoda:8163601",
   "greenhouse:agoda:8163672",
   "greenhouse:agoda:8166587",
@@ -5735,6 +5736,7 @@
   "greenhouse:agoda:8511076",
   "greenhouse:agoda:8512749",
   "greenhouse:agoda:8512768",
+  "greenhouse:agoda:8517016",
   "greenhouse:agoda:8517187"
  ],
  "greenhouse:airbnb": [
@@ -6802,7 +6804,6 @@
   "greenhouse:binance:5018617101",
   "greenhouse:binance:5020282101",
   "greenhouse:binance:5020833101",
-  "greenhouse:binance:5020869101",
   "greenhouse:binance:5021408101",
   "greenhouse:binance:5024711101",
   "greenhouse:binance:5025499101",
@@ -16649,7 +16650,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clear-demand/jobs/machine-learning-engineer-internship",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/founding-harness-engineer-1864797819",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/senior-backend-engineer-real-time-data-4937303504",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:delta-exchange/jobs/ai-evaluation-engineer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/senior-front-end-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-automation-qa-js-engineer-9891671766",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-net-engineer-6232718441",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:drivetrain/jobs/backend-engineer-9364134758",
@@ -16683,6 +16684,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ge-vernova/jobs/principal-ai-ml-architect",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:genpact/jobs/sr-tech-lead-cybersecurity-4d",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gitlab-com/jobs/staff-software-engineer-ai-engineering-agent-foundations",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:gp-strategies-corporation/jobs/application-integration-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:highlevel/jobs/lead-backend-engineer-platform-data",
@@ -16707,12 +16709,12 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mercor/jobs/formal-mathematician-fully-remote-up-to-110-hr-part-time-1485007881",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-manager-ai-platforms",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-phd-8439892366",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/software-engineer-web-marketing-4311641571",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mirantis/jobs/senior-software-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/amazon-connect-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/google-dialogflow-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:momentus-technologies-group/jobs/ai-applications-engineer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:motive-com/jobs/research-development-engineer-qa",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:motu-novu-llc/jobs/php-developer-flex-time-global",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:netomi/jobs/sde-ii-backend",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:nextgen-healthcare/jobs/engineer-ii-governance-risk-compliance",
@@ -16762,10 +16764,13 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/staff-full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tether-operations-limited/jobs/ai-researcher-100-remote-worldwide",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:tilt-com/jobs/senior-backend-engineer-apac",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:trusted-media-brands/jobs/director-data-science-ai-1119236679",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/mle-bench-data-analyst",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-8368715911",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-go-llm-evaluation-repository-validation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-ruby-llm-evaluation-repository-validation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-rust-llm-evaluation-repository-validation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ubq-group/jobs/python-finance-developer-100-remote-7779478351",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:unison-group/jobs/senior-java-backend-engineer",
@@ -16782,8 +16787,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:volga-partners/jobs/ai-language-specialist-hindi-l2-expertise",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:walmart-com/jobs/ind-distinguished-data-scientist",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:wonderbotz/jobs/senior-ai-engineer-generative-ai-agentic-systems",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:xfactor-talent/jobs/automation-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:yestonite-ltd/jobs/backend-developer"
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:xfactor-talent/jobs/automation-engineer"
  ],
  "keka:10decoders": [
   "keka:10decoders:122793",
@@ -21977,12 +21981,17 @@
   "smartrecruiters:BoschGroup:744000169184819",
   "smartrecruiters:BoschGroup:744000169184949",
   "smartrecruiters:BoschGroup:744000169185109",
-  "smartrecruiters:BoschGroup:744000169185259",
   "smartrecruiters:BoschGroup:744000169185299",
   "smartrecruiters:BoschGroup:744000169185429",
   "smartrecruiters:BoschGroup:744000169185500",
   "smartrecruiters:BoschGroup:744000169185699",
-  "smartrecruiters:BoschGroup:744000169185739"
+  "smartrecruiters:BoschGroup:744000169185739",
+  "smartrecruiters:BoschGroup:744000169186319",
+  "smartrecruiters:BoschGroup:744000169186649",
+  "smartrecruiters:BoschGroup:744000169186769",
+  "smartrecruiters:BoschGroup:744000169186829",
+  "smartrecruiters:BoschGroup:744000169186879",
+  "smartrecruiters:BoschGroup:744000169187119"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -22632,7 +22641,6 @@
   "smartrecruiters:Grab:744000159307554",
   "smartrecruiters:Grab:744000159308659",
   "smartrecruiters:Grab:744000159533505",
-  "smartrecruiters:Grab:744000159539640",
   "smartrecruiters:Grab:744000159541509",
   "smartrecruiters:Grab:744000159547850",
   "smartrecruiters:Grab:744000159551589",
@@ -22785,7 +22793,6 @@
   "smartrecruiters:Grab:744000166448634",
   "smartrecruiters:Grab:744000166574449",
   "smartrecruiters:Grab:744000166574469",
-  "smartrecruiters:Grab:744000166575899",
   "smartrecruiters:Grab:744000166577229",
   "smartrecruiters:Grab:744000166579809",
   "smartrecruiters:Grab:744000166587029",
@@ -22881,7 +22888,8 @@
   "smartrecruiters:Grab:744000169075029",
   "smartrecruiters:Grab:744000169078709",
   "smartrecruiters:Grab:744000169095999",
-  "smartrecruiters:Grab:744000169099519"
+  "smartrecruiters:Grab:744000169099519",
+  "smartrecruiters:Grab:744000169186719"
  ],
  "smartrecruiters:NielsenIQ": [
   "smartrecruiters:NielsenIQ:744000031767145",
@@ -24271,7 +24279,6 @@
   "telegram:getjobss:8472"
  ],
  "telegram:gocareers": [
-  "telegram:gocareers:11819",
   "telegram:gocareers:11820",
   "telegram:gocareers:11821",
   "telegram:gocareers:11822",
@@ -24308,13 +24315,10 @@
   "telegram:gocareers:11854",
   "telegram:gocareers:11856",
   "telegram:gocareers:11857",
-  "telegram:gocareers:11858"
+  "telegram:gocareers:11858",
+  "telegram:gocareers:11859"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12105",
-  "telegram:itreferral_jobs:12106",
-  "telegram:itreferral_jobs:12107",
-  "telegram:itreferral_jobs:12108",
   "telegram:itreferral_jobs:12113",
   "telegram:itreferral_jobs:12115",
   "telegram:itreferral_jobs:12116",
@@ -24331,7 +24335,10 @@
   "telegram:itreferral_jobs:12136",
   "telegram:itreferral_jobs:12137",
   "telegram:itreferral_jobs:12142",
-  "telegram:itreferral_jobs:12143"
+  "telegram:itreferral_jobs:12143",
+  "telegram:itreferral_jobs:12145",
+  "telegram:itreferral_jobs:12146",
+  "telegram:itreferral_jobs:12150"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
