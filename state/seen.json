@@ -9218,7 +9218,8 @@
   "greenhouse:coreweave:4738244006",
   "greenhouse:coreweave:4738259006",
   "greenhouse:coreweave:4738274006",
-  "greenhouse:coreweave:4738421006"
+  "greenhouse:coreweave:4738421006",
+  "greenhouse:coreweave:4739065006"
  ],
  "greenhouse:coursera": [
   "greenhouse:coursera:6265584004",
@@ -10089,6 +10090,7 @@
   "greenhouse:datadog:8184643",
   "greenhouse:datadog:8185903",
   "greenhouse:datadog:8197674",
+  "greenhouse:datadog:8200728",
   "greenhouse:datadog:8203657",
   "greenhouse:datadog:8203733",
   "greenhouse:datadog:8204554",
@@ -16618,6 +16620,7 @@
  ],
  "himalayas:machine learning, AI engineer, LLM, backend, full stack": [
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aapkapainter/jobs/software-intern",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:acclaro/jobs/ai-infrastructure-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:acclaro/jobs/lead-product-manager-community-back-office",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:aqilea/jobs/ai-driven-creative-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:arting-digital/jobs/full-stack-engineer",
@@ -16637,7 +16640,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clear-demand/jobs/machine-learning-engineer-internship",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/founding-harness-engineer-1864797819",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:clera/jobs/senior-backend-engineer-real-time-data-4937303504",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:delta-exchange/jobs/ai-evaluation-engineer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:concentrix/jobs/professional-i-wfm-planning-scheduling",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-automation-qa-js-engineer-9891671766",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-net-engineer-6232718441",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:drivetrain/jobs/backend-engineer-9364134758",
@@ -16751,6 +16754,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:tether-operations-limited/jobs/ai-researcher-100-remote-worldwide",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:trusted-media-brands/jobs/director-data-science-ai-1119236679",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/mle-bench-data-analyst",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-c-llm-evaluation-repository-validation-8368715911",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-go-llm-evaluation-repository-validation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:turing/jobs/senior-software-engineer-python-llm-evaluation-repository-validation",
@@ -17887,6 +17891,7 @@
   "lever:paytm:37c37776-1133-44b8-b72d-333bb57fb12b",
   "lever:paytm:389676ee-f74c-45f6-8843-991135faf8a5",
   "lever:paytm:3b8bca27-382f-4750-8dee-fa79f1d0a9c6",
+  "lever:paytm:3bdc952b-d9f0-4083-a85d-ddddc3220143",
   "lever:paytm:3ec44647-5b8d-449a-8f53-1034ae720fee",
   "lever:paytm:405b278f-a8f4-4b73-91ad-465da86466db",
   "lever:paytm:41fc393a-8693-4640-bbf2-e72ec3afd8d4",
@@ -21986,7 +21991,11 @@
   "smartrecruiters:BoschGroup:744000169224109",
   "smartrecruiters:BoschGroup:744000169224165",
   "smartrecruiters:BoschGroup:744000169225109",
-  "smartrecruiters:BoschGroup:744000169225739"
+  "smartrecruiters:BoschGroup:744000169225739",
+  "smartrecruiters:BoschGroup:744000169228390",
+  "smartrecruiters:BoschGroup:744000169228759",
+  "smartrecruiters:BoschGroup:744000169230969",
+  "smartrecruiters:BoschGroup:744000169232339"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -22147,8 +22156,6 @@
   "smartrecruiters:Experian:744000162232089",
   "smartrecruiters:Experian:744000162390570",
   "smartrecruiters:Experian:744000162490840",
-  "smartrecruiters:Experian:744000162558429",
-  "smartrecruiters:Experian:744000162561729",
   "smartrecruiters:Experian:744000162572199",
   "smartrecruiters:Experian:744000162574459",
   "smartrecruiters:Experian:744000162574591",
@@ -22357,7 +22364,8 @@
   "smartrecruiters:Experian:744000169108349",
   "smartrecruiters:Experian:744000169108599",
   "smartrecruiters:Experian:744000169188009",
-  "smartrecruiters:Experian:744000169196989"
+  "smartrecruiters:Experian:744000169196989",
+  "smartrecruiters:Experian:744000169231639"
  ],
  "smartrecruiters:Freshworks": [
   "smartrecruiters:Freshworks:744000121531857",
@@ -23311,8 +23319,8 @@
   "smartrecruiters:NielsenIQ:744000169211499",
   "smartrecruiters:NielsenIQ:744000169214399",
   "smartrecruiters:NielsenIQ:744000169215859",
-  "smartrecruiters:NielsenIQ:744000169223359",
-  "smartrecruiters:NielsenIQ:744000169225755"
+  "smartrecruiters:NielsenIQ:744000169225755",
+  "smartrecruiters:NielsenIQ:744000169230264"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001295490",
@@ -23407,7 +23415,6 @@
   "smartrecruiters:Swiggy:6000000001664689",
   "smartrecruiters:Swiggy:6000000001664882",
   "smartrecruiters:Swiggy:6000000001665299",
-  "smartrecruiters:Swiggy:6000000001665564",
   "smartrecruiters:Swiggy:6000000001665639",
   "smartrecruiters:Swiggy:6000000001665749",
   "smartrecruiters:Swiggy:6000000001665759",
@@ -24308,7 +24315,6 @@
   "telegram:gocareers:11859"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12116",
   "telegram:itreferral_jobs:12121",
   "telegram:itreferral_jobs:12122",
   "telegram:itreferral_jobs:12123",
@@ -24328,7 +24334,8 @@
   "telegram:itreferral_jobs:12150",
   "telegram:itreferral_jobs:12151",
   "telegram:itreferral_jobs:12152",
-  "telegram:itreferral_jobs:12155"
+  "telegram:itreferral_jobs:12155",
+  "telegram:itreferral_jobs:12160"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -24449,6 +24456,7 @@
   "workable:weekday-1:03AA911FC0",
   "workable:weekday-1:03B5C9D7A4",
   "workable:weekday-1:03C448FA17",
+  "workable:weekday-1:045AB27A0E",
   "workable:weekday-1:04602A84B3",
   "workable:weekday-1:0473D91D4C",
   "workable:weekday-1:055F524B0E",
@@ -24617,6 +24625,7 @@
   "workable:weekday-1:3083E51460",
   "workable:weekday-1:30ED6B3AB6",
   "workable:weekday-1:3161451EA0",
+  "workable:weekday-1:3182D98035",
   "workable:weekday-1:31A7D4CDF9",
   "workable:weekday-1:31C480134E",
   "workable:weekday-1:31C9B22791",
@@ -24692,6 +24701,7 @@
   "workable:weekday-1:413DAF3744",
   "workable:weekday-1:41DCFD7759",
   "workable:weekday-1:422811B87B",
+  "workable:weekday-1:42556B245A",
   "workable:weekday-1:4299DBA31F",
   "workable:weekday-1:42B93B1389",
   "workable:weekday-1:42BA338192",
@@ -24754,6 +24764,7 @@
   "workable:weekday-1:540CAC39B1",
   "workable:weekday-1:546035180F",
   "workable:weekday-1:548037CFF4",
+  "workable:weekday-1:54A83EA12E",
   "workable:weekday-1:54AA5539D9",
   "workable:weekday-1:5509827EC9",
   "workable:weekday-1:55640143E8",
@@ -24887,7 +24898,9 @@
   "workable:weekday-1:7B5FA20EB0",
   "workable:weekday-1:7B74B2BBD8",
   "workable:weekday-1:7C24B1C7EF",
+  "workable:weekday-1:7C99F485AF",
   "workable:weekday-1:7CDF97875C",
+  "workable:weekday-1:7CED76DAEE",
   "workable:weekday-1:7ED5F45789",
   "workable:weekday-1:7EF01756CD",
   "workable:weekday-1:7F29AECCA1",
@@ -25035,6 +25048,8 @@
   "workable:weekday-1:A7D598367D",
   "workable:weekday-1:A86EF34A72",
   "workable:weekday-1:A86F6A5A92",
+  "workable:weekday-1:A8BEFDDB06",
+  "workable:weekday-1:A8D2982827",
   "workable:weekday-1:A93A7F87A1",
   "workable:weekday-1:A9A2033B92",
   "workable:weekday-1:AA0F86E3C2",
@@ -25061,6 +25076,7 @@
   "workable:weekday-1:B2C53198F7",
   "workable:weekday-1:B32F91254C",
   "workable:weekday-1:B33435F824",
+  "workable:weekday-1:B3C14F80C0",
   "workable:weekday-1:B3E2DF84A5",
   "workable:weekday-1:B46EDEC0B9",
   "workable:weekday-1:B479FCC76D",
@@ -25071,6 +25087,7 @@
   "workable:weekday-1:B5304D88DE",
   "workable:weekday-1:B5B3FF9EEA",
   "workable:weekday-1:B68508B5EA",
+  "workable:weekday-1:B6B8DA0A14",
   "workable:weekday-1:B6BFCC44C3",
   "workable:weekday-1:B6EC967A1F",
   "workable:weekday-1:B78F09D0B3",
@@ -25108,6 +25125,7 @@
   "workable:weekday-1:C0E982C82D",
   "workable:weekday-1:C15FBEF1EB",
   "workable:weekday-1:C1797BF225",
+  "workable:weekday-1:C1AB96F64D",
   "workable:weekday-1:C1D678FD70",
   "workable:weekday-1:C236303396",
   "workable:weekday-1:C2BA004808",
@@ -25158,6 +25176,7 @@
   "workable:weekday-1:D1FBD8EC3A",
   "workable:weekday-1:D25053C563",
   "workable:weekday-1:D276E439B7",
+  "workable:weekday-1:D2D6C31B2C",
   "workable:weekday-1:D316453848",
   "workable:weekday-1:D35F6508AD",
   "workable:weekday-1:D37E6B7AC9",
