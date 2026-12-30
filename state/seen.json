@@ -16577,7 +16577,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:arting-digital/jobs/full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ascendion/jobs/python-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:birg/jobs/ai-builder-in-residence-rthmc-contractor",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/applied-ai-engineer-ai-finance-agent-1838332242",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/backend-software-engineer-ai-finance-agent-630278728",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:bjak/jobs/full-stack-engineer-945107784",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:blink-charging-inc/jobs/senior-software-engineer-ai",
@@ -16595,6 +16594,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-automation-qa-js-engineer-9891671766",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:description-ciklum/jobs/senior-net-engineer-6232718441",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:drivetrain/jobs/backend-engineer-9364134758",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:drivetrain/jobs/organic-marketing",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ema/jobs/solutions-engineer-9484272383",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ensemble-health-partners/jobs/lead-scientist-artificial-intelligence-research",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:ensemble-health-partners/jobs/senior-ai-engineer",
@@ -27220,6 +27220,7 @@
  "workday:gehc.wd5/GEHC_ExternalSite": [
   "workday:gehc.wd5/GEHC_ExternalSite:R4044144-1",
   "workday:gehc.wd5/GEHC_ExternalSite:R4044405-1",
+  "workday:gehc.wd5/GEHC_ExternalSite:R4045040-1",
   "workday:gehc.wd5/GEHC_ExternalSite:R4045556",
   "workday:gehc.wd5/GEHC_ExternalSite:R4045563-1",
   "workday:gehc.wd5/GEHC_ExternalSite:R4045567-1",
@@ -29043,8 +29044,10 @@
   "workday:ms.wd5/External:PT-JR047427",
   "workday:ms.wd5/External:PT-JR047442",
   "workday:ms.wd5/External:PT-JR047448-1",
+  "workday:ms.wd5/External:PT-JR047472",
   "workday:ms.wd5/External:PT-JR047525",
   "workday:ms.wd5/External:PT-JR047780",
+  "workday:ms.wd5/External:PT-JR047825",
   "workday:ms.wd5/External:PT-JR047953"
  ],
  "workday:nasdaq.wd1/Global_External_Site": [
@@ -30583,6 +30586,7 @@
   "workday:walmart.wd504/WalmartExternal:R-2740575-1",
   "workday:walmart.wd504/WalmartExternal:R-2740674-1",
   "workday:walmart.wd504/WalmartExternal:R-2744072",
+  "workday:walmart.wd504/WalmartExternal:R-2747679",
   "workday:walmart.wd504/WalmartExternal:R-2747683",
   "workday:walmart.wd504/WalmartExternal:R-2747684",
   "workday:walmart.wd504/WalmartExternal:R-2747686",
