@@ -6704,7 +6704,6 @@
   "greenhouse:binance:5002529101",
   "greenhouse:binance:5002535101",
   "greenhouse:binance:5002539101",
-  "greenhouse:binance:5002547101",
   "greenhouse:binance:5002551101",
   "greenhouse:binance:5002555101",
   "greenhouse:binance:5002557101",
@@ -16588,7 +16587,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:hrm-info-llc/jobs/lead-software-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:jeeves/jobs/senior-backend-engineer-5457876368",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:linc-education/jobs/ai-and-decision-making-4cr-online-facilitation",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mashreq/jobs/senior-dev-engineer-back-end-mashreq-gold-plus-casa-team",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote-6230555112",
@@ -17577,7 +17575,6 @@
   "lever:hevodata:3d380ee9-dc7e-4b84-ab18-6558eafd3f45",
   "lever:hevodata:3d8a647b-44f5-4615-8623-2f9142b34602",
   "lever:hevodata:3f239b8e-6773-456a-8da2-d992b927c65c",
-  "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
   "lever:hevodata:53987105-3d28-42b1-9132-3672abcef2aa",
   "lever:hevodata:5876f95d-c1c3-4959-8321-e569120bc901",
   "lever:hevodata:5a2c854b-db50-400e-ac96-0542bf30315a",
@@ -21871,7 +21868,10 @@
   "smartrecruiters:BoschGroup:744000169489139",
   "smartrecruiters:BoschGroup:744000169489560",
   "smartrecruiters:BoschGroup:744000169490059",
-  "smartrecruiters:BoschGroup:744000169491009"
+  "smartrecruiters:BoschGroup:744000169491009",
+  "smartrecruiters:BoschGroup:744000169491639",
+  "smartrecruiters:BoschGroup:744000169491679",
+  "smartrecruiters:BoschGroup:744000169491729"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -22989,7 +22989,6 @@
   "smartrecruiters:NielsenIQ:744000166867999",
   "smartrecruiters:NielsenIQ:744000166877900",
   "smartrecruiters:NielsenIQ:744000166879569",
-  "smartrecruiters:NielsenIQ:744000166881470",
   "smartrecruiters:NielsenIQ:744000166883007",
   "smartrecruiters:NielsenIQ:744000166926550",
   "smartrecruiters:NielsenIQ:744000166965750",
@@ -23184,7 +23183,8 @@
   "smartrecruiters:NielsenIQ:744000169442769",
   "smartrecruiters:NielsenIQ:744000169446159",
   "smartrecruiters:NielsenIQ:744000169446449",
-  "smartrecruiters:NielsenIQ:744000169489189"
+  "smartrecruiters:NielsenIQ:744000169489189",
+  "smartrecruiters:NielsenIQ:744000169491359"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001295490",
@@ -23306,7 +23306,8 @@
   "smartrecruiters:Swiggy:6000000001675329",
   "smartrecruiters:Swiggy:6000000001675976",
   "smartrecruiters:Swiggy:6000000001676080",
-  "smartrecruiters:Swiggy:6000000001676111"
+  "smartrecruiters:Swiggy:6000000001676111",
+  "smartrecruiters:Swiggy:6000000001676469"
  ],
  "smartrecruiters:WesternDigital": [
   "smartrecruiters:WesternDigital:744000120610097",
@@ -23734,7 +23735,6 @@
   "smartrecruiters:Wise:744000158101614",
   "smartrecruiters:Wise:744000158104619",
   "smartrecruiters:Wise:744000158285783",
-  "smartrecruiters:Wise:744000158452079",
   "smartrecruiters:Wise:744000158567420",
   "smartrecruiters:Wise:744000158687130",
   "smartrecruiters:Wise:744000158729640",
@@ -24179,7 +24179,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12167",
   "telegram:itreferral_jobs:12168",
   "telegram:itreferral_jobs:12169",
   "telegram:itreferral_jobs:12174",
@@ -24199,7 +24198,8 @@
   "telegram:itreferral_jobs:12199",
   "telegram:itreferral_jobs:12200",
   "telegram:itreferral_jobs:12201",
-  "telegram:itreferral_jobs:12206"
+  "telegram:itreferral_jobs:12206",
+  "telegram:itreferral_jobs:12207"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -27091,6 +27091,7 @@
   "workday:gevernova.wd5/Vernova_ExternalSite:R5051396",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5053801-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5053882-2",
+  "workday:gevernova.wd5/Vernova_ExternalSite:R5054342-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054754-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054963-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054980-3",
@@ -27267,6 +27268,7 @@
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062144-1",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062211-1",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062213-3",
+  "workday:gevernova.wd5/Vernova_ExternalSite:R5062401-1",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062418-1",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062477-1",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5062502-1",
@@ -27740,7 +27742,6 @@
   "workday:intel.wd1/External:JR0290143",
   "workday:intel.wd1/External:JR0290144",
   "workday:intel.wd1/External:JR0290225",
-  "workday:intel.wd1/External:JR0290287-1",
   "workday:intel.wd1/External:JR0290322",
   "workday:intel.wd1/External:JR0290336",
   "workday:intel.wd1/External:JR0290337",
@@ -29524,7 +29525,6 @@
   "workday:salesforce.wd12/External_Career_Site:JR361950",
   "workday:salesforce.wd12/External_Career_Site:JR362083",
   "workday:salesforce.wd12/External_Career_Site:JR362399",
-  "workday:salesforce.wd12/External_Career_Site:JR363642",
   "workday:salesforce.wd12/External_Career_Site:JR364032",
   "workday:salesforce.wd12/External_Career_Site:JR366514",
   "workday:salesforce.wd12/External_Career_Site:JR367012",
@@ -29535,7 +29535,6 @@
   "workday:salesforce.wd12/External_Career_Site:JR368314",
   "workday:salesforce.wd12/External_Career_Site:JR368339",
   "workday:salesforce.wd12/External_Career_Site:JR368458",
-  "workday:salesforce.wd12/External_Career_Site:JR368509-1",
   "workday:salesforce.wd12/External_Career_Site:JR368736",
   "workday:salesforce.wd12/External_Career_Site:JR368748",
   "workday:salesforce.wd12/External_Career_Site:JR369342",
@@ -29554,7 +29553,6 @@
   "workday:salesforce.wd12/External_Career_Site:JR371842",
   "workday:salesforce.wd12/External_Career_Site:JR371843",
   "workday:salesforce.wd12/External_Career_Site:JR371844",
-  "workday:salesforce.wd12/External_Career_Site:JR372173",
   "workday:salesforce.wd12/External_Career_Site:JR372181",
   "workday:salesforce.wd12/External_Career_Site:JR372183",
   "workday:salesforce.wd12/External_Career_Site:JR372187",
@@ -29563,8 +29561,7 @@
   "workday:salesforce.wd12/External_Career_Site:JR372195",
   "workday:salesforce.wd12/External_Career_Site:JR372339",
   "workday:salesforce.wd12/External_Career_Site:JR372345-1",
-  "workday:salesforce.wd12/External_Career_Site:JR373440-1",
-  "workday:salesforce.wd12/External_Career_Site:JR373946-1"
+  "workday:salesforce.wd12/External_Career_Site:JR373440-1"
  ],
  "workday:spgi.wd5/SPGI_Careers": [
   "workday:spgi.wd5/SPGI_Careers:323133",
@@ -29846,7 +29843,6 @@
  "workday:target.wd5/targetcareers": [
   "workday:target.wd5/targetcareers:R0000374071",
   "workday:target.wd5/targetcareers:R0000429665",
-  "workday:target.wd5/targetcareers:R0000430856",
   "workday:target.wd5/targetcareers:R0000430943",
   "workday:target.wd5/targetcareers:R0000431693",
   "workday:target.wd5/targetcareers:R0000442590",
@@ -29855,14 +29851,12 @@
   "workday:target.wd5/targetcareers:R0000443600",
   "workday:target.wd5/targetcareers:R0000443708",
   "workday:target.wd5/targetcareers:R0000445474",
-  "workday:target.wd5/targetcareers:R0000447102",
   "workday:target.wd5/targetcareers:R0000447543",
   "workday:target.wd5/targetcareers:R0000448009",
   "workday:target.wd5/targetcareers:R0000448598-1",
   "workday:target.wd5/targetcareers:R0000448797",
   "workday:target.wd5/targetcareers:R0000450111",
   "workday:target.wd5/targetcareers:R0000450918",
-  "workday:target.wd5/targetcareers:R0000451877",
   "workday:target.wd5/targetcareers:R0000452216-1",
   "workday:target.wd5/targetcareers:R0000452402",
   "workday:target.wd5/targetcareers:R0000452932",
@@ -29886,7 +29880,6 @@
   "workday:target.wd5/targetcareers:R0000479716",
   "workday:target.wd5/targetcareers:R0000479724",
   "workday:target.wd5/targetcareers:R0000479728",
-  "workday:target.wd5/targetcareers:R0000480084",
   "workday:target.wd5/targetcareers:R0000480707-1",
   "workday:target.wd5/targetcareers:R0000480930",
   "workday:target.wd5/targetcareers:R0000481088",
@@ -29901,15 +29894,10 @@
   "workday:target.wd5/targetcareers:R0000482681",
   "workday:target.wd5/targetcareers:R0000483032-1",
   "workday:target.wd5/targetcareers:R0000483035",
-  "workday:target.wd5/targetcareers:R0000483229",
   "workday:target.wd5/targetcareers:R0000483231",
   "workday:target.wd5/targetcareers:R0000483462",
-  "workday:target.wd5/targetcareers:R0000483719",
   "workday:target.wd5/targetcareers:R0000483839",
-  "workday:target.wd5/targetcareers:R0000483847",
-  "workday:target.wd5/targetcareers:R0000483939",
-  "workday:target.wd5/targetcareers:R0000484175",
-  "workday:target.wd5/targetcareers:R0000484176"
+  "workday:target.wd5/targetcareers:R0000483847"
  ],
  "workday:thomsonreuters.wd5/External_Career_Site": [
   "workday:thomsonreuters.wd5/External_Career_Site:JREQ198991",
