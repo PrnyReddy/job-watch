@@ -9189,7 +9189,10 @@
   "greenhouse:coreweave:4739151006",
   "greenhouse:coreweave:4739155006",
   "greenhouse:coreweave:4739270006",
-  "greenhouse:coreweave:4739273006"
+  "greenhouse:coreweave:4739273006",
+  "greenhouse:coreweave:4739368006",
+  "greenhouse:coreweave:4739370006",
+  "greenhouse:coreweave:4739372006"
  ],
  "greenhouse:coursera": [
   "greenhouse:coursera:6265584004",
@@ -11264,7 +11267,6 @@
   "greenhouse:gitlab:8994171002",
   "greenhouse:gitlab:8995010002",
   "greenhouse:gitlab:8995056002",
-  "greenhouse:gitlab:8995165002",
   "greenhouse:gitlab:8995480002",
   "greenhouse:gitlab:8995507002",
   "greenhouse:gitlab:8995512002",
@@ -22242,7 +22244,8 @@
   "smartrecruiters:Experian:744000169231639",
   "smartrecruiters:Experian:744000169393019",
   "smartrecruiters:Experian:744000169419591",
-  "smartrecruiters:Experian:744000169533897"
+  "smartrecruiters:Experian:744000169533897",
+  "smartrecruiters:Experian:744000169535819"
  ],
  "smartrecruiters:Freshworks": [
   "smartrecruiters:Freshworks:744000121531857",
@@ -29115,7 +29118,6 @@
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-023718",
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-023833",
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024006-1",
-  "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024020",
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024331-1",
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024408-1",
   "workday:paloaltonetworks.wd5/panwexternalcareers:JR-024411-1",
@@ -29208,7 +29210,8 @@
   "workday:paypal.wd1/jobs:R0139727-1",
   "workday:paypal.wd1/jobs:R0139728",
   "workday:paypal.wd1/jobs:R0139729",
-  "workday:paypal.wd1/jobs:R0139730-1"
+  "workday:paypal.wd1/jobs:R0139730-1",
+  "workday:paypal.wd1/jobs:R0139740-1"
  ],
  "workday:philips.wd3/jobs-and-careers": [
   "workday:philips.wd3/jobs-and-careers:570606",
