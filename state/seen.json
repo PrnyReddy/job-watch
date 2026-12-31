@@ -5343,6 +5343,7 @@
   "greenhouse:adyen:8239661",
   "greenhouse:adyen:8241913",
   "greenhouse:adyen:8242353",
+  "greenhouse:adyen:8242494",
   "greenhouse:adyen:8243147",
   "greenhouse:adyen:8243156",
   "greenhouse:adyen:8245563",
@@ -7702,6 +7703,7 @@
   "greenhouse:bybit:5087991101",
   "greenhouse:bybit:5088458101",
   "greenhouse:bybit:5088468101",
+  "greenhouse:bybit:5088469101",
   "greenhouse:bybit:5088470101",
   "greenhouse:bybit:5088792101",
   "greenhouse:bybit:5090361101",
@@ -9390,7 +9392,6 @@
   "greenhouse:databricks:8510921002",
   "greenhouse:databricks:8512856002",
   "greenhouse:databricks:8514430002",
-  "greenhouse:databricks:8517065002",
   "greenhouse:databricks:8517555002",
   "greenhouse:databricks:8517577002",
   "greenhouse:databricks:8519350002",
@@ -13877,6 +13878,7 @@
   "greenhouse:rubrik:8074154",
   "greenhouse:rubrik:8074751",
   "greenhouse:rubrik:8105674",
+  "greenhouse:rubrik:8114968",
   "greenhouse:rubrik:8122039",
   "greenhouse:rubrik:8130460",
   "greenhouse:rubrik:8140013",
@@ -14013,8 +14015,10 @@
   "greenhouse:rubrik:8393244",
   "greenhouse:rubrik:8393326",
   "greenhouse:rubrik:8393528",
+  "greenhouse:rubrik:8393549",
   "greenhouse:rubrik:8393718",
   "greenhouse:rubrik:8393753",
+  "greenhouse:rubrik:8394027",
   "greenhouse:rubrik:8394140",
   "greenhouse:rubrik:8394488",
   "greenhouse:rubrik:8395135",
@@ -14082,6 +14086,7 @@
   "greenhouse:rubrik:8493923",
   "greenhouse:rubrik:8494805",
   "greenhouse:rubrik:8494817",
+  "greenhouse:rubrik:8496794",
   "greenhouse:rubrik:8498463",
   "greenhouse:rubrik:8499028",
   "greenhouse:rubrik:8500149",
@@ -14394,7 +14399,6 @@
   "greenhouse:samsara:8431404",
   "greenhouse:samsara:8433297",
   "greenhouse:samsara:8433321",
-  "greenhouse:samsara:8433469",
   "greenhouse:samsara:8433718",
   "greenhouse:samsara:8435457",
   "greenhouse:samsara:8438511",
@@ -16623,6 +16627,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/gen-ai-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/node-js-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:rezifi/jobs/react-full-stack-developer",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:rws-group/jobs/ai-data-specialist-punjabi",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:sai-group-ltd/jobs/ai-engineer-computer-vision",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:scopic/jobs/remote-machine-learning-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:smart-working/jobs/computer-vision-engineer-remote-contract-as358",
@@ -16636,7 +16641,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthesized/jobs/senior-sap-engineer-ai-integrations",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthlane-technologies-private-limited/jobs/agentic-ai-lead-architect",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:synthlane-technologies-private-limited/jobs/ai-engineer",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:syscort-mena-fzco/jobs/consultant-finance-ai-automation-analytics",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/principal-full-stack-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/senior-manager-agentforce",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:teladoc-health/jobs/staff-full-stack-engineer",
@@ -21872,7 +21876,8 @@
   "smartrecruiters:BoschGroup:744000169502179",
   "smartrecruiters:BoschGroup:744000169502229",
   "smartrecruiters:BoschGroup:744000169504403",
-  "smartrecruiters:BoschGroup:744000169518719"
+  "smartrecruiters:BoschGroup:744000169518719",
+  "smartrecruiters:BoschGroup:744000169521860"
  ],
  "smartrecruiters:Experian": [
   "smartrecruiters:Experian:744000014964005",
@@ -22842,7 +22847,6 @@
   "smartrecruiters:NielsenIQ:744000161757801",
   "smartrecruiters:NielsenIQ:744000161768721",
   "smartrecruiters:NielsenIQ:744000161774359",
-  "smartrecruiters:NielsenIQ:744000161994339",
   "smartrecruiters:NielsenIQ:744000161998109",
   "smartrecruiters:NielsenIQ:744000162101215",
   "smartrecruiters:NielsenIQ:744000162117504",
@@ -22875,7 +22879,6 @@
   "smartrecruiters:NielsenIQ:744000163422869",
   "smartrecruiters:NielsenIQ:744000163562843",
   "smartrecruiters:NielsenIQ:744000163564215",
-  "smartrecruiters:NielsenIQ:744000163601199",
   "smartrecruiters:NielsenIQ:744000163634479",
   "smartrecruiters:NielsenIQ:744000163645575",
   "smartrecruiters:NielsenIQ:744000163677749",
@@ -22954,7 +22957,6 @@
   "smartrecruiters:NielsenIQ:744000165953631",
   "smartrecruiters:NielsenIQ:744000165968949",
   "smartrecruiters:NielsenIQ:744000166020146",
-  "smartrecruiters:NielsenIQ:744000166020420",
   "smartrecruiters:NielsenIQ:744000166030974",
   "smartrecruiters:NielsenIQ:744000166048710",
   "smartrecruiters:NielsenIQ:744000166077919",
@@ -23205,7 +23207,8 @@
   "smartrecruiters:NielsenIQ:744000169518139",
   "smartrecruiters:NielsenIQ:744000169518239",
   "smartrecruiters:NielsenIQ:744000169518318",
-  "smartrecruiters:NielsenIQ:744000169518389"
+  "smartrecruiters:NielsenIQ:744000169518389",
+  "smartrecruiters:NielsenIQ:744000169521449"
  ],
  "smartrecruiters:Swiggy": [
   "smartrecruiters:Swiggy:6000000001295490",
@@ -24201,8 +24204,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12192",
-  "telegram:itreferral_jobs:12193",
   "telegram:itreferral_jobs:12198",
   "telegram:itreferral_jobs:12199",
   "telegram:itreferral_jobs:12200",
@@ -24223,7 +24224,9 @@
   "telegram:itreferral_jobs:12226",
   "telegram:itreferral_jobs:12227",
   "telegram:itreferral_jobs:12228",
-  "telegram:itreferral_jobs:12230"
+  "telegram:itreferral_jobs:12230",
+  "telegram:itreferral_jobs:12231",
+  "telegram:itreferral_jobs:12232"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
