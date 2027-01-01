@@ -873,6 +873,7 @@
   "ashby:clickhouse:a11e0267-85fb-4eaa-920b-849edbb5b625",
   "ashby:clickhouse:a2568e6c-5105-46f9-8a05-097083042696",
   "ashby:clickhouse:a3a9cebb-e3ee-4eb0-80e8-dfaca76b9948",
+  "ashby:clickhouse:a4efab7c-64d1-43d8-a194-02c5d89d2b56",
   "ashby:clickhouse:a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
   "ashby:clickhouse:a68db3e5-0ec3-472a-8597-8586f40d43a5",
   "ashby:clickhouse:a7182394-b016-4681-8e76-e71ad22cbe02",
@@ -29536,6 +29537,8 @@
   "workday:spgi.wd5/SPGI_Careers:333716-2",
   "workday:spgi.wd5/SPGI_Careers:333772-1",
   "workday:spgi.wd5/SPGI_Careers:333789-1",
+  "workday:spgi.wd5/SPGI_Careers:333846-1",
+  "workday:spgi.wd5/SPGI_Careers:333849-1",
   "workday:spgi.wd5/SPGI_Careers:333898-2"
  ],
  "workday:sprinklr.wd1/careers": [
