@@ -24114,10 +24114,6 @@
   "telegram:dot_aware:15502"
  ],
  "telegram:getjobss": [
-  "telegram:getjobss:8436",
-  "telegram:getjobss:8437",
-  "telegram:getjobss:8438",
-  "telegram:getjobss:8439",
   "telegram:getjobss:8440",
   "telegram:getjobss:8441",
   "telegram:getjobss:8442",
@@ -24153,7 +24149,11 @@
   "telegram:getjobss:8472",
   "telegram:getjobss:8473",
   "telegram:getjobss:8474",
-  "telegram:getjobss:8475"
+  "telegram:getjobss:8475",
+  "telegram:getjobss:8476",
+  "telegram:getjobss:8477",
+  "telegram:getjobss:8478",
+  "telegram:getjobss:8479"
  ],
  "telegram:gocareers": [
   "telegram:gocareers:11824",
