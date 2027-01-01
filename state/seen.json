@@ -11380,7 +11380,6 @@
   "greenhouse:gleanwork:4746908005",
   "greenhouse:gleanwork:4746915005",
   "greenhouse:gleanwork:4747393005",
-  "greenhouse:gleanwork:4747460005",
   "greenhouse:gleanwork:4749623005",
   "greenhouse:gleanwork:4753321005",
   "greenhouse:gleanwork:4753534005",
@@ -24193,10 +24192,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12212",
-  "telegram:itreferral_jobs:12214",
-  "telegram:itreferral_jobs:12215",
-  "telegram:itreferral_jobs:12217",
   "telegram:itreferral_jobs:12218",
   "telegram:itreferral_jobs:12219",
   "telegram:itreferral_jobs:12220",
@@ -24216,7 +24211,13 @@
   "telegram:itreferral_jobs:12243",
   "telegram:itreferral_jobs:12244",
   "telegram:itreferral_jobs:12249",
-  "telegram:itreferral_jobs:12250"
+  "telegram:itreferral_jobs:12250",
+  "telegram:itreferral_jobs:12251",
+  "telegram:itreferral_jobs:12252",
+  "telegram:itreferral_jobs:12253",
+  "telegram:itreferral_jobs:12254",
+  "telegram:itreferral_jobs:12255",
+  "telegram:itreferral_jobs:12257"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -28649,6 +28650,7 @@
   "workday:ms.wd5/External:PT-JR047385-1",
   "workday:ms.wd5/External:PT-JR047427",
   "workday:ms.wd5/External:PT-JR047442",
+  "workday:ms.wd5/External:PT-JR047472",
   "workday:ms.wd5/External:PT-JR047525",
   "workday:ms.wd5/External:PT-JR047780",
   "workday:ms.wd5/External:PT-JR047825",
@@ -29459,7 +29461,6 @@
   "workday:salesforce.wd12/External_Career_Site:JR368314",
   "workday:salesforce.wd12/External_Career_Site:JR368339",
   "workday:salesforce.wd12/External_Career_Site:JR368458",
-  "workday:salesforce.wd12/External_Career_Site:JR368736",
   "workday:salesforce.wd12/External_Career_Site:JR368748",
   "workday:salesforce.wd12/External_Career_Site:JR369342",
   "workday:salesforce.wd12/External_Career_Site:JR369576",
@@ -29794,7 +29795,6 @@
   "workday:target.wd5/targetcareers:R0000477032",
   "workday:target.wd5/targetcareers:R0000477452",
   "workday:target.wd5/targetcareers:R0000477714-1",
-  "workday:target.wd5/targetcareers:R0000477737",
   "workday:target.wd5/targetcareers:R0000478195",
   "workday:target.wd5/targetcareers:R0000479233",
   "workday:target.wd5/targetcareers:R0000479555-1",
