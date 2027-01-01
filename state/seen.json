@@ -6904,6 +6904,8 @@
   "greenhouse:binance:5089017101",
   "greenhouse:binance:5089811101",
   "greenhouse:binance:5089966101",
+  "greenhouse:binance:5090106101",
+  "greenhouse:binance:5090110101",
   "greenhouse:binance:5090264101"
  ],
  "greenhouse:bitgo": [
@@ -9190,7 +9192,10 @@
   "greenhouse:coreweave:4739273006",
   "greenhouse:coreweave:4739368006",
   "greenhouse:coreweave:4739370006",
-  "greenhouse:coreweave:4739372006"
+  "greenhouse:coreweave:4739372006",
+  "greenhouse:coreweave:4739489006",
+  "greenhouse:coreweave:4739516006",
+  "greenhouse:coreweave:4739530006"
  ],
  "greenhouse:coursera": [
   "greenhouse:coursera:6265584004",
@@ -14363,6 +14368,7 @@
   "greenhouse:samsara:8393592",
   "greenhouse:samsara:8393895",
   "greenhouse:samsara:8395114",
+  "greenhouse:samsara:8395384",
   "greenhouse:samsara:8396821",
   "greenhouse:samsara:8397679",
   "greenhouse:samsara:8397935",
@@ -23936,9 +23942,6 @@
   "smartrecruiters:Wise:744000169405039",
   "smartrecruiters:Wise:744000169420359",
   "smartrecruiters:Wise:744000169435929",
-  "smartrecruiters:Wise:744000169454808",
-  "smartrecruiters:Wise:744000169470509",
-  "smartrecruiters:Wise:744000169472891",
   "smartrecruiters:Wise:744000169508359"
  ],
  "smartrecruiters:unacademy": [
@@ -24192,7 +24195,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12231",
   "telegram:itreferral_jobs:12232",
   "telegram:itreferral_jobs:12236",
   "telegram:itreferral_jobs:12237",
@@ -24214,7 +24216,8 @@
   "telegram:itreferral_jobs:12265",
   "telegram:itreferral_jobs:12266",
   "telegram:itreferral_jobs:12267",
-  "telegram:itreferral_jobs:12268"
+  "telegram:itreferral_jobs:12268",
+  "telegram:itreferral_jobs:12271"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
