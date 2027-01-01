@@ -8822,7 +8822,6 @@
   "greenhouse:commvault:5496256008",
   "greenhouse:commvault:5496507008",
   "greenhouse:commvault:5497617008",
-  "greenhouse:commvault:5498768008",
   "greenhouse:commvault:5499539008",
   "greenhouse:commvault:5500336008",
   "greenhouse:commvault:5505587008",
@@ -15889,8 +15888,6 @@
   "greenhouse:turing:6266941004",
   "greenhouse:turing:6276383004",
   "greenhouse:turing:6282761004",
-  "greenhouse:turing:6299525004",
-  "greenhouse:turing:6299969004",
   "greenhouse:turing:6301629004",
   "greenhouse:turing:6301666004",
   "greenhouse:turing:6301692004",
@@ -24192,7 +24189,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12225",
   "telegram:itreferral_jobs:12226",
   "telegram:itreferral_jobs:12227",
   "telegram:itreferral_jobs:12228",
@@ -24215,7 +24211,8 @@
   "telegram:itreferral_jobs:12258",
   "telegram:itreferral_jobs:12259",
   "telegram:itreferral_jobs:12260",
-  "telegram:itreferral_jobs:12261"
+  "telegram:itreferral_jobs:12261",
+  "telegram:itreferral_jobs:12265"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -27737,8 +27734,7 @@
   "workday:intel.wd1/External:JR0290344",
   "workday:intel.wd1/External:JR0290378",
   "workday:intel.wd1/External:JR0290379",
-  "workday:intel.wd1/External:JR0290381",
-  "workday:intel.wd1/External:JR0290481-1"
+  "workday:intel.wd1/External:JR0290381"
  ],
  "workday:jda.wd5/JDA_Careers": [
   "workday:jda.wd5/JDA_Careers:254796",
