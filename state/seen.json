@@ -24192,12 +24192,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12218",
-  "telegram:itreferral_jobs:12219",
-  "telegram:itreferral_jobs:12220",
-  "telegram:itreferral_jobs:12222",
-  "telegram:itreferral_jobs:12223",
-  "telegram:itreferral_jobs:12224",
   "telegram:itreferral_jobs:12225",
   "telegram:itreferral_jobs:12226",
   "telegram:itreferral_jobs:12227",
@@ -24217,7 +24211,11 @@
   "telegram:itreferral_jobs:12253",
   "telegram:itreferral_jobs:12254",
   "telegram:itreferral_jobs:12255",
-  "telegram:itreferral_jobs:12257"
+  "telegram:itreferral_jobs:12257",
+  "telegram:itreferral_jobs:12258",
+  "telegram:itreferral_jobs:12259",
+  "telegram:itreferral_jobs:12260",
+  "telegram:itreferral_jobs:12261"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -25617,7 +25615,8 @@
   "workday:broadcom.wd1/External_Career:R028411",
   "workday:broadcom.wd1/External_Career:R028428-5",
   "workday:broadcom.wd1/External_Career:R028472",
-  "workday:broadcom.wd1/External_Career:R028473"
+  "workday:broadcom.wd1/External_Career:R028473",
+  "workday:broadcom.wd1/External_Career:R028482"
  ],
  "workday:broadridge.wd5/Careers": [
   "workday:broadridge.wd5/Careers:JR1041075",
@@ -27093,7 +27092,6 @@
   "workday:gevernova.wd5/Vernova_ExternalSite:R5051396",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5053801-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5053882-2",
-  "workday:gevernova.wd5/Vernova_ExternalSite:R5054342-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054754-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054963-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5054980-3",
@@ -27153,7 +27151,6 @@
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058821-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058826-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058834-1",
-  "workday:gevernova.wd5/Vernova_ExternalSite:R5058886-3",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058907-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058912-2",
   "workday:gevernova.wd5/Vernova_ExternalSite:R5058928-2",
@@ -29172,10 +29169,9 @@
   "workday:philips.wd3/jobs-and-careers:594289",
   "workday:philips.wd3/jobs-and-careers:594449-1",
   "workday:philips.wd3/jobs-and-careers:594578",
+  "workday:philips.wd3/jobs-and-careers:594774",
   "workday:philips.wd3/jobs-and-careers:595094",
-  "workday:philips.wd3/jobs-and-careers:595098",
   "workday:philips.wd3/jobs-and-careers:595567-1",
-  "workday:philips.wd3/jobs-and-careers:595626-1",
   "workday:philips.wd3/jobs-and-careers:595964-1",
   "workday:philips.wd3/jobs-and-careers:595968-1",
   "workday:philips.wd3/jobs-and-careers:596208-1",
