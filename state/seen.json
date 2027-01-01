@@ -16569,7 +16569,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:jeeves/jobs/senior-backend-engineer-5457876368",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:linc-education/jobs/ai-and-decision-making-4cr-online-facilitation",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:marrina-decisions/jobs/remote-india-ai-engineer-saas-platform",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:mashreq/jobs/senior-dev-engineer-back-end-mashreq-gold-plus-casa-team",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/full-stack-tech-lead-ai-best-practices-remote-6230555112",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-developer-remote",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mcfadyen-digital/jobs/senior-adobe-commerce-magento-ui-developer-full-stack-commerce-eds-3801140115",
@@ -16583,6 +16582,7 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-manager-ai-platforms",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-phd-8439892366",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/product-owner-487496134",
+  "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/senior-fraud-prevention-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mirantis/jobs/senior-software-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/amazon-connect-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/full-stack-engineer-react-and-python-9933789939",
@@ -26888,9 +26888,7 @@
   "workday:fiserv.wd5/EXT:R-10408692",
   "workday:fiserv.wd5/EXT:R-10408866-1",
   "workday:fiserv.wd5/EXT:R-10408916",
-  "workday:fiserv.wd5/EXT:R-10409109",
-  "workday:fiserv.wd5/EXT:R-10409158",
-  "workday:fiserv.wd5/EXT:R-10409607"
+  "workday:fiserv.wd5/EXT:R-10409158"
  ],
  "workday:gartner.wd5/EXT": [
   "workday:gartner.wd5/EXT:100813",
@@ -29543,11 +29541,9 @@
   "workday:spgi.wd5/SPGI_Careers:332720-1",
   "workday:spgi.wd5/SPGI_Careers:332759-2",
   "workday:spgi.wd5/SPGI_Careers:332883-1",
-  "workday:spgi.wd5/SPGI_Careers:332953-1",
   "workday:spgi.wd5/SPGI_Careers:332982-2",
   "workday:spgi.wd5/SPGI_Careers:332989-1",
   "workday:spgi.wd5/SPGI_Careers:333026-2",
-  "workday:spgi.wd5/SPGI_Careers:333136-2",
   "workday:spgi.wd5/SPGI_Careers:333186-1",
   "workday:spgi.wd5/SPGI_Careers:333323",
   "workday:spgi.wd5/SPGI_Careers:333404-1",
@@ -29559,8 +29555,7 @@
   "workday:spgi.wd5/SPGI_Careers:333716-2",
   "workday:spgi.wd5/SPGI_Careers:333772-1",
   "workday:spgi.wd5/SPGI_Careers:333789-1",
-  "workday:spgi.wd5/SPGI_Careers:333898-2",
-  "workday:spgi.wd5/SPGI_Careers:333914-1"
+  "workday:spgi.wd5/SPGI_Careers:333898-2"
  ],
  "workday:sprinklr.wd1/careers": [
   "workday:sprinklr.wd1/careers:111806-JOB-1",
