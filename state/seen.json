@@ -10450,7 +10450,6 @@
   "greenhouse:elastic:8283720",
   "greenhouse:elastic:8285463",
   "greenhouse:elastic:8285465",
-  "greenhouse:elastic:8301334",
   "greenhouse:elastic:8301469",
   "greenhouse:elastic:8303147",
   "greenhouse:elastic:8303149",
@@ -11890,7 +11889,6 @@
   "greenhouse:mongodb:8245668",
   "greenhouse:mongodb:8249278",
   "greenhouse:mongodb:8250236",
-  "greenhouse:mongodb:8256571",
   "greenhouse:mongodb:8258710",
   "greenhouse:mongodb:8258712",
   "greenhouse:mongodb:8259884",
@@ -16582,7 +16580,6 @@
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-manager-ai-platforms",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/engineering-phd-8439892366",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/product-owner-487496134",
-  "himalayas:machine learning, AI engineer, LLM, backend, full stack:micro1/jobs/senior-fraud-prevention-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:mirantis/jobs/senior-software-engineer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/amazon-connect-developer",
   "himalayas:machine learning, AI engineer, LLM, backend, full stack:miratech/jobs/full-stack-engineer-react-and-python-9933789939",
@@ -24195,10 +24192,6 @@
   "telegram:gocareers:11862"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12198",
-  "telegram:itreferral_jobs:12199",
-  "telegram:itreferral_jobs:12200",
-  "telegram:itreferral_jobs:12201",
   "telegram:itreferral_jobs:12206",
   "telegram:itreferral_jobs:12207",
   "telegram:itreferral_jobs:12212",
@@ -24219,7 +24212,9 @@
   "telegram:itreferral_jobs:12231",
   "telegram:itreferral_jobs:12232",
   "telegram:itreferral_jobs:12236",
-  "telegram:itreferral_jobs:12237"
+  "telegram:itreferral_jobs:12237",
+  "telegram:itreferral_jobs:12238",
+  "telegram:itreferral_jobs:12243"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
@@ -26731,7 +26726,6 @@
   "workday:equifax.wd5/External:J00180281",
   "workday:equifax.wd5/External:J00180465",
   "workday:equifax.wd5/External:J00180542",
-  "workday:equifax.wd5/External:J00180642",
   "workday:equifax.wd5/External:J00180764",
   "workday:equifax.wd5/External:J00180769-1",
   "workday:equifax.wd5/External:J00180771-1",
