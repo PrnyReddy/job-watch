@@ -16208,6 +16208,7 @@
   "greenhouse:zscaler:5081527007",
   "greenhouse:zscaler:5085027007",
   "greenhouse:zscaler:5086509007",
+  "greenhouse:zscaler:5108046007",
   "greenhouse:zscaler:5112153007",
   "greenhouse:zscaler:5113110007",
   "greenhouse:zscaler:5113112007",
@@ -24196,12 +24197,6 @@
   "telegram:gocareers:11864"
  ],
  "telegram:itreferral_jobs": [
-  "telegram:itreferral_jobs:12251",
-  "telegram:itreferral_jobs:12252",
-  "telegram:itreferral_jobs:12253",
-  "telegram:itreferral_jobs:12254",
-  "telegram:itreferral_jobs:12255",
-  "telegram:itreferral_jobs:12257",
   "telegram:itreferral_jobs:12258",
   "telegram:itreferral_jobs:12259",
   "telegram:itreferral_jobs:12260",
@@ -24220,7 +24215,11 @@
   "telegram:itreferral_jobs:12285",
   "telegram:itreferral_jobs:12286",
   "telegram:itreferral_jobs:12287",
-  "telegram:itreferral_jobs:12288"
+  "telegram:itreferral_jobs:12288",
+  "telegram:itreferral_jobs:12291",
+  "telegram:itreferral_jobs:12292",
+  "telegram:itreferral_jobs:12293",
+  "telegram:itreferral_jobs:12294"
  ],
  "telegram:offcampus_phodenge": [
   "telegram:offcampus_phodenge:4193",
